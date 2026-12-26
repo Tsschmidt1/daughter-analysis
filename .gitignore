@@ -1,0 +1,16 @@
+# On-demand fetched third-party primary-source assets (downloaded & SHA-256 verified by ./reproduce.sh --fetch)
+archive/cdn_sampler_index.html
+checkpoint/
+data/external_poetry/
+
+# Confidential linguistic unblinding key (withheld until independent human annotation is complete)
+audit/ws5_unblinding_key.json
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store

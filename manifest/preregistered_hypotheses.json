@@ -1,0 +1,64 @@
+{
+  "seed_partition": {
+    "exploratory_seeds_excluded_from_confirmation": [
+      0,
+      3,
+      7,
+      11
+    ],
+    "validation_seed_base": 10000,
+    "policy": "All confirmatory experiments in Phases 1\u20135 use fresh seeds >= 10000 and read-only checkpoint hooks."
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "rq": "RQ1",
+      "statement": "All 638,976 float32 values partition exactly into 491,520 trainable weights and 147,456 frozen buffers with forward-pass equivalence < 1e-5 between independent JS and Python implementations."
+    },
+    {
+      "id": "H2",
+      "rq": "RQ2",
+      "statement": "exp(bias[0] - min(bias[0])) recovers integer ratios far closer to exact integers than 10,000 matched continuous/Gaussian/uniform negative controls (p < 1e-4)."
+    },
+    {
+      "id": "H3",
+      "rq": "RQ3",
+      "statement": "Lower-triangle position.{0,1,2} are exact logarithmic functions offset - slope * ln(d_eff) generalizing from fit distances 1..64 to held-out distances 65..127 with error < 1e-5, outperforming linear, exponential, inverse, and power-law families."
+    },
+    {
+      "id": "H4",
+      "rq": "RQ3",
+      "statement": "Removing positional decay (Variant A) or split-key shifting (Variant B) significantly increases held-out NLL and reduces word-order sensitivity relative to Baseline."
+    },
+    {
+      "id": "H5",
+      "rq": "RQ4",
+      "statement": "Combined output embeddings (unembed) achieve significantly higher linear-probe grammatical category predictability than frozen descriptors and input embeddings, even after frequency control and shuffled-label controls."
+    },
+    {
+      "id": "H6",
+      "rq": "RQ4",
+      "statement": "Characters with greater representational divergence between descriptors/embed and unembed exhibit significantly higher conditional bigram association strength (max PMI / conditional prob) than frequency-matched controls."
+    },
+    {
+      "id": "H7",
+      "rq": "RQ5",
+      "statement": "Exact RMSNorm-scaled additive logit decomposition + pointer-copy scatter reproduces forward-pass logits and probabilities within < 1e-5 across exhaustive 1-char, 2-char, random, and poem contexts."
+    },
+    {
+      "id": "H8",
+      "rq": "RQ5",
+      "statement": "L0H0 causally specializes in local bigram/idiom associations, L1H0 in punctuation/clause boundaries, and Pointer in exact character/refrain repetition (tested via zero/mean/replacement ablation, activation patching, and exact 2^7=128 Shapley values)."
+    },
+    {
+      "id": "H9",
+      "rq": "RQ5",
+      "statement": "Component interactions across the 2^7=128 circuit lattice exhibit non-additive synergy/redundancy (non-zero pairwise Shapley interaction terms), especially between L0 and L1 heads and between vocab logits and the Pointer head."
+    },
+    {
+      "id": "H10",
+      "rq": "RQ5",
+      "statement": "Pointer-copy probability increases monotonically with recency (shorter distance), occurrence multiplicity, and preceding-character bigram match."
+    }
+  ]
+}

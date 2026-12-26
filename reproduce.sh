@@ -1,0 +1,93 @@
+#!/usr/bin/env bash
+# One-command reproduction script for "Analysis of Daughter" + standalone Self-Repair Study.
+# Usage:
+#   ./reproduce.sh --fetch        # Download OpenAI CDN sampler HTML (SHA-256 verified) & unpack weights
+#   ./reproduce.sh --verify       # Fast (~2s): fetch assets if missing, check hashes, weights, SVGs & invariants
+#   ./reproduce.sh --figures      # Fast (~2s): regenerate all 20 SVG figures from cached JSON results (offline)
+#   ./reproduce.sh --paper        # Full Paper I pipeline (Phases 1-6C + Figures 1-15)
+#   ./reproduce.sh --self-repair  # Standalone Self-Repair Study (Exp A-D + 20-replica randomization + Figures)
+#   ./reproduce.sh --all          # Everything + verification
+
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PYTHON_BIN="${PYTHON_BIN:-python3}"
+MODE="${1:---verify}"
+
+run_fetch() {
+  echo "==> Ensuring primary-source OpenAI CDN HTML & unpacked checkpoint..."
+  "$PYTHON_BIN" "$REPO_ROOT/src/fetch_assets.py"
+}
+
+run_paper() {
+  run_fetch
+  echo "==> Running Paper I pipeline (Phases 1–6C)..."
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase1_provenance.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase2_corpus_freq.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase3_positional.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase4_geometry.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase5_mechanistic.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase5_supplement.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase6a_stats_patching_shapley.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase6b_experiments_abc.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/phase6c_cdn_and_external_corpus.py"
+}
+
+run_figures() {
+  echo "==> Regenerating Paper I figures (Figures 1–15)..."
+  "$PYTHON_BIN" "$REPO_ROOT/src/generate_figures.py"
+  "$PYTHON_BIN" "$REPO_ROOT/src/generate_figures_v2.py"
+  echo "==> Regenerating Self-Repair Study figures (Figures 1–5)..."
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/generate_self_repair_figures.py"
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/generate_rigorous_figures.py"
+}
+
+run_self_repair() {
+  run_fetch
+  echo "==> Running standalone Self-Repair Study (Exp A–D + 20-replica randomization + d=1 localization)..."
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_self_repair_study.py"
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_l0mlp_l1h1_supplement.py"
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_randomization_screen.py"
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_rigorous_randomization.py"
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_d1_localization.py"
+}
+
+run_verify() {
+  run_fetch
+  echo "==> Running automated reproducibility & integrity verification..."
+  "$PYTHON_BIN" "$REPO_ROOT/src/verify_reproducibility.py"
+}
+
+case "$MODE" in
+  --fetch)
+    run_fetch
+    ;;
+  --verify)
+    run_verify
+    ;;
+  --figures)
+    run_figures
+    "$PYTHON_BIN" "$REPO_ROOT/src/verify_reproducibility.py" --offline
+    ;;
+  --paper)
+    run_paper
+    run_figures
+    run_verify
+    ;;
+  --self-repair)
+    run_self_repair
+    run_figures
+    run_verify
+    ;;
+  --all)
+    run_paper
+    run_self_repair
+    run_figures
+    run_verify
+    ;;
+  *)
+    echo "Unknown mode: $MODE"
+    echo "Usage: $0 [--fetch | --verify | --figures | --paper | --self-repair | --all]"
+    exit 1
+    ;;
+esac

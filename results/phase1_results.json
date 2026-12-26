@@ -1,0 +1,534 @@
+{
+  "phase": 1,
+  "elapsed_sec": 17.52,
+  "tensor_verification": {
+    "metadata": {
+      "source": "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
+      "step": "400"
+    },
+    "config": {
+      "vocab": 384,
+      "width": 128,
+      "period": 128,
+      "heads": 2,
+      "layers": 2,
+      "dropout": 0.03,
+      "batch": 8
+    },
+    "vocab_len": 384,
+    "vocab_unique": 384,
+    "num_tensors": 31,
+    "total_values": 638976,
+    "trainable_values": 491520,
+    "frozen_values": 147456,
+    "nan_count": 0,
+    "inf_count": 0,
+    "tensors": {
+      "bias": {
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "min": -5.012612,
+        "max": 4.061908,
+        "std": 1.336831,
+        "group": "frozen_buffer"
+      },
+      "descriptors": {
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "min": -0.12486,
+        "max": 1.980036,
+        "std": 0.178338,
+        "group": "frozen_buffer"
+      },
+      "input.meaning": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.13181,
+        "max": 0.10998,
+        "std": 0.028823,
+        "group": "trainable"
+      },
+      "input.word": {
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "min": -0.142152,
+        "max": 0.146091,
+        "std": 0.032991,
+        "group": "trainable"
+      },
+      "layers.0.first": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.107494,
+        "max": 0.104988,
+        "std": 0.026521,
+        "group": "trainable"
+      },
+      "layers.0.heads.0.k": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.117645,
+        "max": 0.118286,
+        "std": 0.029472,
+        "group": "trainable"
+      },
+      "layers.0.heads.0.o": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.055502,
+        "max": 0.050447,
+        "std": 0.01331,
+        "group": "trainable"
+      },
+      "layers.0.heads.0.q": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.116455,
+        "max": 0.123678,
+        "std": 0.029425,
+        "group": "trainable"
+      },
+      "layers.0.heads.0.v": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.081358,
+        "max": 0.08698,
+        "std": 0.021707,
+        "group": "trainable"
+      },
+      "layers.0.heads.1.k": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.132797,
+        "max": 0.113224,
+        "std": 0.027794,
+        "group": "trainable"
+      },
+      "layers.0.heads.1.o": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.062923,
+        "max": 0.056531,
+        "std": 0.013296,
+        "group": "trainable"
+      },
+      "layers.0.heads.1.q": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.103301,
+        "max": 0.110098,
+        "std": 0.027901,
+        "group": "trainable"
+      },
+      "layers.0.heads.1.v": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.085582,
+        "max": 0.090275,
+        "std": 0.02159,
+        "group": "trainable"
+      },
+      "layers.0.second": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.067926,
+        "max": 0.067721,
+        "std": 0.016742,
+        "group": "trainable"
+      },
+      "layers.1.first": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.094879,
+        "max": 0.099939,
+        "std": 0.026058,
+        "group": "trainable"
+      },
+      "layers.1.heads.0.k": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.1031,
+        "max": 0.109434,
+        "std": 0.027185,
+        "group": "trainable"
+      },
+      "layers.1.heads.0.o": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.045823,
+        "max": 0.044615,
+        "std": 0.011127,
+        "group": "trainable"
+      },
+      "layers.1.heads.0.q": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.101393,
+        "max": 0.123135,
+        "std": 0.027236,
+        "group": "trainable"
+      },
+      "layers.1.heads.0.v": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.076517,
+        "max": 0.085963,
+        "std": 0.019329,
+        "group": "trainable"
+      },
+      "layers.1.heads.1.k": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.110984,
+        "max": 0.097339,
+        "std": 0.024495,
+        "group": "trainable"
+      },
+      "layers.1.heads.1.o": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.040942,
+        "max": 0.044138,
+        "std": 0.010527,
+        "group": "trainable"
+      },
+      "layers.1.heads.1.q": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.09682,
+        "max": 0.108185,
+        "std": 0.024151,
+        "group": "trainable"
+      },
+      "layers.1.heads.1.v": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.089178,
+        "max": 0.077381,
+        "std": 0.018991,
+        "group": "trainable"
+      },
+      "layers.1.second": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.076831,
+        "max": 0.069999,
+        "std": 0.016105,
+        "group": "trainable"
+      },
+      "output.meaning": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.092061,
+        "max": 0.085102,
+        "std": 0.02218,
+        "group": "trainable"
+      },
+      "output.word": {
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "min": -0.133685,
+        "max": 0.14041,
+        "std": 0.030348,
+        "group": "trainable"
+      },
+      "pointer.k": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.157453,
+        "max": 0.156423,
+        "std": 0.040738,
+        "group": "trainable"
+      },
+      "pointer.q": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -0.144917,
+        "max": 0.155441,
+        "std": 0.037357,
+        "group": "trainable"
+      },
+      "position.0": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -100000.0,
+        "max": -0.0,
+        "std": 49995.8125,
+        "group": "frozen_buffer"
+      },
+      "position.1": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -100000.0,
+        "max": -0.0,
+        "std": 49998.828125,
+        "group": "frozen_buffer"
+      },
+      "position.2": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "min": -100000.0,
+        "max": 0.7,
+        "std": 49999.597656,
+        "group": "frozen_buffer"
+      }
+    }
+  },
+  "fp32_cuda_vs_fp64_cuda": {
+    "single_char_384": {
+      "n": 384,
+      "max_abs_logprob_diff": 3.216402106431815e-06,
+      "mean_abs_logprob_diff": 3.831711924217923e-07,
+      "max_kl_div": 2.3089059857365483e-07,
+      "mean_kl_div": 2.990027722152535e-08,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 8.563788480436818e-09
+    },
+    "two_char_147456": {
+      "n": 147456,
+      "max_abs_logprob_diff": 4.930916128742524e-06,
+      "mean_abs_logprob_diff": 4.0146377474904953e-07,
+      "max_kl_div": 3.545377464364779e-07,
+      "mean_kl_div": 2.9867503972425e-08,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 0.9999932183159722,
+      "max_copy_mass_diff": 5.078854588558279e-07
+    },
+    "random_varlen_10000": {
+      "n": 10000,
+      "max_abs_logprob_diff": 5.676504967411233e-06,
+      "mean_abs_logprob_diff": 4.129513332582678e-07,
+      "max_kl_div": 3.108960813455164e-07,
+      "mean_kl_div": 3.033477296907422e-08,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 6.684301510628821e-07
+    },
+    "repetitive_1000": {
+      "n": 1000,
+      "max_abs_logprob_diff": 3.3060517967697933e-06,
+      "mean_abs_logprob_diff": 4.060273428030723e-07,
+      "max_kl_div": 2.013095378198443e-07,
+      "mean_kl_div": 2.622860103370231e-08,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 3.8740448260465854e-07
+    },
+    "max_len_128_1000": {
+      "n": 1000,
+      "max_abs_logprob_diff": 3.5544865424341765e-06,
+      "mean_abs_logprob_diff": 3.987154131412604e-07,
+      "max_kl_div": 2.658525286542765e-07,
+      "mean_kl_div": 3.031138486111607e-08,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 4.084604154908078e-07
+    },
+    "poems_1000": {
+      "n": 1000,
+      "max_abs_logprob_diff": 6.284514196153168e-06,
+      "mean_abs_logprob_diff": 4.859167145961177e-07,
+      "max_kl_div": 3.3477475616376923e-07,
+      "mean_kl_div": 2.8158608547709584e-08,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 1.4243498760446727e-06
+    }
+  },
+  "independent_nodejs_f64_vs_pytorch_f64": {
+    "single_char_384": {
+      "n": 384,
+      "max_abs_logprob_diff": 7.105427357601002e-15,
+      "mean_abs_logprob_diff": 1.0083334313999373e-15,
+      "max_kl_div": 2.7224129419753624e-15,
+      "mean_kl_div": 3.443138191009952e-16,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 5.0306980803327406e-17
+    },
+    "two_char_sample_256": {
+      "n": 256,
+      "max_abs_logprob_diff": 7.105427357601002e-15,
+      "mean_abs_logprob_diff": 1.0309311410554187e-15,
+      "max_kl_div": 2.4480571330634927e-15,
+      "mean_kl_div": 3.2467545921070173e-16,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 4.3021142204224816e-16
+    },
+    "random_varlen_200": {
+      "n": 200,
+      "max_abs_logprob_diff": 7.105427357601002e-15,
+      "mean_abs_logprob_diff": 1.0546269442237203e-15,
+      "max_kl_div": 1.7460894145643717e-15,
+      "mean_kl_div": 2.7483591782825813e-16,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 9.992007221626409e-16
+    },
+    "repetitive_100": {
+      "n": 100,
+      "max_abs_logprob_diff": 7.105427357601002e-15,
+      "mean_abs_logprob_diff": 1.0636821104181385e-15,
+      "max_kl_div": 1.4524762022332291e-15,
+      "mean_kl_div": 2.275975586436838e-16,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 6.661338147750939e-16
+    },
+    "poems_100": {
+      "n": 100,
+      "max_abs_logprob_diff": 7.105427357601002e-15,
+      "mean_abs_logprob_diff": 1.1545847828156598e-15,
+      "max_kl_div": 2.2322389822126234e-15,
+      "mean_kl_div": 3.065919829170227e-16,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 9.992007221626409e-16
+    },
+    "max_len_128_60": {
+      "n": 60,
+      "max_abs_logprob_diff": 5.329070518200751e-15,
+      "mean_abs_logprob_diff": 1.0163190697971064e-15,
+      "max_kl_div": 1.3907324576906562e-15,
+      "mean_kl_div": 3.449580532035507e-16,
+      "top1_agreement": 1.0,
+      "top5_exact_agreement": 1.0,
+      "max_copy_mass_diff": 4.996003610813204e-16
+    }
+  },
+  "greedy_trajectory_verification": {
+    "tested": 20,
+    "seed_len": 2,
+    "steps_generated": 46,
+    "total_tokens": 48,
+    "autoregressive_js": true,
+    "exact_match": 20,
+    "final_step_max_abs_logprob_diff": 8.881784197001252e-15
+  }
+}

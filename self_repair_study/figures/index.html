@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daughter Exploratory Study — Compensatory Self-Repair Figures (1–5)</title>
+<style>
+  body { font-family: Inter, -apple-system, sans-serif; background: #f1f5f9; color: #0f172a; margin: 0; padding: 28px; }
+  header { max-width: 1120px; margin: 0 auto 24px; }
+  h1 { margin: 0 0 6px; font-size: 22px; }
+  p.sub { margin: 0; color: #475569; font-size: 13.5px; }
+  .grid { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+  figure { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin: 0; }
+  figure img { width: 100%; height: auto; display: block; }
+  figcaption { font-size: 12px; color: #475569; margin-top: 10px; border-top: 1px solid #e2e8f0; padding-top: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Exploratory Study: Compensatory Self-Repair in Daughter (Figures 1–5)</h1>
+  <p class="sub">Standalone investigation separate from the main manuscript. Generated directly from verified GPU runs on 600 generated + 400 external poems.</p>
+</header>
+<div class="grid">
+  <figure><img src="sr_fig1_compensation_heatmap.svg" alt="SR Figure 1"><figcaption>Figure 1 (Experiments A &amp; B): Exhaustive 19-pair directed compensation heatmaps across Zero, Position-Matched Mean, and 3-donor Matched Replacement on Generated (n=600) and External (n=400) poems.</figcaption></figure>
+  <figure><img src="sr_fig2_isolation_and_rms_controls.svg" alt="SR Figure 2"><figcaption>Figure 2 (Experiment C): Clamping isolation under Free, Final-RMSNorm-Frozen, and All-RMSNorms-Frozen controls, plus 3-way target-logit decomposition.</figcaption></figure>
+  <figure><img src="sr_fig3_partial_damage_curves.svg" alt="SR Figure 3"><figcaption>Figure 3 (Experiment D): Partial damage interpolation (0%–100%) revealing progressive acceleration, late saturation, threshold activation, and non-monotonic destabilization.</figcaption></figure>
+  <figure><img src="sr_fig4_rigorous_randomization.svg" alt="SR Figure 4"><figcaption>Figure 4 (Rigorous Randomization Battery, 20 replicas each): Norm-matched and SVD-spectrum-preserving randomizations proving learned L0H0↔L1H0 coordination across Generated (n=600) and External (n=400) poems.</figcaption></figure>
+  <figure><img src="sr_fig5_qk_ov_mechanism.svg" alt="SR Figure 5"><figcaption>Figure 5 (Microscopic Circuit Dissection): Runtime clamping of L1H0 Attention (A) vs. Value (V) and attention distance shift proving self-repair is driven by learned QK attention re-routing toward d=1 (50.9% → 62.1%).</figcaption></figure>
+</div>
+</body>
+</html>

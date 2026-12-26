@@ -1,0 +1,7331 @@
+[
+  {
+    "id": 0,
+    "char": "~",
+    "en": "<start>",
+    "pinyin": "~",
+    "est_count": 1690,
+    "log_freq": 7.43248,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 3,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 1,
+    "char": "＊",
+    "en": "<unk>",
+    "pinyin": "*",
+    "est_count": 1865,
+    "log_freq": 7.53102,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 1,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 2,
+    "char": "。",
+    "en": "period .",
+    "pinyin": ".",
+    "est_count": 8730,
+    "log_freq": 9.07452,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 3,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 3,
+    "char": "我",
+    "en": "I / me",
+    "pinyin": "wǒ",
+    "est_count": 3568,
+    "log_freq": 8.17976,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 4,
+    "char": "你",
+    "en": "you",
+    "pinyin": "nǐ",
+    "est_count": 2696,
+    "log_freq": 7.89952,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 5,
+    "char": "愛",
+    "en": "love",
+    "pinyin": "ài",
+    "est_count": 1559,
+    "log_freq": 7.3518,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 6,
+    "char": "\n",
+    "en": "newline",
+    "pinyin": "\\n",
+    "est_count": 1431,
+    "log_freq": 7.26613,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 3,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 7,
+    "char": "來",
+    "en": "come",
+    "pinyin": "lái",
+    "est_count": 1464,
+    "log_freq": 7.28893,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 8,
+    "char": "，",
+    "en": "comma ,",
+    "pinyin": ",",
+    "est_count": 1526,
+    "log_freq": 7.33041,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 2,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 9,
+    "char": "的",
+    "en": "of / 's",
+    "pinyin": "de",
+    "est_count": 1356,
+    "log_freq": 7.21229,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 10,
+    "char": "也",
+    "en": "also / too",
+    "pinyin": "yě",
+    "est_count": 1288,
+    "log_freq": 7.16085,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 11,
+    "char": "年",
+    "en": "year",
+    "pinyin": "nián",
+    "est_count": 1164,
+    "log_freq": 7.05962,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 12,
+    "char": "一",
+    "en": "one",
+    "pinyin": "yī",
+    "est_count": 938,
+    "log_freq": 6.84375,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 13,
+    "char": "了",
+    "en": "(completed)",
+    "pinyin": "le",
+    "est_count": 824,
+    "log_freq": 6.71417,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 14,
+    "char": "唱",
+    "en": "sing",
+    "pinyin": "chàng",
+    "est_count": 574,
+    "log_freq": 6.35263,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 15,
+    "char": "月",
+    "en": "moon / month",
+    "pinyin": "yuè",
+    "est_count": 736,
+    "log_freq": 6.60123,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 16,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 16,
+    "char": "還",
+    "en": "still / return",
+    "pinyin": "hái",
+    "est_count": 638,
+    "log_freq": 6.45834,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "time_num",
+      "verb"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 18,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 17,
+    "char": " ",
+    "en": "space",
+    "pinyin": "␣",
+    "est_count": 580,
+    "log_freq": 6.36303,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 2,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 18,
+    "char": "？",
+    "en": "question ?",
+    "pinyin": "?",
+    "est_count": 619,
+    "log_freq": 6.42811,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 3,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 19,
+    "char": "花",
+    "en": "flower",
+    "pinyin": "huā",
+    "est_count": 567,
+    "log_freq": 6.34036,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "verb",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 20,
+    "char": "兒",
+    "en": "child / -er",
+    "pinyin": "ér",
+    "est_count": 544,
+    "log_freq": 6.29895,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 21,
+    "char": "聽",
+    "en": "listen / hear",
+    "pinyin": "tīng",
+    "est_count": 594,
+    "log_freq": 6.38688,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 22,
+    "char": "是",
+    "en": "is / be",
+    "pinyin": "shì",
+    "est_count": 538,
+    "log_freq": 6.28786,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 23,
+    "char": "夢",
+    "en": "dream",
+    "pinyin": "mèng",
+    "est_count": 549,
+    "log_freq": 6.3081,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 24,
+    "char": "嗎",
+    "en": "(question?)",
+    "pinyin": "ma",
+    "est_count": 430,
+    "log_freq": 6.06379,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 25,
+    "char": "得",
+    "en": "get / must",
+    "pinyin": "dé",
+    "est_count": 348,
+    "log_freq": 5.8522,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 26,
+    "char": "在",
+    "en": "at / in",
+    "pinyin": "zài",
+    "est_count": 375,
+    "log_freq": 5.92693,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 27,
+    "char": "知",
+    "en": "know",
+    "pinyin": "zhī",
+    "est_count": 329,
+    "log_freq": 5.79606,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 28,
+    "char": "妳",
+    "en": "you (fem.)",
+    "pinyin": "nǐ",
+    "est_count": 235,
+    "log_freq": 5.45959,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 29,
+    "char": "春",
+    "en": "spring",
+    "pinyin": "chūn",
+    "est_count": 299,
+    "log_freq": 5.70044,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 19,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 30,
+    "char": "聲",
+    "en": "voice / sound",
+    "pinyin": "shēng",
+    "est_count": 344,
+    "log_freq": 5.84064,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 31,
+    "char": "呀",
+    "en": "ah! (part.)",
+    "pinyin": "ya",
+    "est_count": 352,
+    "log_freq": 5.86363,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 32,
+    "char": "如",
+    "en": "like / if",
+    "pinyin": "rú",
+    "est_count": 339,
+    "log_freq": 5.826,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 33,
+    "char": "不",
+    "en": "not",
+    "pinyin": "bù",
+    "est_count": 302,
+    "log_freq": 5.71043,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 34,
+    "char": "時",
+    "en": "time",
+    "pinyin": "shí",
+    "est_count": 316,
+    "log_freq": 5.75574,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 35,
+    "char": "歌",
+    "en": "song",
+    "pinyin": "gē",
+    "est_count": 308,
+    "log_freq": 5.7301,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 36,
+    "char": "見",
+    "en": "see / meet",
+    "pinyin": "jiàn",
+    "est_count": 312,
+    "log_freq": 5.743,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 16,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 37,
+    "char": "歲",
+    "en": "years / age",
+    "pinyin": "suì",
+    "est_count": 308,
+    "log_freq": 5.7301,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 38,
+    "char": "記",
+    "en": "remember",
+    "pinyin": "jì",
+    "est_count": 274,
+    "log_freq": 5.61313,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 39,
+    "char": "忘",
+    "en": "forget",
+    "pinyin": "wàng",
+    "est_count": 291,
+    "log_freq": 5.67332,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 40,
+    "char": "有",
+    "en": "have / exist",
+    "pinyin": "yǒu",
+    "est_count": 292,
+    "log_freq": 5.67675,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 41,
+    "char": "問",
+    "en": "ask",
+    "pinyin": "wèn",
+    "est_count": 280,
+    "log_freq": 5.63479,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 42,
+    "char": "誰",
+    "en": "who",
+    "pinyin": "shuí",
+    "est_count": 263,
+    "log_freq": 5.57215,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 43,
+    "char": "名",
+    "en": "name",
+    "pinyin": "míng",
+    "est_count": 270,
+    "log_freq": 5.59842,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "verb",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 44,
+    "char": "說",
+    "en": "speak / say",
+    "pinyin": "shuō",
+    "est_count": 272,
+    "log_freq": 5.6058,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 45,
+    "char": "裏",
+    "en": "inside",
+    "pinyin": "lǐ",
+    "est_count": 259,
+    "log_freq": 5.55683,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 46,
+    "char": "字",
+    "en": "character / word",
+    "pinyin": "zì",
+    "est_count": 267,
+    "log_freq": 5.58725,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 47,
+    "char": "生",
+    "en": "life / born",
+    "pinyin": "shēng",
+    "est_count": 226,
+    "log_freq": 5.42053,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 48,
+    "char": "君",
+    "en": "lord / you (poet.)",
+    "pinyin": "jūn",
+    "est_count": 202,
+    "log_freq": 5.30827,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 49,
+    "char": "明",
+    "en": "bright / tomorrow",
+    "pinyin": "míng",
+    "est_count": 201,
+    "log_freq": 5.3033,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "time_num",
+      "adj_adv"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 50,
+    "char": "今",
+    "en": "now / today",
+    "pinyin": "jīn",
+    "est_count": 188,
+    "log_freq": 5.23644,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 51,
+    "char": "青",
+    "en": "blue-green / young",
+    "pinyin": "qīng",
+    "est_count": 136,
+    "log_freq": 4.91265,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 16,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 52,
+    "char": "又",
+    "en": "again",
+    "pinyin": "yòu",
+    "est_count": 178,
+    "log_freq": 5.18178,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 53,
+    "char": "給",
+    "en": "give / to",
+    "pinyin": "gěi",
+    "est_count": 184,
+    "log_freq": 5.21494,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 54,
+    "char": "日",
+    "en": "sun / day",
+    "pinyin": "rì",
+    "est_count": 165,
+    "log_freq": 5.10595,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 55,
+    "char": "候",
+    "en": "wait / time",
+    "pinyin": "hòu",
+    "est_count": 176,
+    "log_freq": 5.17048,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 56,
+    "char": "白",
+    "en": "white",
+    "pinyin": "bái",
+    "est_count": 69,
+    "log_freq": 4.23411,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 57,
+    "char": "人",
+    "en": "person",
+    "pinyin": "rén",
+    "est_count": 157,
+    "log_freq": 5.05625,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 58,
+    "char": "都",
+    "en": "all / both",
+    "pinyin": "dōu",
+    "est_count": 148,
+    "log_freq": 4.99721,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 59,
+    "char": "風",
+    "en": "wind",
+    "pinyin": "fēng",
+    "est_count": 143,
+    "log_freq": 4.96284,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 60,
+    "char": "千",
+    "en": "thousand",
+    "pinyin": "qiān",
+    "est_count": 151,
+    "log_freq": 5.01728,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 61,
+    "char": "去",
+    "en": "go",
+    "pinyin": "qù",
+    "est_count": 140,
+    "log_freq": 4.94164,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 16,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 62,
+    "char": "早",
+    "en": "early / morning",
+    "pinyin": "zǎo",
+    "est_count": 141,
+    "log_freq": 4.94876,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 63,
+    "char": "初",
+    "en": "first / beginning",
+    "pinyin": "chū",
+    "est_count": 145,
+    "log_freq": 4.97673,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 64,
+    "char": "相",
+    "en": "mutual / each other",
+    "pinyin": "xiāng",
+    "est_count": 137,
+    "log_freq": 4.91998,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 65,
+    "char": "想",
+    "en": "think / miss",
+    "pinyin": "xiǎng",
+    "est_count": 143,
+    "log_freq": 4.96284,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 66,
+    "char": "昨",
+    "en": "yesterday",
+    "pinyin": "zuó",
+    "est_count": 147,
+    "log_freq": 4.99043,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 67,
+    "char": "麼",
+    "en": "what (suffix)",
+    "pinyin": "me",
+    "est_count": 133,
+    "log_freq": 4.89035,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 68,
+    "char": "天",
+    "en": "sky / day",
+    "pinyin": "tiān",
+    "est_count": 130,
+    "log_freq": 4.86753,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 16,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 69,
+    "char": "她",
+    "en": "she / her",
+    "pinyin": "tā",
+    "est_count": 91,
+    "log_freq": 4.51086,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 70,
+    "char": "道",
+    "en": "say / way",
+    "pinyin": "dào",
+    "est_count": 126,
+    "log_freq": 4.83628,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 71,
+    "char": "衣",
+    "en": "clothes / robe",
+    "pinyin": "yī",
+    "est_count": 128,
+    "log_freq": 4.85203,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 72,
+    "char": "輕",
+    "en": "light / gentle",
+    "pinyin": "qīng",
+    "est_count": 141,
+    "log_freq": 4.94876,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 73,
+    "char": "開",
+    "en": "open / bloom",
+    "pinyin": "kāi",
+    "est_count": 134,
+    "log_freq": 4.89784,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 74,
+    "char": "晚",
+    "en": "evening / late",
+    "pinyin": "wǎn",
+    "est_count": 114,
+    "log_freq": 4.7362,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 75,
+    "char": "這",
+    "en": "this",
+    "pinyin": "zhè",
+    "est_count": 129,
+    "log_freq": 4.85981,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 76,
+    "char": "要",
+    "en": "want / will",
+    "pinyin": "yào",
+    "est_count": 127,
+    "log_freq": 4.84419,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 77,
+    "char": "那",
+    "en": "that",
+    "pinyin": "nà",
+    "est_count": 116,
+    "log_freq": 4.75359,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 78,
+    "char": "心",
+    "en": "heart / mind",
+    "pinyin": "xīn",
+    "est_count": 126,
+    "log_freq": 4.83628,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 79,
+    "char": "多",
+    "en": "many / much",
+    "pinyin": "duō",
+    "est_count": 112,
+    "log_freq": 4.7185,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 80,
+    "char": "好",
+    "en": "good / well",
+    "pinyin": "hǎo",
+    "est_count": 119,
+    "log_freq": 4.77912,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 81,
+    "char": "等",
+    "en": "wait",
+    "pinyin": "děng",
+    "est_count": 125,
+    "log_freq": 4.82831,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 82,
+    "char": "影",
+    "en": "shadow / image",
+    "pinyin": "yǐng",
+    "est_count": 111,
+    "log_freq": 4.70953,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 83,
+    "char": "何",
+    "en": "what / why (class.)",
+    "pinyin": "hé",
+    "est_count": 114,
+    "log_freq": 4.7362,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 4,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 84,
+    "char": "過",
+    "en": "pass / (past)",
+    "pinyin": "guò",
+    "est_count": 110,
+    "log_freq": 4.70048,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 85,
+    "char": "歸",
+    "en": "return home",
+    "pinyin": "guī",
+    "est_count": 101,
+    "log_freq": 4.61512,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 86,
+    "char": "呢",
+    "en": "(modal ?)",
+    "pinyin": "ne",
+    "est_count": 99,
+    "log_freq": 4.59512,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 87,
+    "char": "音",
+    "en": "sound / tone",
+    "pinyin": "yīn",
+    "est_count": 110,
+    "log_freq": 4.70048,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 88,
+    "char": "答",
+    "en": "answer",
+    "pinyin": "dá",
+    "est_count": 120,
+    "log_freq": 4.78749,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 89,
+    "char": "會",
+    "en": "will / can / meet",
+    "pinyin": "huì",
+    "est_count": 104,
+    "log_freq": 4.64439,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 90,
+    "char": "！",
+    "en": "exclaim !",
+    "pinyin": "!",
+    "est_count": 106,
+    "log_freq": 4.66344,
+    "pos_primary": "punct_ctrl",
+    "pos_roles": [
+      "punct_ctrl"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 3,
+    "is_control_or_punct": true
+  },
+  {
+    "id": 91,
+    "char": "每",
+    "en": "every / each",
+    "pinyin": "měi",
+    "est_count": 98,
+    "log_freq": 4.58497,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 92,
+    "char": "點",
+    "en": "dot / little / light",
+    "pinyin": "diǎn",
+    "est_count": 102,
+    "log_freq": 4.62497,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 93,
+    "char": "回",
+    "en": "return",
+    "pinyin": "huí",
+    "est_count": 101,
+    "log_freq": 4.61512,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 94,
+    "char": "們",
+    "en": "(plural)",
+    "pinyin": "men",
+    "est_count": 108,
+    "log_freq": 4.68213,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 95,
+    "char": "夜",
+    "en": "night",
+    "pinyin": "yè",
+    "est_count": 88,
+    "log_freq": 4.47734,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 96,
+    "char": "上",
+    "en": "up / upon",
+    "pinyin": "shàng",
+    "est_count": 96,
+    "log_freq": 4.56435,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 97,
+    "char": "亦",
+    "en": "also (class.)",
+    "pinyin": "yì",
+    "est_count": 94,
+    "log_freq": 4.54329,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 98,
+    "char": "枝",
+    "en": "branch",
+    "pinyin": "zhī",
+    "est_count": 104,
+    "log_freq": 4.64439,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 99,
+    "char": "到",
+    "en": "arrive / to",
+    "pinyin": "dào",
+    "est_count": 101,
+    "log_freq": 4.61512,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function",
+      "verb"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 100,
+    "char": "雨",
+    "en": "rain",
+    "pinyin": "yǔ",
+    "est_count": 88,
+    "log_freq": 4.47734,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 101,
+    "char": "真",
+    "en": "true / really",
+    "pinyin": "zhēn",
+    "est_count": 82,
+    "log_freq": 4.40672,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 102,
+    "char": "可",
+    "en": "can / may",
+    "pinyin": "kě",
+    "est_count": 88,
+    "log_freq": 4.47734,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 103,
+    "char": "落",
+    "en": "fall / set",
+    "pinyin": "luò",
+    "est_count": 95,
+    "log_freq": 4.55388,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 104,
+    "char": "長",
+    "en": "long / grow",
+    "pinyin": "cháng",
+    "est_count": 72,
+    "log_freq": 4.27667,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 105,
+    "char": "啊",
+    "en": "ah! (excl.)",
+    "pinyin": "a",
+    "est_count": 81,
+    "log_freq": 4.39445,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 106,
+    "char": "再",
+    "en": "again",
+    "pinyin": "zài",
+    "est_count": 87,
+    "log_freq": 4.46591,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 107,
+    "char": "喚",
+    "en": "call out",
+    "pinyin": "huàn",
+    "est_count": 87,
+    "log_freq": 4.46591,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 108,
+    "char": "就",
+    "en": "just / then",
+    "pinyin": "jiù",
+    "est_count": 85,
+    "log_freq": 4.44265,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 109,
+    "char": "盈",
+    "en": "brimming / full",
+    "pinyin": "yíng",
+    "est_count": 97,
+    "log_freq": 4.57471,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 110,
+    "char": "著",
+    "en": "(-ing / durative)",
+    "pinyin": "zhe",
+    "est_count": 76,
+    "log_freq": 4.33073,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 111,
+    "char": "願",
+    "en": "wish / willing",
+    "pinyin": "yuàn",
+    "est_count": 75,
+    "log_freq": 4.31749,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function",
+      "verb"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 112,
+    "char": "玉",
+    "en": "jade",
+    "pinyin": "yù",
+    "est_count": 80,
+    "log_freq": 4.38203,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "adj_adv",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 113,
+    "char": "未",
+    "en": "not yet",
+    "pinyin": "wèi",
+    "est_count": 71,
+    "log_freq": 4.26268,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 114,
+    "char": "暖",
+    "en": "warm",
+    "pinyin": "nuǎn",
+    "est_count": 78,
+    "log_freq": 4.35671,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 115,
+    "char": "之",
+    "en": "of (class.)",
+    "pinyin": "zhī",
+    "est_count": 78,
+    "log_freq": 4.35671,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 116,
+    "char": "冬",
+    "en": "winter",
+    "pinyin": "dōng",
+    "est_count": 68,
+    "log_freq": 4.21951,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 117,
+    "char": "梨",
+    "en": "pear blossom",
+    "pinyin": "lí",
+    "est_count": 73,
+    "log_freq": 4.29046,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 118,
+    "char": "為",
+    "en": "for / become",
+    "pinyin": "wèi",
+    "est_count": 70,
+    "log_freq": 4.2485,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 119,
+    "char": "沒",
+    "en": "not have",
+    "pinyin": "méi",
+    "est_count": 72,
+    "log_freq": 4.27667,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 120,
+    "char": "起",
+    "en": "rise / start",
+    "pinyin": "qǐ",
+    "est_count": 70,
+    "log_freq": 4.2485,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 121,
+    "char": "與",
+    "en": "and / with",
+    "pinyin": "yǔ",
+    "est_count": 63,
+    "log_freq": 4.14313,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 122,
+    "char": "樣",
+    "en": "manner / like",
+    "pinyin": "yàng",
+    "est_count": 62,
+    "log_freq": 4.12713,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 123,
+    "char": "樂",
+    "en": "joy / music",
+    "pinyin": "lè",
+    "est_count": 63,
+    "log_freq": 4.14313,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 124,
+    "char": "前",
+    "en": "before / front",
+    "pinyin": "qián",
+    "est_count": 63,
+    "log_freq": 4.14313,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 125,
+    "char": "中",
+    "en": "middle / inside",
+    "pinyin": "zhōng",
+    "est_count": 54,
+    "log_freq": 3.98898,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 126,
+    "char": "聞",
+    "en": "hear / smell",
+    "pinyin": "wén",
+    "est_count": 62,
+    "log_freq": 4.12713,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 127,
+    "char": "姊",
+    "en": "older sister",
+    "pinyin": "zǐ",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 128,
+    "char": "間",
+    "en": "between / room",
+    "pinyin": "jiān",
+    "est_count": 60,
+    "log_freq": 4.09434,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 129,
+    "char": "久",
+    "en": "long time",
+    "pinyin": "jiǔ",
+    "est_count": 43,
+    "log_freq": 3.7612,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 130,
+    "char": "遠",
+    "en": "far / distant",
+    "pinyin": "yuǎn",
+    "est_count": 60,
+    "log_freq": 4.09434,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 131,
+    "char": "已",
+    "en": "already",
+    "pinyin": "yǐ",
+    "est_count": 54,
+    "log_freq": 3.98898,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 132,
+    "char": "秋",
+    "en": "autumn",
+    "pinyin": "qiū",
+    "est_count": 55,
+    "log_freq": 4.00733,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 15,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 133,
+    "char": "曾",
+    "en": "once / ever",
+    "pinyin": "céng",
+    "est_count": 50,
+    "log_freq": 3.91202,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 134,
+    "char": "葉",
+    "en": "leaf",
+    "pinyin": "yè",
+    "est_count": 60,
+    "log_freq": 4.09434,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 135,
+    "char": "頭",
+    "en": "head",
+    "pinyin": "tóu",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 136,
+    "char": "同",
+    "en": "same / together",
+    "pinyin": "tóng",
+    "est_count": 50,
+    "log_freq": 3.91202,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 137,
+    "char": "幾",
+    "en": "how many / few",
+    "pinyin": "jǐ",
+    "est_count": 47,
+    "log_freq": 3.85015,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 138,
+    "char": "妹",
+    "en": "younger sister",
+    "pinyin": "mèi",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 139,
+    "char": "吧",
+    "en": "(suggestion)",
+    "pinyin": "ba",
+    "est_count": 48,
+    "log_freq": 3.8712,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 140,
+    "char": "十",
+    "en": "ten",
+    "pinyin": "shí",
+    "est_count": 49,
+    "log_freq": 3.89182,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 141,
+    "char": "個",
+    "en": "(classifier)",
+    "pinyin": "gè",
+    "est_count": 64,
+    "log_freq": 4.15888,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 4,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 142,
+    "char": "此",
+    "en": "this (class.)",
+    "pinyin": "cǐ",
+    "est_count": 46,
+    "log_freq": 3.82864,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 143,
+    "char": "髮",
+    "en": "hair",
+    "pinyin": "fà",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 144,
+    "char": "買",
+    "en": "buy",
+    "pinyin": "mǎi",
+    "est_count": 51,
+    "log_freq": 3.93183,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 145,
+    "char": "像",
+    "en": "resemble / like",
+    "pinyin": "xiàng",
+    "est_count": 46,
+    "log_freq": 3.82864,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 146,
+    "char": "喜",
+    "en": "happy / like",
+    "pinyin": "xǐ",
+    "est_count": 43,
+    "log_freq": 3.7612,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 147,
+    "char": "老",
+    "en": "old",
+    "pinyin": "lǎo",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 148,
+    "char": "女",
+    "en": "woman / daughter",
+    "pinyin": "nǚ",
+    "est_count": 34,
+    "log_freq": 3.52636,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 149,
+    "char": "識",
+    "en": "recognize / know",
+    "pinyin": "shí",
+    "est_count": 32,
+    "log_freq": 3.46574,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 150,
+    "char": "故",
+    "en": "old / former / so",
+    "pinyin": "gù",
+    "est_count": 51,
+    "log_freq": 3.93183,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 151,
+    "char": "絲",
+    "en": "silk / strand",
+    "pinyin": "sī",
+    "est_count": 24,
+    "log_freq": 3.17805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 152,
+    "char": "及",
+    "en": "and / reach",
+    "pinyin": "jí",
+    "est_count": 37,
+    "log_freq": 3.61092,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 153,
+    "char": "水",
+    "en": "water",
+    "pinyin": "shuǐ",
+    "est_count": 46,
+    "log_freq": 3.82864,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 154,
+    "char": "裡",
+    "en": "inside (var.)",
+    "pinyin": "lǐ",
+    "est_count": 48,
+    "log_freq": 3.8712,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 155,
+    "char": "雪",
+    "en": "snow",
+    "pinyin": "xuě",
+    "est_count": 42,
+    "log_freq": 3.73767,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 156,
+    "char": "光",
+    "en": "light / ray",
+    "pinyin": "guāng",
+    "est_count": 46,
+    "log_freq": 3.82864,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 157,
+    "char": "娘",
+    "en": "mother / maiden",
+    "pinyin": "niáng",
+    "est_count": 43,
+    "log_freq": 3.7612,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 158,
+    "char": "思",
+    "en": "think / yearn",
+    "pinyin": "sī",
+    "est_count": 48,
+    "log_freq": 3.8712,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 159,
+    "char": "寫",
+    "en": "write",
+    "pinyin": "xiě",
+    "est_count": 46,
+    "log_freq": 3.82864,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 160,
+    "char": "更",
+    "en": "even more",
+    "pinyin": "gèng",
+    "est_count": 42,
+    "log_freq": 3.73767,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 161,
+    "char": "留",
+    "en": "stay / keep",
+    "pinyin": "liú",
+    "est_count": 43,
+    "log_freq": 3.7612,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 162,
+    "char": "下",
+    "en": "down / under",
+    "pinyin": "xià",
+    "est_count": 46,
+    "log_freq": 3.82864,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 163,
+    "char": "家",
+    "en": "home / family",
+    "pinyin": "jiā",
+    "est_count": 35,
+    "log_freq": 3.55535,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 164,
+    "char": "很",
+    "en": "very",
+    "pinyin": "hěn",
+    "est_count": 29,
+    "log_freq": 3.3673,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 165,
+    "char": "以",
+    "en": "with / so as to",
+    "pinyin": "yǐ",
+    "est_count": 40,
+    "log_freq": 3.68888,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 166,
+    "char": "歡",
+    "en": "joyous / fond",
+    "pinyin": "huān",
+    "est_count": 40,
+    "log_freq": 3.68888,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 167,
+    "char": "疼",
+    "en": "ache / dote on",
+    "pinyin": "téng",
+    "est_count": 38,
+    "log_freq": 3.63759,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 168,
+    "char": "只",
+    "en": "only",
+    "pinyin": "zhǐ",
+    "est_count": 36,
+    "log_freq": 3.58352,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 169,
+    "char": "後",
+    "en": "after / behind",
+    "pinyin": "hòu",
+    "est_count": 38,
+    "log_freq": 3.63759,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 170,
+    "char": "紅",
+    "en": "red",
+    "pinyin": "hóng",
+    "est_count": 39,
+    "log_freq": 3.66356,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 171,
+    "char": "流",
+    "en": "flow",
+    "pinyin": "liú",
+    "est_count": 39,
+    "log_freq": 3.66356,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 172,
+    "char": "看",
+    "en": "look / watch",
+    "pinyin": "kàn",
+    "est_count": 34,
+    "log_freq": 3.52636,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 173,
+    "char": "新",
+    "en": "new",
+    "pinyin": "xīn",
+    "est_count": 34,
+    "log_freq": 3.52636,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "time_num",
+      "adj_adv"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 174,
+    "char": "朵",
+    "en": "blossom (cl.)",
+    "pinyin": "duǒ",
+    "est_count": 38,
+    "log_freq": 3.63759,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 175,
+    "char": "似",
+    "en": "seem / like",
+    "pinyin": "sì",
+    "est_count": 32,
+    "log_freq": 3.46574,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 176,
+    "char": "念",
+    "en": "miss / recite",
+    "pinyin": "niàn",
+    "est_count": 38,
+    "log_freq": 3.63759,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 16,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 177,
+    "char": "成",
+    "en": "become",
+    "pinyin": "chéng",
+    "est_count": 27,
+    "log_freq": 3.29584,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 178,
+    "char": "兩",
+    "en": "two / pair",
+    "pinyin": "liǎng",
+    "est_count": 37,
+    "log_freq": 3.61092,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 179,
+    "char": "手",
+    "en": "hand",
+    "pinyin": "shǒu",
+    "est_count": 37,
+    "log_freq": 3.61092,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 180,
+    "char": "盡",
+    "en": "exhaust / all",
+    "pinyin": "jìn",
+    "est_count": 27,
+    "log_freq": 3.29584,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 181,
+    "char": "萬",
+    "en": "ten thousand",
+    "pinyin": "wàn",
+    "est_count": 34,
+    "log_freq": 3.52636,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 182,
+    "char": "無",
+    "en": "without / none",
+    "pinyin": "wú",
+    "est_count": 33,
+    "log_freq": 3.49651,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 183,
+    "char": "若",
+    "en": "if / as if",
+    "pinyin": "ruò",
+    "est_count": 34,
+    "log_freq": 3.52636,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 184,
+    "char": "少",
+    "en": "few / young",
+    "pinyin": "shǎo",
+    "est_count": 26,
+    "log_freq": 3.2581,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 185,
+    "char": "猶",
+    "en": "still / as if",
+    "pinyin": "yóu",
+    "est_count": 32,
+    "log_freq": 3.46574,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 186,
+    "char": "小",
+    "en": "small / little",
+    "pinyin": "xiǎo",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 187,
+    "char": "而",
+    "en": "and / yet",
+    "pinyin": "ér",
+    "est_count": 33,
+    "log_freq": 3.49651,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 188,
+    "char": "吹",
+    "en": "blow (wind)",
+    "pinyin": "chuī",
+    "est_count": 29,
+    "log_freq": 3.3673,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 189,
+    "char": "離",
+    "en": "part / leave",
+    "pinyin": "lí",
+    "est_count": 30,
+    "log_freq": 3.4012,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 190,
+    "char": "兮",
+    "en": "oh! (class. part.)",
+    "pinyin": "xī",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 191,
+    "char": "望",
+    "en": "gaze / hope",
+    "pinyin": "wàng",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 192,
+    "char": "世",
+    "en": "world / lifetime",
+    "pinyin": "shì",
+    "est_count": 31,
+    "log_freq": 3.43399,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 193,
+    "char": "雲",
+    "en": "cloud",
+    "pinyin": "yún",
+    "est_count": 30,
+    "log_freq": 3.4012,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 194,
+    "char": "寸",
+    "en": "inch",
+    "pinyin": "cùn",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 195,
+    "char": "汝",
+    "en": "thou / you (class.)",
+    "pinyin": "rǔ",
+    "est_count": 30,
+    "log_freq": 3.4012,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 196,
+    "char": "啦",
+    "en": "(exclam. part.)",
+    "pinyin": "la",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 197,
+    "char": "句",
+    "en": "verse / sentence",
+    "pinyin": "jù",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 198,
+    "char": "親",
+    "en": "dear / kiss / kin",
+    "pinyin": "qīn",
+    "est_count": 31,
+    "log_freq": 3.43399,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 199,
+    "char": "走",
+    "en": "walk / leave",
+    "pinyin": "zǒu",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 200,
+    "char": "能",
+    "en": "can / able",
+    "pinyin": "néng",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 201,
+    "char": "尋",
+    "en": "seek / search",
+    "pinyin": "xún",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 202,
+    "char": "身",
+    "en": "body / self",
+    "pinyin": "shēn",
+    "est_count": 27,
+    "log_freq": 3.29584,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 203,
+    "char": "空",
+    "en": "empty / sky",
+    "pinyin": "kōng",
+    "est_count": 27,
+    "log_freq": 3.29584,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 204,
+    "char": "最",
+    "en": "most",
+    "pinyin": "zuì",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 205,
+    "char": "吾",
+    "en": "I / my (class.)",
+    "pinyin": "wú",
+    "est_count": 29,
+    "log_freq": 3.3673,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 206,
+    "char": "星",
+    "en": "star",
+    "pinyin": "xīng",
+    "est_count": 29,
+    "log_freq": 3.3673,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 207,
+    "char": "第",
+    "en": "ordinal (-th)",
+    "pinyin": "dì",
+    "est_count": 29,
+    "log_freq": 3.3673,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 208,
+    "char": "從",
+    "en": "from / follow",
+    "pinyin": "cóng",
+    "est_count": 28,
+    "log_freq": 3.3322,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 209,
+    "char": "叫",
+    "en": "call / cry",
+    "pinyin": "jiào",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 210,
+    "char": "燈",
+    "en": "lamp / lantern",
+    "pinyin": "dēng",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 211,
+    "char": "總",
+    "en": "always",
+    "pinyin": "zǒng",
+    "est_count": 26,
+    "log_freq": 3.2581,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 212,
+    "char": "處",
+    "en": "place",
+    "pinyin": "chù",
+    "est_count": 26,
+    "log_freq": 3.2581,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 213,
+    "char": "別",
+    "en": "part / don't / other",
+    "pinyin": "bié",
+    "est_count": 25,
+    "log_freq": 3.21888,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function",
+      "verb"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 214,
+    "char": "隨",
+    "en": "follow / along",
+    "pinyin": "suí",
+    "est_count": 27,
+    "log_freq": 3.29584,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 215,
+    "char": "耳",
+    "en": "ear",
+    "pinyin": "ěr",
+    "est_count": 26,
+    "log_freq": 3.2581,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 216,
+    "char": "戲",
+    "en": "play / opera",
+    "pinyin": "xì",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 217,
+    "char": "金",
+    "en": "gold",
+    "pinyin": "jīn",
+    "est_count": 26,
+    "log_freq": 3.2581,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "adj_adv",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 218,
+    "char": "哪",
+    "en": "which / where",
+    "pinyin": "nǎ",
+    "est_count": 25,
+    "log_freq": 3.21888,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 219,
+    "char": "百",
+    "en": "hundred",
+    "pinyin": "bǎi",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 220,
+    "char": "三",
+    "en": "three",
+    "pinyin": "sān",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 221,
+    "char": "餘",
+    "en": "remaining / surplus",
+    "pinyin": "yú",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 222,
+    "char": "亮",
+    "en": "bright / shine",
+    "pinyin": "liàng",
+    "est_count": 27,
+    "log_freq": 3.29584,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "adj_adv",
+      "verb"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 223,
+    "char": "戀",
+    "en": "romantic love",
+    "pinyin": "liàn",
+    "est_count": 24,
+    "log_freq": 3.17805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 224,
+    "char": "當",
+    "en": "when / ought",
+    "pinyin": "dāng",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 225,
+    "char": "深",
+    "en": "deep",
+    "pinyin": "shēn",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 226,
+    "char": "信",
+    "en": "letter / trust",
+    "pinyin": "xìn",
+    "est_count": 24,
+    "log_freq": 3.17805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "verb",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 227,
+    "char": "霜",
+    "en": "frost",
+    "pinyin": "shuāng",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 228,
+    "char": "學",
+    "en": "learn",
+    "pinyin": "xué",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 229,
+    "char": "美",
+    "en": "beautiful",
+    "pinyin": "měi",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 230,
+    "char": "意",
+    "en": "meaning / intent",
+    "pinyin": "yì",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 231,
+    "char": "穿",
+    "en": "wear / pass through",
+    "pinyin": "chuān",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 232,
+    "char": "遲",
+    "en": "late / slow",
+    "pinyin": "chí",
+    "est_count": 21,
+    "log_freq": 3.04452,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 233,
+    "char": "待",
+    "en": "wait for",
+    "pinyin": "dài",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 234,
+    "char": "讓",
+    "en": "let / allow",
+    "pinyin": "ràng",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 235,
+    "char": "螢",
+    "en": "firefly",
+    "pinyin": "yíng",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 236,
+    "char": "夕",
+    "en": "dusk / evening",
+    "pinyin": "xī",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 237,
+    "char": "舟",
+    "en": "boat",
+    "pinyin": "zhōu",
+    "est_count": 24,
+    "log_freq": 3.17805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 238,
+    "char": "自",
+    "en": "self / from",
+    "pinyin": "zì",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 239,
+    "char": "里",
+    "en": "mile / village",
+    "pinyin": "lǐ",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 240,
+    "char": "朝",
+    "en": "morning / toward",
+    "pinyin": "zhāo",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 241,
+    "char": "酒",
+    "en": "wine",
+    "pinyin": "jiǔ",
+    "est_count": 31,
+    "log_freq": 3.43399,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 242,
+    "char": "冷",
+    "en": "cold",
+    "pinyin": "lěng",
+    "est_count": 21,
+    "log_freq": 3.04452,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 243,
+    "char": "山",
+    "en": "mountain",
+    "pinyin": "shān",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 244,
+    "char": "所",
+    "en": "that which",
+    "pinyin": "suǒ",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 245,
+    "char": "共",
+    "en": "together / share",
+    "pinyin": "gòng",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 246,
+    "char": "二",
+    "en": "two",
+    "pinyin": "èr",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 4,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 247,
+    "char": "醉",
+    "en": "drunk",
+    "pinyin": "zuì",
+    "est_count": 22,
+    "log_freq": 3.09104,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 248,
+    "char": "次",
+    "en": "time / occurrence",
+    "pinyin": "cì",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 249,
+    "char": "飛",
+    "en": "fly",
+    "pinyin": "fēi",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 250,
+    "char": "原",
+    "en": "original / plain",
+    "pinyin": "yuán",
+    "est_count": 21,
+    "log_freq": 3.04452,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 251,
+    "char": "做",
+    "en": "do / make",
+    "pinyin": "zuò",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 252,
+    "char": "然",
+    "en": "thus / -ly",
+    "pinyin": "rán",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 253,
+    "char": "太",
+    "en": "too / very",
+    "pinyin": "tài",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 254,
+    "char": "邊",
+    "en": "side / edge",
+    "pinyin": "biān",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 255,
+    "char": "微",
+    "en": "faint / slight",
+    "pinyin": "wēi",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 256,
+    "char": "於",
+    "en": "at / in (class.)",
+    "pinyin": "yú",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 257,
+    "char": "返",
+    "en": "return",
+    "pinyin": "fǎn",
+    "est_count": 21,
+    "log_freq": 3.04452,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 258,
+    "char": "貓",
+    "en": "cat",
+    "pinyin": "māo",
+    "est_count": 1,
+    "log_freq": 0.0,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 259,
+    "char": "清",
+    "en": "clear / pure",
+    "pinyin": "qīng",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 260,
+    "char": "怎",
+    "en": "how / why",
+    "pinyin": "zěn",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 261,
+    "char": "越",
+    "en": "more and more",
+    "pinyin": "yuè",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 262,
+    "char": "色",
+    "en": "color / hue",
+    "pinyin": "sè",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 4,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 263,
+    "char": "四",
+    "en": "four",
+    "pinyin": "sì",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 264,
+    "char": "滿",
+    "en": "full",
+    "pinyin": "mǎn",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 265,
+    "char": "照",
+    "en": "shine / illuminate",
+    "pinyin": "zhào",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 266,
+    "char": "謝",
+    "en": "thank / wither",
+    "pinyin": "xiè",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 267,
+    "char": "片",
+    "en": "petal / slice",
+    "pinyin": "piàn",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 268,
+    "char": "完",
+    "en": "finish",
+    "pinyin": "wán",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 269,
+    "char": "寒",
+    "en": "chilly / winter",
+    "pinyin": "hán",
+    "est_count": 20,
+    "log_freq": 2.99573,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 270,
+    "char": "憶",
+    "en": "recall / memory",
+    "pinyin": "yì",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 271,
+    "char": "賣",
+    "en": "sell",
+    "pinyin": "mài",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 272,
+    "char": "甚",
+    "en": "very / what",
+    "pinyin": "shèn",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 273,
+    "char": "出",
+    "en": "go out",
+    "pinyin": "chū",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 274,
+    "char": "許",
+    "en": "promise / perhaps",
+    "pinyin": "xǔ",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 275,
+    "char": "夏",
+    "en": "summer",
+    "pinyin": "xià",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 276,
+    "char": "入",
+    "en": "enter",
+    "pinyin": "rù",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 277,
+    "char": "欲",
+    "en": "desire / about to",
+    "pinyin": "yù",
+    "est_count": 19,
+    "log_freq": 2.94444,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 278,
+    "char": "塵",
+    "en": "dust / mortal world",
+    "pinyin": "chén",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 279,
+    "char": "杯",
+    "en": "cup",
+    "pinyin": "bēi",
+    "est_count": 23,
+    "log_freq": 3.13549,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 280,
+    "char": "者",
+    "en": "one who",
+    "pinyin": "zhě",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 281,
+    "char": "曲",
+    "en": "melody / tune",
+    "pinyin": "qǔ",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 282,
+    "char": "子",
+    "en": "child / suffix",
+    "pinyin": "zǐ",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 283,
+    "char": "依",
+    "en": "lean on / cling",
+    "pinyin": "yī",
+    "est_count": 18,
+    "log_freq": 2.89037,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 284,
+    "char": "笑",
+    "en": "smile / laugh",
+    "pinyin": "xiào",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "verb",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 285,
+    "char": "情",
+    "en": "feeling / passion",
+    "pinyin": "qíng",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 286,
+    "char": "詩",
+    "en": "poem",
+    "pinyin": "shī",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 287,
+    "char": "荷",
+    "en": "lotus",
+    "pinyin": "hé",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 3,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 288,
+    "char": "弦",
+    "en": "string (lute)",
+    "pinyin": "xián",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 289,
+    "char": "桃",
+    "en": "peach blossom",
+    "pinyin": "táo",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 290,
+    "char": "才",
+    "en": "only then / talent",
+    "pinyin": "cái",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 291,
+    "char": "經",
+    "en": "already / pass",
+    "pinyin": "jīng",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 292,
+    "char": "將",
+    "en": "will / take",
+    "pinyin": "jiāng",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 293,
+    "char": "舊",
+    "en": "old / bygone",
+    "pinyin": "jiù",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "time_num",
+      "adj_adv"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 294,
+    "char": "香",
+    "en": "fragrance",
+    "pinyin": "xiāng",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 295,
+    "char": "侯",
+    "en": "marquis / wait",
+    "pinyin": "hóu",
+    "est_count": 16,
+    "log_freq": 2.77259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 4,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 296,
+    "char": "教",
+    "en": "teach / make",
+    "pinyin": "jiāo",
+    "est_count": 17,
+    "log_freq": 2.83321,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 14,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 297,
+    "char": "七",
+    "en": "seven",
+    "pinyin": "qī",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 298,
+    "char": "淚",
+    "en": "tears",
+    "pinyin": "lèi",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 299,
+    "char": "戴",
+    "en": "wear (hat/pin)",
+    "pinyin": "dài",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 300,
+    "char": "響",
+    "en": "resound / ring",
+    "pinyin": "xiǎng",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 301,
+    "char": "宵",
+    "en": "night / midnight",
+    "pinyin": "xiāo",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "time_num",
+      "noun"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature",
+      "time"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 302,
+    "char": "言",
+    "en": "words / speak",
+    "pinyin": "yán",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 303,
+    "char": "窗",
+    "en": "window",
+    "pinyin": "chuāng",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 304,
+    "char": "頁",
+    "en": "page",
+    "pinyin": "yè",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 305,
+    "char": "蝶",
+    "en": "butterfly",
+    "pinyin": "dié",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 306,
+    "char": "華",
+    "en": "splendor / blossom",
+    "pinyin": "huá",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 307,
+    "char": "至",
+    "en": "reach / until",
+    "pinyin": "zhì",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 308,
+    "char": "漢",
+    "en": "Milky Way / Han",
+    "pinyin": "hàn",
+    "est_count": 6,
+    "log_freq": 1.79176,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 309,
+    "char": "潮",
+    "en": "tide",
+    "pinyin": "cháo",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 310,
+    "char": "寂",
+    "en": "lonely / quiet",
+    "pinyin": "jì",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 311,
+    "char": "永",
+    "en": "forever",
+    "pinyin": "yǒng",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 312,
+    "char": "藍",
+    "en": "blue",
+    "pinyin": "lán",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 313,
+    "char": "寄",
+    "en": "send / entrust",
+    "pinyin": "jì",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 314,
+    "char": "鈴",
+    "en": "bell",
+    "pinyin": "líng",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 315,
+    "char": "夠",
+    "en": "enough",
+    "pinyin": "gòu",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 316,
+    "char": "期",
+    "en": "expect / date",
+    "pinyin": "qī",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 317,
+    "char": "醒",
+    "en": "wake up",
+    "pinyin": "xǐng",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 318,
+    "char": "珠",
+    "en": "pearl / bead",
+    "pinyin": "zhū",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 319,
+    "char": "樹",
+    "en": "tree",
+    "pinyin": "shù",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 320,
+    "char": "什",
+    "en": "what",
+    "pinyin": "shén",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 321,
+    "char": "童",
+    "en": "child",
+    "pinyin": "tóng",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 322,
+    "char": "告",
+    "en": "tell / inform",
+    "pinyin": "gào",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 323,
+    "char": "價",
+    "en": "price / value",
+    "pinyin": "jià",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 324,
+    "char": "路",
+    "en": "road / path",
+    "pinyin": "lù",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 325,
+    "char": "煙",
+    "en": "mist / smoke",
+    "pinyin": "yān",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 326,
+    "char": "草",
+    "en": "grass",
+    "pinyin": "cǎo",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 327,
+    "char": "他",
+    "en": "he / him",
+    "pinyin": "tā",
+    "est_count": 14,
+    "log_freq": 2.63906,
+    "pos_primary": "pronoun",
+    "pos_roles": [
+      "pronoun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 328,
+    "char": "直",
+    "en": "straight / directly",
+    "pinyin": "zhí",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 329,
+    "char": "碎",
+    "en": "shatter / broken",
+    "pinyin": "suì",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 330,
+    "char": "慢",
+    "en": "slow",
+    "pinyin": "màn",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 331,
+    "char": "方",
+    "en": "direction / just",
+    "pinyin": "fāng",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 332,
+    "char": "睡",
+    "en": "sleep",
+    "pinyin": "shuì",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 333,
+    "char": "重",
+    "en": "heavy / again",
+    "pinyin": "zhòng",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 334,
+    "char": "嘛",
+    "en": "(obvious part.)",
+    "pinyin": "ma",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 335,
+    "char": "換",
+    "en": "exchange / trade",
+    "pinyin": "huàn",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 336,
+    "char": "訴",
+    "en": "tell / confide",
+    "pinyin": "sù",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 337,
+    "char": "地",
+    "en": "earth / -ly",
+    "pinyin": "dì",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 338,
+    "char": "復",
+    "en": "again / recover",
+    "pinyin": "fù",
+    "est_count": 13,
+    "log_freq": 2.56495,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 339,
+    "char": "怕",
+    "en": "fear / afraid",
+    "pinyin": "pà",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 340,
+    "char": "行",
+    "en": "walk / go",
+    "pinyin": "xíng",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 341,
+    "char": "分",
+    "en": "divide / part",
+    "pinyin": "fēn",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "time_num",
+      "verb"
+    ],
+    "ambiguous_pos": true,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 342,
+    "char": "帶",
+    "en": "carry / bring",
+    "pinyin": "dài",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 343,
+    "char": "和",
+    "en": "and / gentle",
+    "pinyin": "hé",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 344,
+    "char": "懷",
+    "en": "cherish / bosom",
+    "pinyin": "huái",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 345,
+    "char": "刻",
+    "en": "moment / carve",
+    "pinyin": "kè",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 346,
+    "char": "黃",
+    "en": "yellow / golden",
+    "pinyin": "huáng",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "adj_adv",
+    "pos_roles": [
+      "adj_adv"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 347,
+    "char": "喊",
+    "en": "shout / cry out",
+    "pinyin": "hǎn",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 348,
+    "char": "姐",
+    "en": "older sister",
+    "pinyin": "jiě",
+    "est_count": 5,
+    "log_freq": 1.60944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 349,
+    "char": "皆",
+    "en": "all (class.)",
+    "pinyin": "jiē",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 350,
+    "char": "木",
+    "en": "wood / tree",
+    "pinyin": "mù",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 351,
+    "char": "橋",
+    "en": "bridge",
+    "pinyin": "qiáo",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 352,
+    "char": "搬",
+    "en": "move / carry",
+    "pinyin": "bān",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 353,
+    "char": "盞",
+    "en": "lamp / cup (cl.)",
+    "pinyin": "zhǎn",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 354,
+    "char": "門",
+    "en": "door / gate",
+    "pinyin": "mén",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 355,
+    "char": "把",
+    "en": "hold / (object)",
+    "pinyin": "bǎ",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "function",
+    "pos_roles": [
+      "function"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "structural",
+    "semantic_cats": [
+      "structural"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 356,
+    "char": "住",
+    "en": "dwell / stay",
+    "pinyin": "zhù",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 357,
+    "char": "袖",
+    "en": "sleeve",
+    "pinyin": "xiù",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 358,
+    "char": "火",
+    "en": "fire / flame",
+    "pinyin": "huǒ",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 359,
+    "char": "面",
+    "en": "face / surface",
+    "pinyin": "miàn",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 360,
+    "char": "終",
+    "en": "end / finally",
+    "pinyin": "zhōng",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 361,
+    "char": "魂",
+    "en": "soul / spirit",
+    "pinyin": "hún",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 362,
+    "char": "昔",
+    "en": "long ago",
+    "pinyin": "xī",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 363,
+    "char": "繡",
+    "en": "embroider",
+    "pinyin": "xiù",
+    "est_count": 7,
+    "log_freq": 1.94591,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 6,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 364,
+    "char": "江",
+    "en": "river",
+    "pinyin": "jiāng",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "nature",
+    "semantic_cats": [
+      "nature"
+    ],
+    "descriptor_active_count": 13,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 365,
+    "char": "輪",
+    "en": "wheel / round",
+    "pinyin": "lún",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 366,
+    "char": "遍",
+    "en": "everywhere / time",
+    "pinyin": "biàn",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 367,
+    "char": "逢",
+    "en": "meet / encounter",
+    "pinyin": "féng",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 368,
+    "char": "半",
+    "en": "half",
+    "pinyin": "bàn",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 369,
+    "char": "覺",
+    "en": "feel / awaken",
+    "pinyin": "jué",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 370,
+    "char": "雙",
+    "en": "pair / double",
+    "pinyin": "shuāng",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 371,
+    "char": "呼",
+    "en": "call / exhale",
+    "pinyin": "hū",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 372,
+    "char": "滴",
+    "en": "drop / drip",
+    "pinyin": "dī",
+    "est_count": 15,
+    "log_freq": 2.70805,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 373,
+    "char": "話",
+    "en": "words / speech",
+    "pinyin": "huà",
+    "est_count": 12,
+    "log_freq": 2.48491,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 7,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 374,
+    "char": "敢",
+    "en": "dare",
+    "pinyin": "gǎn",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "verb",
+    "pos_roles": [
+      "verb"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 5,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 375,
+    "char": "眼",
+    "en": "eye",
+    "pinyin": "yǎn",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "human_body",
+    "semantic_cats": [
+      "human_body"
+    ],
+    "descriptor_active_count": 9,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 376,
+    "char": "幸",
+    "en": "fortune / lucky",
+    "pinyin": "xìng",
+    "est_count": 1,
+    "log_freq": 0.0,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 377,
+    "char": "季",
+    "en": "season",
+    "pinyin": "jì",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 378,
+    "char": "先",
+    "en": "first / earlier",
+    "pinyin": "xiān",
+    "est_count": 11,
+    "log_freq": 2.3979,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 12,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 379,
+    "char": "午",
+    "en": "noon",
+    "pinyin": "wǔ",
+    "est_count": 10,
+    "log_freq": 2.30259,
+    "pos_primary": "time_num",
+    "pos_roles": [
+      "time_num"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "time",
+    "semantic_cats": [
+      "time"
+    ],
+    "descriptor_active_count": 4,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 380,
+    "char": "琴",
+    "en": "lute / guqin",
+    "pinyin": "qín",
+    "est_count": 9,
+    "log_freq": 2.19722,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 381,
+    "char": "紙",
+    "en": "paper",
+    "pinyin": "zhǐ",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "artifact",
+    "semantic_cats": [
+      "artifact"
+    ],
+    "descriptor_active_count": 10,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 382,
+    "char": "吻",
+    "en": "kiss",
+    "pinyin": "wěn",
+    "est_count": 8,
+    "log_freq": 2.07944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 8,
+    "is_control_or_punct": false
+  },
+  {
+    "id": 383,
+    "char": "債",
+    "en": "debt",
+    "pinyin": "zhài",
+    "est_count": 5,
+    "log_freq": 1.60944,
+    "pos_primary": "noun",
+    "pos_roles": [
+      "noun"
+    ],
+    "ambiguous_pos": false,
+    "semantic_primary": "action_state",
+    "semantic_cats": [
+      "action_state"
+    ],
+    "descriptor_active_count": 11,
+    "is_control_or_punct": false
+  }
+]

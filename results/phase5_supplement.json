@@ -1,0 +1,1086 @@
+{
+  "elapsed_sec": 2.86,
+  "descriptor_and_word_ablations": {
+    "no_input_desc": {
+      "poem_nll_mean": 3.3625,
+      "delta_nll": {
+        "mean": 0.84031,
+        "median": 0.83999,
+        "std": 0.17151,
+        "ci95_lo": 0.82967,
+        "ci95_hi": 0.85041
+      },
+      "delta_punct_nll": 0.2394,
+      "delta_punct_4char_nll": 0.2394,
+      "delta_punct_6char_nll": 0.3131,
+      "kl_vs_baseline": 0.6688,
+      "top1_agreement": 0.4389
+    },
+    "no_output_desc": {
+      "poem_nll_mean": 3.0376,
+      "delta_nll": {
+        "mean": 0.51537,
+        "median": 0.51731,
+        "std": 0.17237,
+        "ci95_lo": 0.50425,
+        "ci95_hi": 0.52613
+      },
+      "delta_punct_nll": -0.082,
+      "delta_punct_4char_nll": -0.082,
+      "delta_punct_6char_nll": -0.1181,
+      "kl_vs_baseline": 0.4549,
+      "top1_agreement": 0.5853
+    },
+    "no_both_desc": {
+      "poem_nll_mean": 3.5689,
+      "delta_nll": {
+        "mean": 1.04663,
+        "median": 1.04212,
+        "std": 0.21412,
+        "ci95_lo": 1.03291,
+        "ci95_hi": 1.05986
+      },
+      "delta_punct_nll": 0.1899,
+      "delta_punct_4char_nll": 0.1899,
+      "delta_punct_6char_nll": 0.2603,
+      "kl_vs_baseline": 0.8638,
+      "top1_agreement": 0.3451
+    },
+    "no_input_word": {
+      "poem_nll_mean": 2.7618,
+      "delta_nll": {
+        "mean": 0.23962,
+        "median": 0.2218,
+        "std": 0.13291,
+        "ci95_lo": 0.2315,
+        "ci95_hi": 0.24831
+      },
+      "delta_punct_nll": 0.1048,
+      "delta_punct_4char_nll": 0.1048,
+      "delta_punct_6char_nll": 0.3343,
+      "kl_vs_baseline": 0.2034,
+      "top1_agreement": 0.6787
+    },
+    "no_output_word": {
+      "poem_nll_mean": 2.8164,
+      "delta_nll": {
+        "mean": 0.29417,
+        "median": 0.29629,
+        "std": 0.11218,
+        "ci95_lo": 0.28732,
+        "ci95_hi": 0.30152
+      },
+      "delta_punct_nll": 0.3036,
+      "delta_punct_4char_nll": 0.3036,
+      "delta_punct_6char_nll": 0.3255,
+      "kl_vs_baseline": 0.2338,
+      "top1_agreement": 0.718
+    },
+    "no_both_word": {
+      "poem_nll_mean": 3.0617,
+      "delta_nll": {
+        "mean": 0.53944,
+        "median": 0.54495,
+        "std": 0.19265,
+        "ci95_lo": 0.52752,
+        "ci95_hi": 0.55106
+      },
+      "delta_punct_nll": 0.416,
+      "delta_punct_4char_nll": 0.416,
+      "delta_punct_6char_nll": 0.6485,
+      "kl_vs_baseline": 0.4481,
+      "top1_agreement": 0.5809
+    }
+  },
+  "figure11_poem_index": 27,
+  "figure11_poem_text": "~長歲月。\n一句一年。\n有誰。\n來歲月。\n每月不會。還是女兒\n我記得你說。\n一年一歲一年。\n我愛",
+  "figure11_trace": [
+    {
+      "pos": 0,
+      "input_char": "~",
+      "target_char": "長",
+      "target_en": "long / grow",
+      "p_total": 0.00201,
+      "p_vocab": 0.00201,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.00372,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": -0.7359,
+        "embed": 0.2123,
+        "L0H0": -0.3353,
+        "L0H1": -0.1408,
+        "L0MLP": 0.0854,
+        "L1H0": 0.3402,
+        "L1H1": 0.3112,
+        "L1MLP": -0.0099
+      }
+    },
+    {
+      "pos": 1,
+      "input_char": "長",
+      "target_char": "歲",
+      "target_en": "years / age",
+      "p_total": 0.00468,
+      "p_vocab": 0.00468,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.0442,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.7175,
+        "embed": -0.294,
+        "L0H0": 0.2279,
+        "L0H1": 0.0148,
+        "L0MLP": 0.4309,
+        "L1H0": -0.0865,
+        "L1H1": -0.0577,
+        "L1MLP": -0.2637
+      }
+    },
+    {
+      "pos": 2,
+      "input_char": "歲",
+      "target_char": "月",
+      "target_en": "moon / month",
+      "p_total": 0.18074,
+      "p_vocab": 0.18074,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.04961,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 1.5886,
+        "embed": 2.4466,
+        "L0H0": -0.0426,
+        "L0H1": 0.582,
+        "L0MLP": 0.3701,
+        "L1H0": -0.2217,
+        "L1H1": -0.1674,
+        "L1MLP": 0.3696
+      }
+    },
+    {
+      "pos": 3,
+      "input_char": "月",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.33343,
+      "p_vocab": 0.33343,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.03849,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": 0.2488,
+        "L0H0": 0.2328,
+        "L0H1": -0.4673,
+        "L0MLP": 0.6288,
+        "L1H0": 0.8857,
+        "L1H1": -0.017,
+        "L1MLP": -0.1929
+      }
+    },
+    {
+      "pos": 4,
+      "input_char": "。",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.05531,
+      "p_vocab": 0.05531,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.09174,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 1.4287,
+        "L0H0": -0.4155,
+        "L0H1": 0.1133,
+        "L0MLP": 0.2541,
+        "L1H0": 0.0551,
+        "L1H1": -0.4721,
+        "L1MLP": 0.0693
+      }
+    },
+    {
+      "pos": 5,
+      "input_char": "\n",
+      "target_char": "一",
+      "target_en": "one",
+      "p_total": 0.04151,
+      "p_vocab": 0.04151,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.10198,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 1.8311,
+        "embed": 0.7417,
+        "L0H0": -0.0178,
+        "L0H1": -0.2146,
+        "L0MLP": 0.1612,
+        "L1H0": 0.1571,
+        "L1H1": 0.2522,
+        "L1MLP": -0.0391
+      }
+    },
+    {
+      "pos": 6,
+      "input_char": "一",
+      "target_char": "句",
+      "target_en": "verse / sentence",
+      "p_total": 0.01324,
+      "p_vocab": 0.01324,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.04658,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": -1.6804,
+        "embed": 2.5276,
+        "L0H0": 0.2806,
+        "L0H1": -0.0505,
+        "L0MLP": 0.7492,
+        "L1H0": 0.1718,
+        "L1H1": 0.0916,
+        "L1MLP": 0.517
+      }
+    },
+    {
+      "pos": 7,
+      "input_char": "句",
+      "target_char": "一",
+      "target_en": "one",
+      "p_total": 0.48686,
+      "p_vocab": 0.00558,
+      "p_copy_target": 0.48128,
+      "total_copy_mass": 0.6434,
+      "best_src_dist": 1,
+      "contrib": {
+        "bias": 1.8311,
+        "embed": -0.4855,
+        "L0H0": 0.3013,
+        "L0H1": 0.1379,
+        "L0MLP": -0.5116,
+        "L1H0": 0.2822,
+        "L1H1": 0.2688,
+        "L1MLP": -0.08
+      }
+    },
+    {
+      "pos": 8,
+      "input_char": "一",
+      "target_char": "年",
+      "target_en": "year",
+      "p_total": 0.09266,
+      "p_vocab": 0.09266,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.23203,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 2.047,
+        "embed": 1.6173,
+        "L0H0": -0.006,
+        "L0H1": 0.6467,
+        "L0MLP": 0.2538,
+        "L1H0": -0.1039,
+        "L1H1": -0.2007,
+        "L1MLP": 0.2144
+      }
+    },
+    {
+      "pos": 9,
+      "input_char": "年",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.48525,
+      "p_vocab": 0.43199,
+      "p_copy_target": 0.05326,
+      "total_copy_mass": 0.31555,
+      "best_src_dist": 5,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": 0.5282,
+        "L0H0": 0.2856,
+        "L0H1": -0.0357,
+        "L0MLP": 0.6893,
+        "L1H0": 1.3733,
+        "L1H1": -0.2032,
+        "L1MLP": -0.0616
+      }
+    },
+    {
+      "pos": 10,
+      "input_char": "。",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.42934,
+      "p_vocab": 0.04876,
+      "p_copy_target": 0.38058,
+      "total_copy_mass": 0.51524,
+      "best_src_dist": 5,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 1.5113,
+        "L0H0": -0.5397,
+        "L0H1": -0.0795,
+        "L0MLP": 0.2821,
+        "L1H0": 0.2138,
+        "L1H1": 0.3797,
+        "L1MLP": 0.0142
+      }
+    },
+    {
+      "pos": 11,
+      "input_char": "\n",
+      "target_char": "有",
+      "target_en": "have / exist",
+      "p_total": 0.00212,
+      "p_vocab": 0.00212,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.36149,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.6641,
+        "embed": -0.3099,
+        "L0H0": -0.2925,
+        "L0H1": 0.1754,
+        "L0MLP": -0.1961,
+        "L1H0": 0.0427,
+        "L1H1": 0.0886,
+        "L1MLP": 0.1039
+      }
+    },
+    {
+      "pos": 12,
+      "input_char": "有",
+      "target_char": "誰",
+      "target_en": "who",
+      "p_total": 0.02932,
+      "p_vocab": 0.02932,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.09342,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.5595,
+        "embed": 1.8798,
+        "L0H0": -0.1547,
+        "L0H1": -0.2302,
+        "L0MLP": 0.5735,
+        "L1H0": 0.0401,
+        "L1H1": -0.3299,
+        "L1MLP": 0.5196
+      }
+    },
+    {
+      "pos": 13,
+      "input_char": "誰",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.15136,
+      "p_vocab": 0.13584,
+      "p_copy_target": 0.01552,
+      "total_copy_mass": 0.04341,
+      "best_src_dist": 3,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": 0.1419,
+        "L0H0": 0.0277,
+        "L0H1": -0.0923,
+        "L0MLP": 0.6231,
+        "L1H0": -0.4769,
+        "L1H1": 0.2243,
+        "L1MLP": -0.0426
+      }
+    },
+    {
+      "pos": 14,
+      "input_char": "。",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.69292,
+      "p_vocab": 0.03107,
+      "p_copy_target": 0.66185,
+      "total_copy_mass": 0.75483,
+      "best_src_dist": 3,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 1.4887,
+        "L0H0": -0.5171,
+        "L0H1": -0.0805,
+        "L0MLP": 0.1889,
+        "L1H0": 0.024,
+        "L1H1": 0.7638,
+        "L1MLP": -0.0949
+      }
+    },
+    {
+      "pos": 15,
+      "input_char": "\n",
+      "target_char": "來",
+      "target_en": "come",
+      "p_total": 0.00857,
+      "p_vocab": 0.00857,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.38706,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 2.2763,
+        "embed": -0.4604,
+        "L0H0": 0.3416,
+        "L0H1": 0.0819,
+        "L0MLP": -0.1896,
+        "L1H0": -0.1708,
+        "L1H1": -0.3094,
+        "L1MLP": 0.0567
+      }
+    },
+    {
+      "pos": 16,
+      "input_char": "來",
+      "target_char": "歲",
+      "target_en": "years / age",
+      "p_total": 0.03534,
+      "p_vocab": 0.01086,
+      "p_copy_target": 0.02449,
+      "total_copy_mass": 0.07934,
+      "best_src_dist": 14,
+      "contrib": {
+        "bias": 0.7175,
+        "embed": 0.4743,
+        "L0H0": 0.1138,
+        "L0H1": 0.0448,
+        "L0MLP": 0.3474,
+        "L1H0": -0.1139,
+        "L1H1": 0.2626,
+        "L1MLP": 0.4674
+      }
+    },
+    {
+      "pos": 17,
+      "input_char": "歲",
+      "target_char": "月",
+      "target_en": "moon / month",
+      "p_total": 0.29811,
+      "p_vocab": 0.20502,
+      "p_copy_target": 0.09309,
+      "total_copy_mass": 0.21808,
+      "best_src_dist": 14,
+      "contrib": {
+        "bias": 1.5886,
+        "embed": 2.6783,
+        "L0H0": -0.1622,
+        "L0H1": 0.1884,
+        "L0MLP": 0.5773,
+        "L1H0": -0.0879,
+        "L1H1": 0.0747,
+        "L1MLP": 0.4704
+      }
+    },
+    {
+      "pos": 18,
+      "input_char": "月",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.65871,
+      "p_vocab": 0.23447,
+      "p_copy_target": 0.42424,
+      "total_copy_mass": 0.45283,
+      "best_src_dist": 14,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": 0.2617,
+        "L0H0": 0.1362,
+        "L0H1": -0.0518,
+        "L0MLP": 0.8642,
+        "L1H0": 0.1691,
+        "L1H1": 0.1792,
+        "L1MLP": 0.2186
+      }
+    },
+    {
+      "pos": 19,
+      "input_char": "。",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.74607,
+      "p_vocab": 0.03476,
+      "p_copy_target": 0.71131,
+      "total_copy_mass": 0.78061,
+      "best_src_dist": 8,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 1.3992,
+        "L0H0": -0.518,
+        "L0H1": 0.1538,
+        "L0MLP": 0.2523,
+        "L1H0": 0.1462,
+        "L1H1": 0.8528,
+        "L1MLP": 0.0368
+      }
+    },
+    {
+      "pos": 20,
+      "input_char": "\n",
+      "target_char": "每",
+      "target_en": "every / each",
+      "p_total": 0.01084,
+      "p_vocab": 0.01084,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.45735,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": -0.4276,
+        "embed": 1.7874,
+        "L0H0": 0.1144,
+        "L0H1": -0.1268,
+        "L0MLP": 0.5681,
+        "L1H0": 0.104,
+        "L1H1": -0.0259,
+        "L1MLP": 0.0697
+      }
+    },
+    {
+      "pos": 21,
+      "input_char": "每",
+      "target_char": "月",
+      "target_en": "moon / month",
+      "p_total": 0.05012,
+      "p_vocab": 0.04892,
+      "p_copy_target": 0.0012,
+      "total_copy_mass": 0.035,
+      "best_src_dist": 3,
+      "contrib": {
+        "bias": 1.5886,
+        "embed": 1.8259,
+        "L0H0": 0.2601,
+        "L0H1": 0.2594,
+        "L0MLP": 0.4768,
+        "L1H0": -0.0466,
+        "L1H1": 0.3583,
+        "L1MLP": -0.1618
+      }
+    },
+    {
+      "pos": 22,
+      "input_char": "月",
+      "target_char": "不",
+      "target_en": "not",
+      "p_total": 0.00611,
+      "p_vocab": 0.00611,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.29061,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.6978,
+        "embed": -0.3312,
+        "L0H0": -0.2801,
+        "L0H1": 0.5588,
+        "L0MLP": 0.2391,
+        "L1H0": 0.1751,
+        "L1H1": 0.0696,
+        "L1MLP": 0.2113
+      }
+    },
+    {
+      "pos": 23,
+      "input_char": "不",
+      "target_char": "會",
+      "target_en": "will / can / meet",
+      "p_total": 0.03901,
+      "p_vocab": 0.03901,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.02079,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": -0.3682,
+        "embed": 2.003,
+        "L0H0": 0.0039,
+        "L0H1": 0.013,
+        "L0MLP": 0.756,
+        "L1H0": 0.3458,
+        "L1H1": -0.2972,
+        "L1MLP": 0.8006
+      }
+    },
+    {
+      "pos": 24,
+      "input_char": "會",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.28446,
+      "p_vocab": 0.07044,
+      "p_copy_target": 0.21401,
+      "total_copy_mass": 0.26567,
+      "best_src_dist": 10,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": -0.4431,
+        "L0H0": 0.4817,
+        "L0H1": -0.3085,
+        "L0MLP": -0.3187,
+        "L1H0": 0.6821,
+        "L1H1": 0.1356,
+        "L1MLP": -0.2124
+      }
+    },
+    {
+      "pos": 25,
+      "input_char": "。",
+      "target_char": "還",
+      "target_en": "still / return",
+      "p_total": 0.00145,
+      "p_vocab": 0.00145,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.84747,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 1.4457,
+        "embed": 0.639,
+        "L0H0": 0.2199,
+        "L0H1": -0.0373,
+        "L0MLP": 0.0564,
+        "L1H0": -0.3253,
+        "L1H1": -0.3886,
+        "L1MLP": 0.1312
+      }
+    },
+    {
+      "pos": 26,
+      "input_char": "還",
+      "target_char": "是",
+      "target_en": "is / be",
+      "p_total": 0.13567,
+      "p_vocab": 0.13567,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.05335,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 1.2752,
+        "embed": 2.4269,
+        "L0H0": 0.4807,
+        "L0H1": 0.233,
+        "L0MLP": 0.633,
+        "L1H0": 0.0654,
+        "L1H1": -0.0995,
+        "L1MLP": 0.6018
+      }
+    },
+    {
+      "pos": 27,
+      "input_char": "是",
+      "target_char": "女",
+      "target_en": "woman / daughter",
+      "p_total": 0.00014,
+      "p_vocab": 0.00014,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.182,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": -1.4863,
+        "embed": -0.0999,
+        "L0H0": -0.1633,
+        "L0H1": -0.278,
+        "L0MLP": 0.0536,
+        "L1H0": -0.1602,
+        "L1H1": -0.1745,
+        "L1MLP": 0.0815
+      }
+    },
+    {
+      "pos": 28,
+      "input_char": "女",
+      "target_char": "兒",
+      "target_en": "child / -er",
+      "p_total": 0.8982,
+      "p_vocab": 0.8982,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.00632,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 1.2863,
+        "embed": 4.2421,
+        "L0H0": 0.9344,
+        "L0H1": 0.2363,
+        "L0MLP": 1.9805,
+        "L1H0": 0.0674,
+        "L1H1": -0.1207,
+        "L1MLP": 0.2739
+      }
+    },
+    {
+      "pos": 29,
+      "input_char": "兒",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.02535,
+      "p_vocab": 0.00636,
+      "p_copy_target": 0.01899,
+      "total_copy_mass": 0.08493,
+      "best_src_dist": 14,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 0.1243,
+        "L0H0": -0.0219,
+        "L0H1": 0.0993,
+        "L0MLP": -0.3786,
+        "L1H0": 0.3117,
+        "L1H1": 0.1682,
+        "L1MLP": 0.1156
+      }
+    },
+    {
+      "pos": 30,
+      "input_char": "\n",
+      "target_char": "我",
+      "target_en": "I / me",
+      "p_total": 0.12053,
+      "p_vocab": 0.12053,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.28942,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 3.1671,
+        "embed": 1.2771,
+        "L0H0": 0.2204,
+        "L0H1": -0.1899,
+        "L0MLP": -0.1046,
+        "L1H0": -0.0474,
+        "L1H1": -0.0596,
+        "L1MLP": 0.0093
+      }
+    },
+    {
+      "pos": 31,
+      "input_char": "我",
+      "target_char": "記",
+      "target_en": "remember",
+      "p_total": 0.01962,
+      "p_vocab": 0.01962,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.04618,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.6005,
+        "embed": 1.425,
+        "L0H0": 0.3148,
+        "L0H1": 0.1237,
+        "L0MLP": 0.0206,
+        "L1H0": 0.4909,
+        "L1H1": -0.1137,
+        "L1MLP": 0.4008
+      }
+    },
+    {
+      "pos": 32,
+      "input_char": "記",
+      "target_char": "得",
+      "target_en": "get / must",
+      "p_total": 0.9541,
+      "p_vocab": 0.9541,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.0016,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.8396,
+        "embed": 5.5179,
+        "L0H0": 0.7968,
+        "L0H1": 0.0499,
+        "L0MLP": 1.1142,
+        "L1H0": -0.0271,
+        "L1H1": -0.0375,
+        "L1MLP": 1.2683
+      }
+    },
+    {
+      "pos": 33,
+      "input_char": "得",
+      "target_char": "你",
+      "target_en": "you",
+      "p_total": 0.23045,
+      "p_vocab": 0.23045,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.09077,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 2.8869,
+        "embed": 0.5883,
+        "L0H0": 1.3301,
+        "L0H1": 0.187,
+        "L0MLP": 0.2608,
+        "L1H0": 0.2348,
+        "L1H1": 0.2009,
+        "L1MLP": 0.194
+      }
+    },
+    {
+      "pos": 34,
+      "input_char": "你",
+      "target_char": "說",
+      "target_en": "speak / say",
+      "p_total": 0.07092,
+      "p_vocab": 0.07092,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.11287,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 0.5932,
+        "embed": 3.0234,
+        "L0H0": 0.3294,
+        "L0H1": 0.2473,
+        "L0MLP": 0.1057,
+        "L1H0": 0.702,
+        "L1H1": 0.0391,
+        "L1MLP": -0.2073
+      }
+    },
+    {
+      "pos": 35,
+      "input_char": "說",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.17407,
+      "p_vocab": 0.15647,
+      "p_copy_target": 0.0176,
+      "total_copy_mass": 0.0923,
+      "best_src_dist": 10,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": 0.5296,
+        "L0H0": 0.4774,
+        "L0H1": -0.0981,
+        "L0MLP": 0.8872,
+        "L1H0": -0.2418,
+        "L1H1": -0.1398,
+        "L1MLP": -0.0838
+      }
+    },
+    {
+      "pos": 36,
+      "input_char": "。",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.67394,
+      "p_vocab": 0.03334,
+      "p_copy_target": 0.6406,
+      "total_copy_mass": 0.71069,
+      "best_src_dist": 25,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 1.3275,
+        "L0H0": -0.0881,
+        "L0H1": -0.028,
+        "L0MLP": 0.1679,
+        "L1H0": 0.2825,
+        "L1H1": 0.5821,
+        "L1MLP": -0.1704
+      }
+    },
+    {
+      "pos": 37,
+      "input_char": "\n",
+      "target_char": "一",
+      "target_en": "one",
+      "p_total": 0.07818,
+      "p_vocab": 0.02941,
+      "p_copy_target": 0.04877,
+      "total_copy_mass": 0.28982,
+      "best_src_dist": 31,
+      "contrib": {
+        "bias": 1.8311,
+        "embed": 0.7213,
+        "L0H0": 0.0094,
+        "L0H1": 0.1,
+        "L0MLP": 0.1771,
+        "L1H0": -0.0564,
+        "L1H1": 0.047,
+        "L1MLP": 0.0631
+      }
+    },
+    {
+      "pos": 38,
+      "input_char": "一",
+      "target_char": "年",
+      "target_en": "year",
+      "p_total": 0.25274,
+      "p_vocab": 0.19354,
+      "p_copy_target": 0.0592,
+      "total_copy_mass": 0.26791,
+      "best_src_dist": 29,
+      "contrib": {
+        "bias": 2.047,
+        "embed": 1.7995,
+        "L0H0": 0.4179,
+        "L0H1": 0.1149,
+        "L0MLP": 0.9175,
+        "L1H0": -0.165,
+        "L1H1": 0.2407,
+        "L1MLP": 0.5685
+      }
+    },
+    {
+      "pos": 39,
+      "input_char": "年",
+      "target_char": "一",
+      "target_en": "one",
+      "p_total": 0.3424,
+      "p_vocab": 0.0073,
+      "p_copy_target": 0.3351,
+      "total_copy_mass": 0.6177,
+      "best_src_dist": 31,
+      "contrib": {
+        "bias": 1.8311,
+        "embed": -0.2579,
+        "L0H0": 0.4322,
+        "L0H1": 0.107,
+        "L0MLP": -0.4457,
+        "L1H0": 0.2956,
+        "L1H1": 0.1472,
+        "L1MLP": 0.0348
+      }
+    },
+    {
+      "pos": 40,
+      "input_char": "一",
+      "target_char": "歲",
+      "target_en": "years / age",
+      "p_total": 0.037,
+      "p_vocab": 0.03642,
+      "p_copy_target": 0.00058,
+      "total_copy_mass": 0.50349,
+      "best_src_dist": 38,
+      "contrib": {
+        "bias": 0.7175,
+        "embed": 1.7483,
+        "L0H0": 0.394,
+        "L0H1": 0.1522,
+        "L0MLP": 0.5278,
+        "L1H0": -0.0213,
+        "L1H1": 0.01,
+        "L1MLP": 0.492
+      }
+    },
+    {
+      "pos": 41,
+      "input_char": "歲",
+      "target_char": "一",
+      "target_en": "one",
+      "p_total": 0.23031,
+      "p_vocab": 0.00143,
+      "p_copy_target": 0.22887,
+      "total_copy_mass": 0.61795,
+      "best_src_dist": 1,
+      "contrib": {
+        "bias": 1.8311,
+        "embed": -0.5358,
+        "L0H0": 0.4373,
+        "L0H1": 0.0521,
+        "L0MLP": -0.3106,
+        "L1H0": 0.0391,
+        "L1H1": 0.1679,
+        "L1MLP": -0.1279
+      }
+    },
+    {
+      "pos": 42,
+      "input_char": "一",
+      "target_char": "年",
+      "target_en": "year",
+      "p_total": 0.27879,
+      "p_vocab": 0.12722,
+      "p_copy_target": 0.15157,
+      "total_copy_mass": 0.4663,
+      "best_src_dist": 3,
+      "contrib": {
+        "bias": 2.047,
+        "embed": 1.6226,
+        "L0H0": 0.3396,
+        "L0H1": 0.5043,
+        "L0MLP": 0.1955,
+        "L1H0": 0.2306,
+        "L1H1": -0.0475,
+        "L1MLP": 0.2997
+      }
+    },
+    {
+      "pos": 43,
+      "input_char": "年",
+      "target_char": "。",
+      "target_en": "period .",
+      "p_total": 0.49456,
+      "p_vocab": 0.21645,
+      "p_copy_target": 0.27811,
+      "total_copy_mass": 0.65862,
+      "best_src_dist": 33,
+      "contrib": {
+        "bias": 4.0619,
+        "embed": 0.5056,
+        "L0H0": 0.3409,
+        "L0H1": -0.0621,
+        "L0MLP": 0.817,
+        "L1H0": 1.3598,
+        "L1H1": -0.0632,
+        "L1MLP": -0.0206
+      }
+    },
+    {
+      "pos": 44,
+      "input_char": "。",
+      "target_char": "\n",
+      "target_en": "newline",
+      "p_total": 0.77118,
+      "p_vocab": 0.02211,
+      "p_copy_target": 0.74906,
+      "total_copy_mass": 0.80621,
+      "best_src_dist": 7,
+      "contrib": {
+        "bias": 2.2535,
+        "embed": 1.4018,
+        "L0H0": -0.4839,
+        "L0H1": 0.0245,
+        "L0MLP": 0.2076,
+        "L1H0": 0.0695,
+        "L1H1": 0.8511,
+        "L1MLP": -0.0495
+      }
+    },
+    {
+      "pos": 45,
+      "input_char": "\n",
+      "target_char": "我",
+      "target_en": "I / me",
+      "p_total": 0.10545,
+      "p_vocab": 0.08709,
+      "p_copy_target": 0.01837,
+      "total_copy_mass": 0.47304,
+      "best_src_dist": 14,
+      "contrib": {
+        "bias": 3.1671,
+        "embed": 1.097,
+        "L0H0": 0.137,
+        "L0H1": -0.1142,
+        "L0MLP": 0.0137,
+        "L1H0": 0.072,
+        "L1H1": -0.1228,
+        "L1MLP": 0.009
+      }
+    },
+    {
+      "pos": 46,
+      "input_char": "我",
+      "target_char": "愛",
+      "target_en": "love",
+      "p_total": 0.05256,
+      "p_vocab": 0.05256,
+      "p_copy_target": 0.0,
+      "total_copy_mass": 0.16116,
+      "best_src_dist": null,
+      "contrib": {
+        "bias": 2.3392,
+        "embed": 1.346,
+        "L0H0": -0.0896,
+        "L0H1": 0.1606,
+        "L0MLP": -0.0092,
+        "L1H0": 0.1628,
+        "L1H1": -0.1994,
+        "L1MLP": 0.5648
+      }
+    }
+  ]
+}

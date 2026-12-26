@@ -1,0 +1,751 @@
+{
+  "elapsed_sec": 2.25,
+  "live_cdn_provenance": {
+    "cdn_url": "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
+    "html_bytes": 3436677,
+    "html_sha256": "b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982",
+    "matches_reported_sha256": true,
+    "num_tensors_verified": 31,
+    "total_float32_values": 638976,
+    "exact_bit_matches": 638976,
+    "max_abs_diff": 0.0,
+    "mismatched_tensors": [],
+    "vocab_exact_match": true,
+    "config_exact_match": true
+  },
+  "external_corpus_coverage": {
+    "classical_tang_native_trad": {
+      "source": "MIT chinese-poetry (Tang 300 + Complete Tang vol. 0–1; native zh-Hant, zero conversion; mixes jueju/lushi/gushi/yuefu)",
+      "total_poems_scanned": 2366,
+      "total_chars": 135531,
+      "overall_vocab_coverage": 0.5542,
+      "content_only_vocab_coverage": 0.4394,
+      "oov_rate": 0.4458,
+      "eligible_poems_ge50pct_cov": 1645,
+      "eligible_poems_ge60pct_cov": 819
+    },
+    "romantic_song_ci_trad_mapped": {
+      "source": "MIT chinese-poetry (Song Ci 300 + Complete Song Ci vol. 0; clean vocab-scoped S->T map)",
+      "total_poems_scanned": 1280,
+      "total_chars": 106759,
+      "overall_vocab_coverage": 0.6091,
+      "content_only_vocab_coverage": 0.4986,
+      "oov_rate": 0.3909,
+      "eligible_poems_ge50pct_cov": 1212,
+      "eligible_poems_ge60pct_cov": 753
+    },
+    "romantic_huajianji_trad_mapped": {
+      "source": "MIT chinese-poetry (Five Dynasties Huajianji vols 1–5; clean vocab-scoped S->T map)",
+      "total_poems_scanned": 248,
+      "total_chars": 12972,
+      "overall_vocab_coverage": 0.5944,
+      "content_only_vocab_coverage": 0.4923,
+      "oov_rate": 0.4056,
+      "eligible_poems_ge50pct_cov": 218,
+      "eligible_poems_ge60pct_cov": 118
+    },
+    "vernacular_yuanqu_trad_mapped": {
+      "source": "MIT chinese-poetry (Yuan Qu vernacular lyrics first 1,500; stage-directions stripped + clean vocab-scoped S->T map)",
+      "total_poems_scanned": 1500,
+      "total_chars": 105991,
+      "overall_vocab_coverage": 0.605,
+      "content_only_vocab_coverage": 0.5305,
+      "oov_rate": 0.395,
+      "eligible_poems_ge50pct_cov": 1265,
+      "eligible_poems_ge60pct_cov": 769
+    }
+  },
+  "s2t_converter_audit": {
+    "active_unambiguous_char_mappings": 111,
+    "hair_compound_disambiguations": 15,
+    "excluded_ambiguous_chars": [
+      "里 (id=239 in vocab)",
+      "发 (發 OOV vs 髮 in vocab)",
+      "余 (OOV vs 餘)",
+      "只 (id=168 in vocab)"
+    ],
+    "yuanqu_stage_directions_stripped": true
+  },
+  "external_eval_set": {
+    "poetry_commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+    "n_poems": 400,
+    "genre_counts": {
+      "classical_tang_native_trad": 132,
+      "romantic_song_ci_trad_mapped": 113,
+      "romantic_huajianji_trad_mapped": 33,
+      "vernacular_yuanqu_trad_mapped": 122
+    },
+    "in_vocab_targets": 10706,
+    "punct_targets": 2288,
+    "punct_6char_targets": 3267,
+    "copy_in_ctx_targets": 2625,
+    "content_copy_in_ctx_targets": 563,
+    "padded_poems_count": 81,
+    "baseline_ext_nll": 4.9598,
+    "baseline_ext_punct_nll": 1.9471,
+    "baseline_ext_punct_6char_nll": 1.9206,
+    "baseline_ext_copy_nll": 2.2203,
+    "baseline_ext_content_copy_nll": 4.4338,
+    "baseline_ext_copy_mass": 0.1404
+  },
+  "D1_external_128_shapley_zero": {
+    "ext_poem_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.1086,
+          "ci95_lo": 0.0995,
+          "ci95_hi": 0.1178
+        },
+        "L0H1": {
+          "point": 0.0648,
+          "ci95_lo": 0.0578,
+          "ci95_hi": 0.0724
+        },
+        "L1H0": {
+          "point": 0.0392,
+          "ci95_lo": 0.032,
+          "ci95_hi": 0.0466
+        },
+        "L1H1": {
+          "point": 0.0707,
+          "ci95_lo": 0.0629,
+          "ci95_hi": 0.078
+        },
+        "L0MLP": {
+          "point": 0.2176,
+          "ci95_lo": 0.2051,
+          "ci95_hi": 0.2292
+        },
+        "L1MLP": {
+          "point": 0.0211,
+          "ci95_lo": 0.0162,
+          "ci95_hi": 0.0261
+        },
+        "Pointer": {
+          "point": 0.0374,
+          "ci95_lo": 0.0242,
+          "ci95_hi": 0.0505
+        }
+      },
+      "L0H0_L1H0_interaction": -0.0297,
+      "L0H0_L0MLP_interaction": -0.0099,
+      "efficiency_err": 1.5543122344752192e-15
+    },
+    "ext_punct_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.2357,
+          "ci95_lo": 0.2175,
+          "ci95_hi": 0.2548
+        },
+        "L0H1": {
+          "point": 0.159,
+          "ci95_lo": 0.1453,
+          "ci95_hi": 0.1743
+        },
+        "L1H0": {
+          "point": -0.0031,
+          "ci95_lo": -0.0268,
+          "ci95_hi": 0.0206
+        },
+        "L1H1": {
+          "point": -0.1059,
+          "ci95_lo": -0.1181,
+          "ci95_hi": -0.0936
+        },
+        "L0MLP": {
+          "point": 1.0482,
+          "ci95_lo": 1.0263,
+          "ci95_hi": 1.0717
+        },
+        "L1MLP": {
+          "point": 0.1922,
+          "ci95_lo": 0.1845,
+          "ci95_hi": 0.2001
+        },
+        "Pointer": {
+          "point": 0.0547,
+          "ci95_lo": 0.0426,
+          "ci95_hi": 0.0675
+        }
+      },
+      "L0H0_L1H0_interaction": -0.1691,
+      "L0H0_L0MLP_interaction": 0.1017,
+      "efficiency_err": 1.3322676295501878e-15
+    },
+    "ext_copy_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.1144,
+          "ci95_lo": 0.0996,
+          "ci95_hi": 0.1303
+        },
+        "L0H1": {
+          "point": 0.0653,
+          "ci95_lo": 0.0546,
+          "ci95_hi": 0.0771
+        },
+        "L1H0": {
+          "point": -0.0258,
+          "ci95_lo": -0.0448,
+          "ci95_hi": -0.0065
+        },
+        "L1H1": {
+          "point": 0.0847,
+          "ci95_lo": 0.0677,
+          "ci95_hi": 0.0999
+        },
+        "L0MLP": {
+          "point": 0.6487,
+          "ci95_lo": 0.6213,
+          "ci95_hi": 0.6777
+        },
+        "L1MLP": {
+          "point": 0.104,
+          "ci95_lo": 0.0958,
+          "ci95_hi": 0.1121
+        },
+        "Pointer": {
+          "point": 0.573,
+          "ci95_lo": 0.5315,
+          "ci95_hi": 0.6147
+        }
+      },
+      "L0H0_L1H0_interaction": -0.1341,
+      "L0H0_L0MLP_interaction": 0.0674,
+      "efficiency_err": 1.7763568394002505e-15
+    },
+    "ext_content_copy_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.0769,
+          "ci95_lo": 0.0377,
+          "ci95_hi": 0.1173
+        },
+        "L0H1": {
+          "point": 0.0278,
+          "ci95_lo": -0.0,
+          "ci95_hi": 0.0588
+        },
+        "L1H0": {
+          "point": 0.117,
+          "ci95_lo": 0.0832,
+          "ci95_hi": 0.1481
+        },
+        "L1H1": {
+          "point": -0.0342,
+          "ci95_lo": -0.0617,
+          "ci95_hi": -0.0081
+        },
+        "L0MLP": {
+          "point": -0.0671,
+          "ci95_lo": -0.1039,
+          "ci95_hi": -0.0285
+        },
+        "L1MLP": {
+          "point": 0.0532,
+          "ci95_lo": 0.03,
+          "ci95_hi": 0.0762
+        },
+        "Pointer": {
+          "point": 1.3099,
+          "ci95_lo": 1.1784,
+          "ci95_hi": 1.4363
+        }
+      },
+      "L0H0_L1H0_interaction": -0.002,
+      "L0H0_L0MLP_interaction": -0.0132,
+      "efficiency_err": 1.1102230246251565e-15
+    }
+  },
+  "D1_external_128_shapley_mean": {
+    "ext_poem_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.0771,
+          "ci95_lo": 0.0709,
+          "ci95_hi": 0.0836
+        },
+        "L0H1": {
+          "point": 0.0214,
+          "ci95_lo": 0.0175,
+          "ci95_hi": 0.0256
+        },
+        "L1H0": {
+          "point": 0.1219,
+          "ci95_lo": 0.1161,
+          "ci95_hi": 0.1279
+        },
+        "L1H1": {
+          "point": -0.0319,
+          "ci95_lo": -0.0356,
+          "ci95_hi": -0.0281
+        },
+        "L0MLP": {
+          "point": 0.1655,
+          "ci95_lo": 0.1561,
+          "ci95_hi": 0.1754
+        },
+        "L1MLP": {
+          "point": 0.0004,
+          "ci95_lo": -0.0013,
+          "ci95_hi": 0.0021
+        },
+        "Pointer": {
+          "point": 0.0588,
+          "ci95_lo": 0.0482,
+          "ci95_hi": 0.0696
+        }
+      },
+      "L0H0_L1H0_interaction": -0.0455,
+      "L0H0_L0MLP_interaction": -0.026,
+      "efficiency_err": 1.887379141862766e-15
+    },
+    "ext_punct_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.3551,
+          "ci95_lo": 0.3408,
+          "ci95_hi": 0.3692
+        },
+        "L0H1": {
+          "point": 0.0425,
+          "ci95_lo": 0.0327,
+          "ci95_hi": 0.0524
+        },
+        "L1H0": {
+          "point": 0.6067,
+          "ci95_lo": 0.5854,
+          "ci95_hi": 0.6253
+        },
+        "L1H1": {
+          "point": -0.2739,
+          "ci95_lo": -0.2818,
+          "ci95_hi": -0.267
+        },
+        "L0MLP": {
+          "point": 0.3944,
+          "ci95_lo": 0.3762,
+          "ci95_hi": 0.412
+        },
+        "L1MLP": {
+          "point": 0.0241,
+          "ci95_lo": 0.0201,
+          "ci95_hi": 0.0276
+        },
+        "Pointer": {
+          "point": 0.0831,
+          "ci95_lo": 0.0719,
+          "ci95_hi": 0.0956
+        }
+      },
+      "L0H0_L1H0_interaction": -0.1948,
+      "L0H0_L0MLP_interaction": 0.0118,
+      "efficiency_err": 2.220446049250313e-16
+    },
+    "ext_copy_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.2031,
+          "ci95_lo": 0.1921,
+          "ci95_hi": 0.2142
+        },
+        "L0H1": {
+          "point": 0.0498,
+          "ci95_lo": 0.0418,
+          "ci95_hi": 0.0574
+        },
+        "L1H0": {
+          "point": 0.3577,
+          "ci95_lo": 0.3423,
+          "ci95_hi": 0.3718
+        },
+        "L1H1": {
+          "point": -0.0399,
+          "ci95_lo": -0.0509,
+          "ci95_hi": -0.0285
+        },
+        "L0MLP": {
+          "point": 0.4562,
+          "ci95_lo": 0.4327,
+          "ci95_hi": 0.4785
+        },
+        "L1MLP": {
+          "point": 0.0071,
+          "ci95_lo": 0.0043,
+          "ci95_hi": 0.0099
+        },
+        "Pointer": {
+          "point": 0.6036,
+          "ci95_lo": 0.5727,
+          "ci95_hi": 0.634
+        }
+      },
+      "L0H0_L1H0_interaction": -0.1213,
+      "L0H0_L0MLP_interaction": -0.0231,
+      "efficiency_err": 2.220446049250313e-15
+    },
+    "ext_content_copy_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.0704,
+          "ci95_lo": 0.0389,
+          "ci95_hi": 0.0979
+        },
+        "L0H1": {
+          "point": 0.089,
+          "ci95_lo": 0.0667,
+          "ci95_hi": 0.1094
+        },
+        "L1H0": {
+          "point": 0.0154,
+          "ci95_lo": -0.0067,
+          "ci95_hi": 0.0379
+        },
+        "L1H1": {
+          "point": 0.0373,
+          "ci95_lo": 0.0248,
+          "ci95_hi": 0.0497
+        },
+        "L0MLP": {
+          "point": 0.106,
+          "ci95_lo": 0.064,
+          "ci95_hi": 0.1486
+        },
+        "L1MLP": {
+          "point": 0.0153,
+          "ci95_lo": 0.0071,
+          "ci95_hi": 0.0234
+        },
+        "Pointer": {
+          "point": 1.1699,
+          "ci95_lo": 1.0654,
+          "ci95_hi": 1.2827
+        }
+      },
+      "L0H0_L1H0_interaction": 0.0023,
+      "L0H0_L0MLP_interaction": -0.031,
+      "efficiency_err": 1.3322676295501878e-15
+    }
+  },
+  "D1_external_128_shapley_mean_symmetric_all7": {
+    "ext_poem_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.0745,
+          "ci95_lo": 0.0675,
+          "ci95_hi": 0.0808
+        },
+        "L0H1": {
+          "point": 0.0194,
+          "ci95_lo": 0.015,
+          "ci95_hi": 0.0234
+        },
+        "L1H0": {
+          "point": 0.1187,
+          "ci95_lo": 0.1129,
+          "ci95_hi": 0.1246
+        },
+        "L1H1": {
+          "point": -0.0319,
+          "ci95_lo": -0.0356,
+          "ci95_hi": -0.0284
+        },
+        "L0MLP": {
+          "point": 0.1626,
+          "ci95_lo": 0.1535,
+          "ci95_hi": 0.1724
+        },
+        "L1MLP": {
+          "point": 0.0008,
+          "ci95_lo": -0.001,
+          "ci95_hi": 0.0025
+        },
+        "Pointer": {
+          "point": 0.0574,
+          "ci95_lo": 0.0513,
+          "ci95_hi": 0.0638
+        }
+      },
+      "L0H0_L1H0_interaction": -0.0426,
+      "L0H0_L0MLP_interaction": -0.0245,
+      "efficiency_err": 5.551115123125783e-16
+    },
+    "ext_punct_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.3451,
+          "ci95_lo": 0.3303,
+          "ci95_hi": 0.3588
+        },
+        "L0H1": {
+          "point": 0.0406,
+          "ci95_lo": 0.0313,
+          "ci95_hi": 0.0497
+        },
+        "L1H0": {
+          "point": 0.5914,
+          "ci95_lo": 0.5738,
+          "ci95_hi": 0.61
+        },
+        "L1H1": {
+          "point": -0.2637,
+          "ci95_lo": -0.2708,
+          "ci95_hi": -0.2567
+        },
+        "L0MLP": {
+          "point": 0.3872,
+          "ci95_lo": 0.3696,
+          "ci95_hi": 0.4042
+        },
+        "L1MLP": {
+          "point": 0.0237,
+          "ci95_lo": 0.0203,
+          "ci95_hi": 0.027
+        },
+        "Pointer": {
+          "point": 0.0931,
+          "ci95_lo": 0.0845,
+          "ci95_hi": 0.1023
+        }
+      },
+      "L0H0_L1H0_interaction": -0.1808,
+      "L0H0_L0MLP_interaction": 0.0166,
+      "efficiency_err": 2.220446049250313e-16
+    },
+    "ext_copy_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.1909,
+          "ci95_lo": 0.1792,
+          "ci95_hi": 0.2016
+        },
+        "L0H1": {
+          "point": 0.0408,
+          "ci95_lo": 0.0338,
+          "ci95_hi": 0.0479
+        },
+        "L1H0": {
+          "point": 0.3384,
+          "ci95_lo": 0.3238,
+          "ci95_hi": 0.3524
+        },
+        "L1H1": {
+          "point": -0.0373,
+          "ci95_lo": -0.0465,
+          "ci95_hi": -0.027
+        },
+        "L0MLP": {
+          "point": 0.4316,
+          "ci95_lo": 0.4092,
+          "ci95_hi": 0.4539
+        },
+        "L1MLP": {
+          "point": 0.0084,
+          "ci95_lo": 0.0058,
+          "ci95_hi": 0.0108
+        },
+        "Pointer": {
+          "point": 0.3697,
+          "ci95_lo": 0.3491,
+          "ci95_hi": 0.3908
+        }
+      },
+      "L0H0_L1H0_interaction": -0.1105,
+      "L0H0_L0MLP_interaction": -0.0188,
+      "efficiency_err": 2.4424906541753444e-15
+    },
+    "ext_content_copy_neg_nll": {
+      "shapley": {
+        "L0H0": {
+          "point": 0.0541,
+          "ci95_lo": 0.03,
+          "ci95_hi": 0.0788
+        },
+        "L0H1": {
+          "point": 0.0628,
+          "ci95_lo": 0.0465,
+          "ci95_hi": 0.0808
+        },
+        "L1H0": {
+          "point": 0.0128,
+          "ci95_lo": -0.0089,
+          "ci95_hi": 0.0351
+        },
+        "L1H1": {
+          "point": 0.0319,
+          "ci95_lo": 0.022,
+          "ci95_hi": 0.0431
+        },
+        "L0MLP": {
+          "point": 0.0829,
+          "ci95_lo": 0.0439,
+          "ci95_hi": 0.1195
+        },
+        "L1MLP": {
+          "point": 0.0139,
+          "ci95_lo": 0.0064,
+          "ci95_hi": 0.0211
+        },
+        "Pointer": {
+          "point": 0.1701,
+          "ci95_lo": 0.1101,
+          "ci95_hi": 0.2309
+        }
+      },
+      "L0H0_L1H0_interaction": 0.002,
+      "L0H0_L0MLP_interaction": -0.0289,
+      "efficiency_err": 1.1102230246251565e-16
+    }
+  },
+  "D2_external_conditional_punct_redundancy": {
+    "zero": {
+      "punct_nll_on_on": 1.9471,
+      "punct_nll_off_on": 2.1215,
+      "punct_nll_on_off": 2.1261,
+      "punct_nll_off_off": 2.4993,
+      "L1H0_dmg_when_L0H0_ON": 0.179,
+      "L1H0_dmg_when_L0H0_OFF": 0.3778,
+      "backup_superadditivity": 0.1988
+    },
+    "mean": {
+      "punct_nll_on_on": 1.9471,
+      "punct_nll_off_on": 2.1657,
+      "punct_nll_on_off": 2.2871,
+      "punct_nll_off_off": 2.6448,
+      "L1H0_dmg_when_L0H0_ON": 0.34,
+      "L1H0_dmg_when_L0H0_OFF": 0.4791,
+      "backup_superadditivity": 0.1391
+    },
+    "matched_replace": {
+      "punct_nll_on_on": 1.9471,
+      "punct_nll_off_on": 2.2989,
+      "punct_nll_on_off": 2.3589,
+      "punct_nll_off_off": 2.8006,
+      "L1H0_dmg_when_L0H0_ON": 0.4118,
+      "L1H0_dmg_when_L0H0_OFF": 0.5018,
+      "backup_superadditivity": 0.09
+    }
+  },
+  "D3_external_split_key_isolation": {
+    "baseline": {
+      "ext_nll": 4.9598,
+      "delta_ext_nll": 0.0,
+      "ext_copy_nll": 2.2203,
+      "delta_ext_copy_nll": 0.0,
+      "copy_mass": 0.1404
+    },
+    "A_no_tfm_shift": {
+      "ext_nll": 5.0678,
+      "delta_ext_nll": 0.108,
+      "ext_copy_nll": 2.262,
+      "delta_ext_copy_nll": 0.0417,
+      "copy_mass": 0.1395
+    },
+    "B_no_ptr_shift": {
+      "ext_nll": 5.0473,
+      "delta_ext_nll": 0.0874,
+      "ext_copy_nll": 2.5057,
+      "delta_ext_copy_nll": 0.2855,
+      "copy_mass": 0.1441
+    },
+    "C_no_both_shift": {
+      "ext_nll": 5.1247,
+      "delta_ext_nll": 0.1649,
+      "ext_copy_nll": 2.4878,
+      "delta_ext_copy_nll": 0.2676,
+      "copy_mass": 0.1276
+    }
+  },
+  "D4_external_descriptor_vs_word": {
+    "no_both_desc": {
+      "ext_nll": 5.4319,
+      "delta_ext_nll": 0.4721,
+      "delta_ext_punct_nll": 0.0131,
+      "delta_ext_punct_4char_nll": 0.0131,
+      "delta_ext_punct_6char_nll": 0.3323
+    },
+    "no_input_desc": {
+      "ext_nll": 5.2994,
+      "delta_ext_nll": 0.3396,
+      "delta_ext_punct_nll": -0.3257,
+      "delta_ext_punct_4char_nll": -0.3257,
+      "delta_ext_punct_6char_nll": 0.0601
+    },
+    "no_output_desc": {
+      "ext_nll": 5.2026,
+      "delta_ext_nll": 0.2428,
+      "delta_ext_punct_nll": 0.0197,
+      "delta_ext_punct_4char_nll": 0.0197,
+      "delta_ext_punct_6char_nll": -0.0674
+    },
+    "no_both_word": {
+      "ext_nll": 5.4005,
+      "delta_ext_nll": 0.4406,
+      "delta_ext_punct_nll": 1.1501,
+      "delta_ext_punct_4char_nll": 1.1501,
+      "delta_ext_punct_6char_nll": 1.6789
+    }
+  },
+  "D5_external_rare_char_copy": {
+    "high_rank_0_50": {
+      "n_natural_repeat_occurrences": 216,
+      "mean_copy_prob": 0.01743,
+      "mean_vocab_prob": 0.04162,
+      "copy_to_vocab_ratio": 0.42
+    },
+    "mid_rank_51_200": {
+      "n_natural_repeat_occurrences": 221,
+      "mean_copy_prob": 0.01576,
+      "mean_vocab_prob": 0.007,
+      "copy_to_vocab_ratio": 2.25
+    },
+    "rare_rank_201_383": {
+      "n_natural_repeat_occurrences": 126,
+      "mean_copy_prob": 0.01443,
+      "mean_vocab_prob": 0.00098,
+      "copy_to_vocab_ratio": 14.74
+    }
+  },
+  "native_zero_conversion_tang_check": {
+    "n_native_tang_poems": 200,
+    "tang_corpus_form_breakdown": {
+      "5char_lushi_48": 482,
+      "7char_lushi_64": 172,
+      "jueju_24_or_32": 531,
+      "other_gushi_yuefu": 1181
+    },
+    "baseline_nll": 5.0657,
+    "delta_no_pointer_single_zero": -0.0126,
+    "delta_no_ptr_shift": 0.0649,
+    "exact_shapley_neg_nll": {
+      "zero": {
+        "L0H0": 0.1237,
+        "L0H1": 0.0813,
+        "L1H0": 0.061,
+        "L1H1": 0.0769,
+        "L0MLP": 0.2152,
+        "L1MLP": 0.0149,
+        "Pointer": -0.0347
+      },
+      "mean_ptr_disabled": {
+        "L0H0": 0.0669,
+        "L0H1": 0.0154,
+        "L1H0": 0.1373,
+        "L1H1": -0.0407,
+        "L0MLP": 0.1399,
+        "L1MLP": -0.0003,
+        "Pointer": -0.0142
+      },
+      "mean_symmetric_all7": {
+        "L0H0": 0.063,
+        "L0H1": 0.013,
+        "L1H0": 0.1275,
+        "L1H1": -0.0403,
+        "L0MLP": 0.1296,
+        "L1MLP": 0.0008,
+        "Pointer": -0.0009
+      }
+    }
+  }
+}

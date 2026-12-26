@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" style="background:#ffffff;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Segoe UI', sans-serif;">
+<title>Total Network Self-Repair vs RMSNorm Amplification</title>
+<rect width="1120" height="510" fill="#ffffff"/>
+<text x="28" y="28" font-size="11" font-weight="700" fill="#1d4ed8" letter-spacing="0.8">WORKSTREAM 4 · FIGURE H3</text>
+<text x="28" y="50" font-size="17.5" font-weight="700" fill="#0f172a">Total Network Self-Repair vs. Passive RMSNorm Amplification Across All Upstream Components</text>
+<text x="28" y="68" font-size="11.2" fill="#64748b">Comparing Joint All-Downstream Freeze (pure adaptive network compensation) against Final-RMSNorm Freeze (unembed-only) across Mean &amp; Zero</text>
+<line x1="28" y1="78" x2="1092" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+
+<rect x="42" y="116" width="326" height="320" fill="#f8fafc" stroke="#e2e8f0" rx="4"/>
+<text x="205.0" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">A. Generated Poems — Overall (n=1,000)</text>
+<line x1="222.4" y1="124" x2="222.4" y2="412" stroke="#64748b" stroke-width="1.2"/>
+<line x1="92.7" y1="124" x2="92.7" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="92.7" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.12</text>
+<line x1="179.2" y1="124" x2="179.2" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="179.2" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.04</text>
+<line x1="265.6" y1="124" x2="265.6" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="265.6" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">+0.04</text>
+<line x1="352.0" y1="124" x2="352.0" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="352.0" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">+0.12</text>
+<text x="92" y="154" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0H0</text>
+<rect x="120.9" y="138.0" width="101.5" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="119.6" y="146.5" width="102.8" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="222.4" y="155.0" width="6.8" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="222.4" y="163.5" width="7.4" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="92" y="201" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0H1</text>
+<rect x="199.8" y="185.0" width="22.6" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="198.6" y="193.5" width="23.8" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="222.4" y="202.0" width="7.4" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="222.4" y="210.5" width="3.2" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="92" y="248" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0MLP</text>
+<rect x="170.7" y="232.0" width="51.6" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="196.2" y="240.5" width="26.2" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="222.4" y="249.0" width="50.9" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="222.4" y="257.5" width="39.7" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="92" y="295" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1H0</text>
+<rect x="207.0" y="279.0" width="15.3" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="207.6" y="287.5" width="14.7" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="222.4" y="296.0" width="6.1" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="222.4" y="304.5" width="5.5" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="92" y="342" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1H1</text>
+<rect x="212.9" y="326.0" width="9.5" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="216.1" y="334.5" width="6.3" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="222.4" y="343.0" width="2.1" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="222.4" y="351.5" width="2.7" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="92" y="389" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1MLP</text>
+<rect x="206.7" y="373.0" width="15.7" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="201.9" y="381.5" width="20.5" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="222.4" y="390.0" width="16.8" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="222.4" y="398.5" width="13.0" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<rect x="397" y="116" width="326" height="320" fill="#f8fafc" stroke="#e2e8f0" rx="4"/>
+<text x="560.0" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">B. Generated Poems — Punctuation (n=1,000)</text>
+<line x1="624.9" y1="124" x2="624.9" y2="412" stroke="#64748b" stroke-width="1.2"/>
+<line x1="453.9" y1="124" x2="453.9" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="453.9" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.25</text>
+<line x1="538.2" y1="124" x2="538.2" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="538.2" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.13</text>
+<line x1="622.6" y1="124" x2="622.6" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="622.6" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.00</text>
+<line x1="707.0" y1="124" x2="707.0" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="707.0" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">+0.12</text>
+<text x="447" y="154" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0H0</text>
+<rect x="493.3" y="138.0" width="131.6" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="466.7" y="146.5" width="158.2" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="596.5" y="155.0" width="28.4" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="615.0" y="163.5" width="9.9" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="447" y="201" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0H1</text>
+<rect x="598.2" y="185.0" width="26.8" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="569.4" y="193.5" width="55.5" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="615.0" y="202.0" width="9.9" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="618.1" y="210.5" width="6.8" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="447" y="248" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0MLP</text>
+<rect x="621.1" y="232.0" width="3.8" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="624.9" y="240.5" width="50.2" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="621.6" y="249.0" width="3.3" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="618.4" y="257.5" width="6.5" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="447" y="295" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1H0</text>
+<rect x="599.5" y="279.0" width="25.4" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="607.2" y="287.5" width="17.7" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="615.4" y="296.0" width="9.5" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="614.4" y="304.5" width="10.5" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="447" y="342" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1H1</text>
+<rect x="618.1" y="326.0" width="6.9" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="617.3" y="334.5" width="7.6" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="619.2" y="343.0" width="5.7" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="617.0" y="351.5" width="7.9" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="447" y="389" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1MLP</text>
+<rect x="613.3" y="373.0" width="11.6" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="597.1" y="381.5" width="27.8" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="622.4" y="390.0" width="2.5" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="623.0" y="398.5" width="1.9" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<rect x="752" y="116" width="326" height="320" fill="#f8fafc" stroke="#e2e8f0" rx="4"/>
+<text x="915.0" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">C. External Human Poetry — Punctuation (n=400)</text>
+<line x1="982.5" y1="124" x2="982.5" y2="412" stroke="#64748b" stroke-width="1.2"/>
+<line x1="810.2" y1="124" x2="810.2" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="810.2" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.26</text>
+<line x1="894.1" y1="124" x2="894.1" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="894.1" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.13</text>
+<line x1="978.1" y1="124" x2="978.1" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="978.1" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">-0.01</text>
+<line x1="1062.0" y1="124" x2="1062.0" y2="412" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="1062.0" y="427" text-anchor="middle" font-size="8.6" fill="#64748b">+0.12</text>
+<text x="802" y="154" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0H0</text>
+<rect x="895.8" y="138.0" width="86.7" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="854.8" y="146.5" width="127.7" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="978.6" y="155.0" width="3.9" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="981.9" y="163.5" width="1.2" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="802" y="201" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0H1</text>
+<rect x="982.5" y="185.0" width="11.7" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="949.0" y="193.5" width="33.5" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="982.5" y="202.0" width="1.5" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="982.5" y="210.5" width="1.2" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="802" y="248" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L0MLP</text>
+<rect x="904.3" y="232.0" width="78.2" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="821.3" y="240.5" width="161.2" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="976.7" y="249.0" width="5.8" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="869.6" y="257.5" width="112.8" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="802" y="295" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1H0</text>
+<rect x="939.6" y="279.0" width="42.8" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="951.0" y="287.5" width="31.5" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="974.2" y="296.0" width="8.3" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="978.2" y="304.5" width="4.3" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="802" y="342" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1H1</text>
+<rect x="982.5" y="326.0" width="10.0" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="982.5" y="334.5" width="10.5" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="982.5" y="343.0" width="1.2" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="982.5" y="351.5" width="6.8" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<text x="802" y="389" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">L1MLP</text>
+<rect x="982.5" y="373.0" width="3.8" height="7" rx="1.2" fill="#0f766e" opacity="0.88"/>
+<rect x="982.5" y="381.5" width="1.3" height="7" rx="1.2" fill="#1d4ed8" opacity="0.88"/>
+<rect x="981.8" y="390.0" width="1.2" height="7" rx="1.2" fill="#d97706" opacity="0.88"/>
+<rect x="982.4" y="398.5" width="1.2" height="7" rx="1.2" fill="#dc2626" opacity="0.88"/>
+<rect x="52" y="464" width="11" height="11" rx="2" fill="#0f766e"/>
+<text x="68" y="473.5" font-size="10" fill="#334155">Joint Network Adaptive Repair (Mean, γ_final unembed frozen)</text>
+<rect x="520" y="464" width="11" height="11" rx="2" fill="#1d4ed8"/>
+<text x="536" y="473.5" font-size="10" fill="#334155">Joint Network Adaptive Repair (Zero, γ_final unembed frozen)</text>
+<rect x="52" y="484" width="11" height="11" rx="2" fill="#d97706"/>
+<text x="68" y="493.5" font-size="10" fill="#334155">Final-RMSNorm Unembed Rescaling Effect (Mean)</text>
+<rect x="520" y="484" width="11" height="11" rx="2" fill="#dc2626"/>
+<text x="536" y="493.5" font-size="10" fill="#334155">Final-RMSNorm Unembed Rescaling Effect (Zero)</text>
+</svg>
