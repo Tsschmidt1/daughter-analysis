@@ -65,6 +65,7 @@ Use this table to trace any claim directly to its source code and raw numerical 
 | **Exploratory self-repair Exp A–D (`19` causal pairs, RMSNorm controls)** | `self_repair_study/src/run_self_repair_study.py`, `run_l0mlp_l1h1_supplement.py` | `self_repair_study/results/self_repair_results.json`, `l0mlp_l1h1_supplement.json` | `sr_fig1`–`sr_fig3` |
 | **20-replica randomization battery & runtime QK/OV surgery** | `self_repair_study/src/run_randomization_screen.py`, `run_rigorous_randomization.py` | `self_repair_study/results/randomization_screening.json`, `rigorous_randomization_and_anatomy.json` | `sr_fig4`, `sr_fig5` |
 | **Selective KL-minimal `d = 1` attention localization** | `self_repair_study/src/run_d1_localization.py` | `self_repair_study/results/d1_localization_results.json` | Reported in `SELF_REPAIR_REPORT.md` §5.1 |
+| **All-token, false-positive punct & AUROC discrimination audit** | `self_repair_study/src/run_punct_bias_audit.py` | `self_repair_study/results/punct_bias_audit.json` | Reported in `SELF_REPAIR_REPORT.md` §5.2 |
 
 ---
 

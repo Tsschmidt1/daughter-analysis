@@ -142,25 +142,44 @@ def check_numerical_and_report_invariants() -> None:
     sup = json.loads((SELF_REPAIR_ROOT / "results" / "l0mlp_l1h1_supplement.json").read_text(encoding="utf-8"))
     rig = json.loads((SELF_REPAIR_ROOT / "results" / "rigorous_randomization_and_anatomy.json").read_text(encoding="utf-8"))
     d1 = json.loads((SELF_REPAIR_ROOT / "results" / "d1_localization_results.json").read_text(encoding="utf-8"))
+    pb = json.loads((SELF_REPAIR_ROOT / "results" / "punct_bias_audit.json").read_text(encoding="utf-8"))
     for ds_name in ("generated", "external"):
         fp_sr = sr[ds_name]["dataset_fingerprint"]
         fp_sup = sup[ds_name]["dataset_fingerprint"]
         fp_rig = rig[ds_name]["dataset_fingerprint"]
         fp_d1 = d1[ds_name]["dataset_fingerprint"]
-        assert fp_sr and fp_sr == fp_sup == fp_rig == fp_d1, (
-            f"Self-repair dataset fingerprint mismatch ({ds_name}): {fp_sr}/{fp_sup}/{fp_rig}/{fp_d1}"
+        fp_pb = pb[ds_name]["dataset_fingerprint"]
+        assert fp_sr and fp_sr == fp_sup == fp_rig == fp_d1 == fp_pb, (
+            f"Self-repair dataset fingerprint mismatch ({ds_name}): {fp_sr}/{fp_sup}/{fp_rig}/{fp_d1}/{fp_pb}"
         )
-    assert sr["external"]["n_eval_ref_overlap"] == 0 and rig["external"]["n_eval_ref_overlap"] == 0 and d1["external"]["n_eval_ref_overlap"] == 0
+    assert (
+        sr["external"]["n_eval_ref_overlap"] == 0
+        and rig["external"]["n_eval_ref_overlap"] == 0
+        and d1["external"]["n_eval_ref_overlap"] == 0
+        and pb["external"]["n_eval_ref_overlap"] == 0
+    )
 
-    # Exact consistency between self_repair_results.json, rigorous_randomization_and_anatomy.json, and d1_localization_results.json
+    # Exact consistency between self_repair_results.json, rigorous_randomization_and_anatomy.json, d1_localization, and punct_bias_audit
     for ds_name in ("generated", "external"):
         v_sr = sr[ds_name]["exp_AB_compensation_map"]["pos_mean"]["pairs"]["L0H0->L1H0"]["punct"]["clamp_delta_nll"]["mean"]
         v_rig = rig[ds_name]["randomization_battery"]["original"]["clamp_free_punct"]
         v_d1 = d1[ds_name]["free_rms"]["ref_total_clamp_AV"]["mean"]
+        v_pb = pb[ds_name]["modes"]["pos_mean"]["clampAV_deltas"]["nll_punct"]["mean"]
         assert abs(v_sr - v_rig) < 1e-4, f"Self-repair A-D vs rigorous mismatch ({ds_name}): {v_sr} vs {v_rig}"
         assert abs(v_sr - v_d1) < 1e-4, f"Self-repair A-D vs d1_localization mismatch ({ds_name}): {v_sr} vs {v_d1}"
+        assert abs(v_sr - v_pb) < 1e-4, f"Self-repair A-D vs punct_bias_audit mismatch ({ds_name}): {v_sr} vs {v_pb}"
+        # Verify all-token parity for pos_mean & matched_replace_3x
+        all_sr_pm = sr[ds_name]["exp_AB_compensation_map"]["pos_mean"]["pairs"]["L0H0->L1H0"]["all"]["clamp_delta_nll"]["mean"]
+        all_pb_pm = pb[ds_name]["modes"]["pos_mean"]["clampAV_deltas"]["nll_all"]["mean"]
+        all_sr_rp = sr[ds_name]["exp_AB_compensation_map"]["matched_replace"]["pairs"]["L0H0->L1H0"]["all"]["clamp_delta_nll"]["mean"]
+        all_pb_rp = pb[ds_name]["modes"]["matched_replace_3x"]["clampAV_deltas"]["nll_all"]["mean"]
+        assert abs(all_sr_pm - all_pb_pm) < 1e-4, f"All-token pos_mean mismatch ({ds_name}): {all_sr_pm} vs {all_pb_pm}"
+        assert abs(all_sr_rp - all_pb_rp) < 1e-4, f"All-token repl mismatch ({ds_name}): {all_sr_rp} vs {all_pb_rp}"
         # Verify KL-minimal projection leaves non-d1 conditional distribution invariant
         assert d1[ds_name]["free_rms"]["interventions"]["cap_d1_le_clean"]["diagnostics"]["non_d1_cond_tv_vs_abl"] == 0.0
+        # Verify rand_L1H0_QK worsens all-token NLL and drops AUROC (resolving punct-only NLL paradox)
+        assert pb[ds_name]["rand_L1H0_QK_svd_20rep"]["delta_vs_clean"]["nll_all"] > 0.0
+        assert pb[ds_name]["rand_L1H0_QK_svd_20rep"]["delta_vs_clean"]["dAUROC"] < 0.0
 
     # Manuscript-vs-JSON consistency checks
     paper_txt = (REPO_ROOT / "PAPER_I_REPORT.md").read_text(encoding="utf-8")
@@ -172,6 +191,8 @@ def check_numerical_and_report_invariants() -> None:
     assert f"{rig['generated']['circuit_anatomy']['runtime_qk_ov_clamping']['free_rms']['clamp_V_only_OV_part']['ci95_hi']:+.4f}".replace("+0.", "+.").replace("-0.", "-.") in sr_txt
     assert f"{d1['generated']['free_rms']['interventions']['cap_d1_le_clean']['loss_vs_abl_vfree']['mean']:+.4f}" in sr_txt
     assert f"{d1['external']['free_rms']['interventions']['cap_d1_le_clean']['loss_vs_abl_vfree']['mean']:+.4f}" in sr_txt
+    assert f"{pb['generated']['modes']['pos_mean']['clampAV_deltas']['dAUROC']:+.4f}" in sr_txt
+    assert f"{pb['external']['modes']['matched_replace_3x']['clampAV_deltas']['nll_all']['mean']:+.4f}" in sr_txt
 
     print("[PASS] All Paper I, Self-Repair, cross-study fingerprint, float64 q-value, and manuscript invariants verified.")
 

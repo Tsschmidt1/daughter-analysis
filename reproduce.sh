@@ -44,12 +44,13 @@ run_figures() {
 
 run_self_repair() {
   run_fetch
-  echo "==> Running standalone Self-Repair Study (Exp A–D + 20-replica randomization + d=1 localization)..."
+  echo "==> Running standalone Self-Repair Study (Exp A–D + 20-replica randomization + d=1 localization + punct-bias audit)..."
   "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_self_repair_study.py"
   "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_l0mlp_l1h1_supplement.py"
   "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_randomization_screen.py"
   "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_rigorous_randomization.py"
   "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_d1_localization.py"
+  "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_punct_bias_audit.py"
 }
 
 run_verify() {

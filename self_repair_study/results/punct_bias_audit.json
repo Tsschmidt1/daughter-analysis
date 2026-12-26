@@ -1,0 +1,1107 @@
+{
+  "generated": {
+    "n_docs": 600,
+    "n_valid": 28200,
+    "n_punct": 5636,
+    "n_nonpunct": 22564,
+    "dataset_fingerprint": "c32ce3f73f2ddd43",
+    "n_eval_ref_overlap": 0,
+    "clean": {
+      "nll_all": 2.52199,
+      "nll_punct": 1.25616,
+      "nll_nonpunct": 2.83817,
+      "mean_P_punct_all": 0.17053,
+      "mean_P_punct_on_TRUE": 0.52147,
+      "mean_P_punct_on_NONPUNCT_FP": 0.08287,
+      "prob_gap_TP_minus_FP": 0.4386,
+      "logodds_on_TRUE": 0.06481,
+      "logodds_on_NONPUNCT_FP": -3.65044,
+      "logodds_gap_TP_minus_FP": 3.71525,
+      "hard_argmax_FP_rate": 0.11895,
+      "hard_argmax_TP_rate": 0.80571,
+      "punct_AUROC": 0.93489,
+      "punct_AP": 0.79509,
+      "punct_BCE": 0.2586
+    },
+    "modes": {
+      "pos_mean": {
+        "conds": {
+          "abl_free": {
+            "nll_all": 2.66511,
+            "nll_punct": 1.5756,
+            "nll_nonpunct": 2.93724,
+            "mean_P_punct_all": 0.14217,
+            "mean_P_punct_on_TRUE": 0.40847,
+            "mean_P_punct_on_NONPUNCT_FP": 0.07566,
+            "prob_gap_TP_minus_FP": 0.33281,
+            "logodds_on_TRUE": -0.49858,
+            "logodds_on_NONPUNCT_FP": -3.71608,
+            "logodds_gap_TP_minus_FP": 3.21751,
+            "hard_argmax_FP_rate": 0.10171,
+            "hard_argmax_TP_rate": 0.66341,
+            "punct_AUROC": 0.91127,
+            "punct_AP": 0.72549,
+            "punct_BCE": 0.30934
+          },
+          "abl_clampAV": {
+            "nll_all": 2.70501,
+            "nll_punct": 1.78375,
+            "nll_nonpunct": 2.93512,
+            "mean_P_punct_all": 0.12929,
+            "mean_P_punct_on_TRUE": 0.36497,
+            "mean_P_punct_on_NONPUNCT_FP": 0.07043,
+            "prob_gap_TP_minus_FP": 0.29454,
+            "logodds_on_TRUE": -0.77906,
+            "logodds_on_NONPUNCT_FP": -3.71442,
+            "logodds_gap_TP_minus_FP": 2.93536,
+            "hard_argmax_FP_rate": 0.09192,
+            "hard_argmax_TP_rate": 0.59315,
+            "punct_AUROC": 0.89005,
+            "punct_AP": 0.68842,
+            "punct_BCE": 0.34522
+          },
+          "abl_clampA": {
+            "nll_all": 2.71226,
+            "nll_punct": 1.81213,
+            "nll_nonpunct": 2.93709,
+            "mean_P_punct_all": 0.12658,
+            "mean_P_punct_on_TRUE": 0.3508,
+            "mean_P_punct_on_NONPUNCT_FP": 0.07057,
+            "prob_gap_TP_minus_FP": 0.28022,
+            "logodds_on_TRUE": -0.84139,
+            "logodds_on_NONPUNCT_FP": -3.67633,
+            "logodds_gap_TP_minus_FP": 2.83494,
+            "hard_argmax_FP_rate": 0.09333,
+            "hard_argmax_TP_rate": 0.58073,
+            "punct_AUROC": 0.88763,
+            "punct_AP": 0.67876,
+            "punct_BCE": 0.35041
+          },
+          "abl_clampV": {
+            "nll_all": 2.66545,
+            "nll_punct": 1.56782,
+            "nll_nonpunct": 2.93961,
+            "mean_P_punct_all": 0.14358,
+            "mean_P_punct_on_TRUE": 0.41803,
+            "mean_P_punct_on_NONPUNCT_FP": 0.07503,
+            "prob_gap_TP_minus_FP": 0.343,
+            "logodds_on_TRUE": -0.46069,
+            "logodds_on_NONPUNCT_FP": -3.74671,
+            "logodds_gap_TP_minus_FP": 3.28602,
+            "hard_argmax_FP_rate": 0.10189,
+            "hard_argmax_TP_rate": 0.67175,
+            "punct_AUROC": 0.91155,
+            "punct_AP": 0.72931,
+            "punct_BCE": 0.30779
+          },
+          "abl_cap_d1": {
+            "nll_all": 2.6865,
+            "nll_punct": 1.66791,
+            "nll_nonpunct": 2.94092,
+            "mean_P_punct_all": 0.13643,
+            "mean_P_punct_on_TRUE": 0.38321,
+            "mean_P_punct_on_NONPUNCT_FP": 0.07479,
+            "prob_gap_TP_minus_FP": 0.30842,
+            "logodds_on_TRUE": -0.63846,
+            "logodds_on_NONPUNCT_FP": -3.67187,
+            "logodds_gap_TP_minus_FP": 3.03341,
+            "hard_argmax_FP_rate": 0.09808,
+            "hard_argmax_TP_rate": 0.62864,
+            "punct_AUROC": 0.90093,
+            "punct_AP": 0.70519,
+            "punct_BCE": 0.32609
+          }
+        },
+        "clampAV_deltas": {
+          "nll_all": {
+            "mean": 0.0399,
+            "ci95_lo": 0.03601,
+            "ci95_hi": 0.0439,
+            "se": 0.00204
+          },
+          "nll_punct": {
+            "mean": 0.20815,
+            "ci95_lo": 0.19321,
+            "ci95_hi": 0.22341,
+            "se": 0.0076
+          },
+          "nll_nonpunct": {
+            "mean": -0.00212,
+            "ci95_lo": -0.00524,
+            "ci95_hi": 0.00084,
+            "se": 0.00159
+          },
+          "dP_punct_on_TRUE_pp": 4.35,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.523,
+          "dHard_FP_pp": 0.979,
+          "dHard_TP_pp": 7.026,
+          "logodds_true": {
+            "mean": 0.28048,
+            "ci95_lo": 0.26111,
+            "ci95_hi": 0.30171,
+            "se": 0.01059
+          },
+          "logodds_fp": {
+            "mean": -0.00166,
+            "ci95_lo": -0.01262,
+            "ci95_hi": 0.0084,
+            "se": 0.0053
+          },
+          "selective_logodds_gap": 0.28214,
+          "dAUROC": 0.02122,
+          "dAP": 0.03707,
+          "dBCE_saved": 0.03588
+        },
+        "qk_only_deltas": {
+          "nll_all": 0.04715,
+          "nll_punct": 0.23653,
+          "nll_nonpunct": -0.00015,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.509,
+          "dAUROC": 0.02364,
+          "dBCE_saved": 0.04107
+        },
+        "d1_cap_deltas": {
+          "nll_all": {
+            "mean": 0.02139,
+            "ci95_lo": 0.01949,
+            "ci95_hi": 0.02344,
+            "se": 0.00098
+          },
+          "nll_punct": {
+            "mean": 0.09231,
+            "ci95_lo": 0.08548,
+            "ci95_hi": 0.09906,
+            "se": 0.00353
+          },
+          "nll_nonpunct": {
+            "mean": 0.00368,
+            "ci95_lo": 0.00233,
+            "ci95_hi": 0.00501,
+            "se": 0.00068
+          },
+          "dP_punct_on_NONPUNCT_FP_pp": 0.087,
+          "dAUROC": 0.01034,
+          "dBCE_saved": 0.01675
+        }
+      },
+      "zero": {
+        "conds": {
+          "abl_free": {
+            "nll_all": 2.66575,
+            "nll_punct": 1.46446,
+            "nll_nonpunct": 2.96581,
+            "mean_P_punct_all": 0.15503,
+            "mean_P_punct_on_TRUE": 0.44991,
+            "mean_P_punct_on_NONPUNCT_FP": 0.08138,
+            "prob_gap_TP_minus_FP": 0.36853,
+            "logodds_on_TRUE": -0.2986,
+            "logodds_on_NONPUNCT_FP": -3.7152,
+            "logodds_gap_TP_minus_FP": 3.41659,
+            "hard_argmax_FP_rate": 0.11142,
+            "hard_argmax_TP_rate": 0.71966,
+            "punct_AUROC": 0.91621,
+            "punct_AP": 0.74049,
+            "punct_BCE": 0.29391
+          },
+          "abl_clampAV": {
+            "nll_all": 2.6848,
+            "nll_punct": 1.49053,
+            "nll_nonpunct": 2.9831,
+            "mean_P_punct_all": 0.16759,
+            "mean_P_punct_on_TRUE": 0.44532,
+            "mean_P_punct_on_NONPUNCT_FP": 0.09822,
+            "prob_gap_TP_minus_FP": 0.34711,
+            "logodds_on_TRUE": -0.3178,
+            "logodds_on_NONPUNCT_FP": -3.46777,
+            "logodds_gap_TP_minus_FP": 3.14997,
+            "hard_argmax_FP_rate": 0.14403,
+            "hard_argmax_TP_rate": 0.70901,
+            "punct_AUROC": 0.89207,
+            "punct_AP": 0.68952,
+            "punct_BCE": 0.31794
+          },
+          "abl_clampA": {
+            "nll_all": 2.69183,
+            "nll_punct": 1.45866,
+            "nll_nonpunct": 2.99985,
+            "mean_P_punct_all": 0.17304,
+            "mean_P_punct_on_TRUE": 0.45421,
+            "mean_P_punct_on_NONPUNCT_FP": 0.10281,
+            "prob_gap_TP_minus_FP": 0.3514,
+            "logodds_on_TRUE": -0.26373,
+            "logodds_on_NONPUNCT_FP": -3.39474,
+            "logodds_gap_TP_minus_FP": 3.13101,
+            "hard_argmax_FP_rate": 0.14864,
+            "hard_argmax_TP_rate": 0.71451,
+            "punct_AUROC": 0.89191,
+            "punct_AP": 0.68675,
+            "punct_BCE": 0.31652
+          },
+          "abl_clampV": {
+            "nll_all": 2.66729,
+            "nll_punct": 1.48287,
+            "nll_nonpunct": 2.96314,
+            "mean_P_punct_all": 0.15457,
+            "mean_P_punct_on_TRUE": 0.44424,
+            "mean_P_punct_on_NONPUNCT_FP": 0.08222,
+            "prob_gap_TP_minus_FP": 0.36202,
+            "logodds_on_TRUE": -0.33003,
+            "logodds_on_NONPUNCT_FP": -3.70441,
+            "logodds_gap_TP_minus_FP": 3.37438,
+            "hard_argmax_FP_rate": 0.11434,
+            "hard_argmax_TP_rate": 0.71984,
+            "punct_AUROC": 0.91275,
+            "punct_AP": 0.73514,
+            "punct_BCE": 0.29846
+          },
+          "abl_cap_d1": {
+            "nll_all": 2.68293,
+            "nll_punct": 1.51339,
+            "nll_nonpunct": 2.97505,
+            "mean_P_punct_all": 0.1558,
+            "mean_P_punct_on_TRUE": 0.43167,
+            "mean_P_punct_on_NONPUNCT_FP": 0.08689,
+            "prob_gap_TP_minus_FP": 0.34478,
+            "logodds_on_TRUE": -0.38575,
+            "logodds_on_NONPUNCT_FP": -3.59967,
+            "logodds_gap_TP_minus_FP": 3.21392,
+            "hard_argmax_FP_rate": 0.12334,
+            "hard_argmax_TP_rate": 0.70209,
+            "punct_AUROC": 0.90437,
+            "punct_AP": 0.71447,
+            "punct_BCE": 0.30858
+          }
+        },
+        "clampAV_deltas": {
+          "nll_all": {
+            "mean": 0.01905,
+            "ci95_lo": 0.01555,
+            "ci95_hi": 0.02289,
+            "se": 0.00191
+          },
+          "nll_punct": {
+            "mean": 0.02606,
+            "ci95_lo": 0.0127,
+            "ci95_hi": 0.03861,
+            "se": 0.00657
+          },
+          "nll_nonpunct": {
+            "mean": 0.0173,
+            "ci95_lo": 0.01375,
+            "ci95_hi": 0.02115,
+            "se": 0.0019
+          },
+          "dP_punct_on_TRUE_pp": 0.459,
+          "dP_punct_on_NONPUNCT_FP_pp": -1.684,
+          "dHard_FP_pp": -3.261,
+          "dHard_TP_pp": 1.065,
+          "logodds_true": {
+            "mean": 0.01919,
+            "ci95_lo": -0.00165,
+            "ci95_hi": 0.03894,
+            "se": 0.01053
+          },
+          "logodds_fp": {
+            "mean": -0.24743,
+            "ci95_lo": -0.25837,
+            "ci95_hi": -0.23583,
+            "se": 0.00581
+          },
+          "selective_logodds_gap": 0.26662,
+          "dAUROC": 0.02414,
+          "dAP": 0.05097,
+          "dBCE_saved": 0.02403
+        },
+        "qk_only_deltas": {
+          "nll_all": 0.02608,
+          "nll_punct": -0.0058,
+          "nll_nonpunct": 0.03404,
+          "dP_punct_on_NONPUNCT_FP_pp": -2.143,
+          "dAUROC": 0.0243,
+          "dBCE_saved": 0.02261
+        },
+        "d1_cap_deltas": {
+          "nll_all": {
+            "mean": 0.01718,
+            "ci95_lo": 0.01539,
+            "ci95_hi": 0.01898,
+            "se": 0.00094
+          },
+          "nll_punct": {
+            "mean": 0.04893,
+            "ci95_lo": 0.04265,
+            "ci95_hi": 0.05481,
+            "se": 0.0031
+          },
+          "nll_nonpunct": {
+            "mean": 0.00925,
+            "ci95_lo": 0.00763,
+            "ci95_hi": 0.01084,
+            "se": 0.00081
+          },
+          "dP_punct_on_NONPUNCT_FP_pp": -0.551,
+          "dAUROC": 0.01184,
+          "dBCE_saved": 0.01467
+        }
+      },
+      "matched_replace_3x": {
+        "conds": {
+          "abl_free": {
+            "nll_all": 2.80029,
+            "nll_punct": 1.67401,
+            "nll_nonpunct": 3.08161,
+            "mean_P_punct_all": 0.14613,
+            "mean_P_punct_on_TRUE": 0.38478,
+            "mean_P_punct_on_NONPUNCT_FP": 0.08652,
+            "prob_gap_TP_minus_FP": 0.29827,
+            "logodds_on_TRUE": -0.65274,
+            "logodds_on_NONPUNCT_FP": -3.47272,
+            "logodds_gap_TP_minus_FP": 2.81998,
+            "hard_argmax_FP_rate": 0.13659,
+            "hard_argmax_TP_rate": 0.67276,
+            "punct_AUROC": 0.8857,
+            "punct_AP": 0.66662,
+            "punct_BCE": 0.33772
+          },
+          "abl_clampAV": {
+            "nll_all": 2.82053,
+            "nll_punct": 1.80966,
+            "nll_nonpunct": 3.07302,
+            "mean_P_punct_all": 0.14334,
+            "mean_P_punct_on_TRUE": 0.36323,
+            "mean_P_punct_on_NONPUNCT_FP": 0.08841,
+            "prob_gap_TP_minus_FP": 0.27482,
+            "logodds_on_TRUE": -0.8178,
+            "logodds_on_NONPUNCT_FP": -3.44493,
+            "logodds_gap_TP_minus_FP": 2.62713,
+            "hard_argmax_FP_rate": 0.13712,
+            "hard_argmax_TP_rate": 0.62751,
+            "punct_AUROC": 0.86215,
+            "punct_AP": 0.62227,
+            "punct_BCE": 0.36829
+          },
+          "abl_clampA": {
+            "nll_all": 2.84304,
+            "nll_punct": 1.83614,
+            "nll_nonpunct": 3.09454,
+            "mean_P_punct_all": 0.14425,
+            "mean_P_punct_on_TRUE": 0.35291,
+            "mean_P_punct_on_NONPUNCT_FP": 0.09213,
+            "prob_gap_TP_minus_FP": 0.26077,
+            "logodds_on_TRUE": -0.86745,
+            "logodds_on_NONPUNCT_FP": -3.37254,
+            "logodds_gap_TP_minus_FP": 2.50509,
+            "hard_argmax_FP_rate": 0.14461,
+            "hard_argmax_TP_rate": 0.61994,
+            "punct_AUROC": 0.85355,
+            "punct_AP": 0.60097,
+            "punct_BCE": 0.37692
+          },
+          "abl_clampV": {
+            "nll_all": 2.78274,
+            "nll_punct": 1.64473,
+            "nll_nonpunct": 3.06699,
+            "mean_P_punct_all": 0.14701,
+            "mean_P_punct_on_TRUE": 0.39711,
+            "mean_P_punct_on_NONPUNCT_FP": 0.08455,
+            "prob_gap_TP_minus_FP": 0.31256,
+            "logodds_on_TRUE": -0.59396,
+            "logodds_on_NONPUNCT_FP": -3.52079,
+            "logodds_gap_TP_minus_FP": 2.92683,
+            "hard_argmax_FP_rate": 0.13106,
+            "hard_argmax_TP_rate": 0.6798,
+            "punct_AUROC": 0.89143,
+            "punct_AP": 0.68124,
+            "punct_BCE": 0.33075
+          },
+          "abl_cap_d1": {
+            "nll_all": 2.8163,
+            "nll_punct": 1.73638,
+            "nll_nonpunct": 3.08605,
+            "mean_P_punct_all": 0.14428,
+            "mean_P_punct_on_TRUE": 0.36798,
+            "mean_P_punct_on_NONPUNCT_FP": 0.0884,
+            "prob_gap_TP_minus_FP": 0.27958,
+            "logodds_on_TRUE": -0.74781,
+            "logodds_on_NONPUNCT_FP": -3.42323,
+            "logodds_gap_TP_minus_FP": 2.67542,
+            "hard_argmax_FP_rate": 0.139,
+            "hard_argmax_TP_rate": 0.64946,
+            "punct_AUROC": 0.87377,
+            "punct_AP": 0.6445,
+            "punct_BCE": 0.35159
+          }
+        },
+        "clampAV_deltas": {
+          "nll_all": {
+            "mean": 0.02023,
+            "ci95_lo": 0.01654,
+            "ci95_hi": 0.02386,
+            "se": 0.00186
+          },
+          "nll_punct": {
+            "mean": 0.13565,
+            "ci95_lo": 0.12222,
+            "ci95_hi": 0.1481,
+            "se": 0.00657
+          },
+          "nll_nonpunct": {
+            "mean": -0.00859,
+            "ci95_lo": -0.01178,
+            "ci95_hi": -0.00549,
+            "se": 0.00164
+          },
+          "dP_punct_on_TRUE_pp": 2.155,
+          "dP_punct_on_NONPUNCT_FP_pp": -0.189,
+          "dHard_FP_pp": -0.053,
+          "dHard_TP_pp": 4.525,
+          "logodds_true": {
+            "mean": 0.16506,
+            "ci95_lo": 0.14721,
+            "ci95_hi": 0.18356,
+            "se": 0.0093
+          },
+          "logodds_fp": {
+            "mean": -0.02779,
+            "ci95_lo": -0.03779,
+            "ci95_hi": -0.01859,
+            "se": 0.00507
+          },
+          "selective_logodds_gap": 0.19285,
+          "dAUROC": 0.02355,
+          "dAP": 0.04435,
+          "dBCE_saved": 0.03057
+        },
+        "qk_only_deltas": {
+          "nll_all": 0.04275,
+          "nll_punct": 0.16213,
+          "nll_nonpunct": 0.01293,
+          "dP_punct_on_NONPUNCT_FP_pp": -0.561,
+          "dAUROC": 0.03215,
+          "dBCE_saved": 0.0392
+        },
+        "d1_cap_deltas": {
+          "nll_all": {
+            "mean": 0.01601,
+            "ci95_lo": 0.01469,
+            "ci95_hi": 0.01748,
+            "se": 0.00073
+          },
+          "nll_punct": {
+            "mean": 0.06237,
+            "ci95_lo": 0.05772,
+            "ci95_hi": 0.06711,
+            "se": 0.00242
+          },
+          "nll_nonpunct": {
+            "mean": 0.00443,
+            "ci95_lo": 0.0031,
+            "ci95_hi": 0.00566,
+            "se": 0.00066
+          },
+          "dP_punct_on_NONPUNCT_FP_pp": -0.188,
+          "dAUROC": 0.01193,
+          "dBCE_saved": 0.01387
+        }
+      }
+    },
+    "rand_L1H0_QK_svd_20rep": {
+      "n_replicas": 20,
+      "mean": {
+        "nll_all": 2.54249,
+        "nll_punct": 1.11296,
+        "nll_nonpunct": 2.89956,
+        "mean_P_punct_all": 0.20425,
+        "mean_P_punct_on_TRUE": 0.59409,
+        "mean_P_punct_on_NONPUNCT_FP": 0.10688,
+        "prob_gap_TP_minus_FP": 0.48721,
+        "logodds_on_TRUE": 0.43219,
+        "logodds_on_NONPUNCT_FP": -3.67694,
+        "logodds_gap_TP_minus_FP": 4.10913,
+        "hard_argmax_FP_rate": 0.15874,
+        "hard_argmax_TP_rate": 0.84796,
+        "punct_AUROC": 0.92755,
+        "punct_AP": 0.77279,
+        "punct_BCE": 0.26452
+      },
+      "sd": {
+        "nll_all": 0.00036,
+        "nll_punct": 0.00134,
+        "nll_nonpunct": 0.00065,
+        "mean_P_punct_all": 0.00032,
+        "mean_P_punct_on_TRUE": 0.00064,
+        "mean_P_punct_on_NONPUNCT_FP": 0.00025,
+        "prob_gap_TP_minus_FP": 0.00042,
+        "logodds_on_TRUE": 0.00342,
+        "logodds_on_NONPUNCT_FP": 0.00477,
+        "logodds_gap_TP_minus_FP": 0.00587,
+        "hard_argmax_FP_rate": 0.00036,
+        "hard_argmax_TP_rate": 0.00109,
+        "punct_AUROC": 8e-05,
+        "punct_AP": 0.00026,
+        "punct_BCE": 0.00015
+      },
+      "delta_vs_clean": {
+        "nll_all": 0.0205,
+        "nll_punct": -0.1432,
+        "nll_nonpunct": 0.06139,
+        "hard_FP_pp": 3.979,
+        "dAUROC": -0.00734,
+        "dBCE": 0.00592
+      }
+    }
+  },
+  "external": {
+    "n_docs": 400,
+    "n_valid": 10667,
+    "n_punct": 2289,
+    "n_nonpunct": 8378,
+    "dataset_fingerprint": "382c3f96364eaee2",
+    "n_eval_ref_overlap": 0,
+    "clean": {
+      "nll_all": 4.9638,
+      "nll_punct": 1.95232,
+      "nll_nonpunct": 5.78658,
+      "mean_P_punct_all": 0.19535,
+      "mean_P_punct_on_TRUE": 0.408,
+      "mean_P_punct_on_NONPUNCT_FP": 0.13725,
+      "prob_gap_TP_minus_FP": 0.27075,
+      "logodds_on_TRUE": -0.44995,
+      "logodds_on_NONPUNCT_FP": -2.87603,
+      "logodds_gap_TP_minus_FP": 2.42608,
+      "hard_argmax_FP_rate": 0.21568,
+      "hard_argmax_TP_rate": 0.75623,
+      "punct_AUROC": 0.86678,
+      "punct_AP": 0.56581,
+      "punct_BCE": 0.35722
+    },
+    "modes": {
+      "pos_mean": {
+        "conds": {
+          "abl_free": {
+            "nll_all": 5.00902,
+            "nll_punct": 2.17641,
+            "nll_nonpunct": 5.78293,
+            "mean_P_punct_all": 0.16699,
+            "mean_P_punct_on_TRUE": 0.32824,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12294,
+            "prob_gap_TP_minus_FP": 0.20529,
+            "logodds_on_TRUE": -0.81838,
+            "logodds_on_NONPUNCT_FP": -2.94719,
+            "logodds_gap_TP_minus_FP": 2.12881,
+            "hard_argmax_FP_rate": 0.16412,
+            "hard_argmax_TP_rate": 0.51595,
+            "punct_AUROC": 0.846,
+            "punct_AP": 0.51359,
+            "punct_BCE": 0.3849
+          },
+          "abl_clampAV": {
+            "nll_all": 5.00925,
+            "nll_punct": 2.2055,
+            "nll_nonpunct": 5.77528,
+            "mean_P_punct_all": 0.16442,
+            "mean_P_punct_on_TRUE": 0.32596,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12029,
+            "prob_gap_TP_minus_FP": 0.20568,
+            "logodds_on_TRUE": -0.84975,
+            "logodds_on_NONPUNCT_FP": -2.92747,
+            "logodds_gap_TP_minus_FP": 2.07772,
+            "hard_argmax_FP_rate": 0.15887,
+            "hard_argmax_TP_rate": 0.52556,
+            "punct_AUROC": 0.84601,
+            "punct_AP": 0.51704,
+            "punct_BCE": 0.38949
+          },
+          "abl_clampA": {
+            "nll_all": 5.01707,
+            "nll_punct": 2.25838,
+            "nll_nonpunct": 5.77079,
+            "mean_P_punct_all": 0.15827,
+            "mean_P_punct_on_TRUE": 0.31014,
+            "mean_P_punct_on_NONPUNCT_FP": 0.11677,
+            "prob_gap_TP_minus_FP": 0.19337,
+            "logodds_on_TRUE": -0.92834,
+            "logodds_on_NONPUNCT_FP": -2.9355,
+            "logodds_gap_TP_minus_FP": 2.00716,
+            "hard_argmax_FP_rate": 0.14574,
+            "hard_argmax_TP_rate": 0.47663,
+            "punct_AUROC": 0.84247,
+            "punct_AP": 0.512,
+            "punct_BCE": 0.39601
+          },
+          "abl_clampV": {
+            "nll_all": 4.99979,
+            "nll_punct": 2.12357,
+            "nll_nonpunct": 5.78562,
+            "mean_P_punct_all": 0.17373,
+            "mean_P_punct_on_TRUE": 0.34472,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12702,
+            "prob_gap_TP_minus_FP": 0.2177,
+            "logodds_on_TRUE": -0.73842,
+            "logodds_on_NONPUNCT_FP": -2.934,
+            "logodds_gap_TP_minus_FP": 2.19558,
+            "hard_argmax_FP_rate": 0.17844,
+            "hard_argmax_TP_rate": 0.56488,
+            "punct_AUROC": 0.84878,
+            "punct_AP": 0.51733,
+            "punct_BCE": 0.37922
+          },
+          "abl_cap_d1": {
+            "nll_all": 5.01051,
+            "nll_punct": 2.21734,
+            "nll_nonpunct": 5.77365,
+            "mean_P_punct_all": 0.15976,
+            "mean_P_punct_on_TRUE": 0.31826,
+            "mean_P_punct_on_NONPUNCT_FP": 0.11646,
+            "prob_gap_TP_minus_FP": 0.2018,
+            "logodds_on_TRUE": -0.87566,
+            "logodds_on_NONPUNCT_FP": -2.97398,
+            "logodds_gap_TP_minus_FP": 2.09832,
+            "hard_argmax_FP_rate": 0.14657,
+            "hard_argmax_TP_rate": 0.49585,
+            "punct_AUROC": 0.85073,
+            "punct_AP": 0.5232,
+            "punct_BCE": 0.3868
+          }
+        },
+        "clampAV_deltas": {
+          "nll_all": {
+            "mean": 0.00023,
+            "ci95_lo": -0.00375,
+            "ci95_hi": 0.00414,
+            "se": 0.00198
+          },
+          "nll_punct": {
+            "mean": 0.02909,
+            "ci95_lo": 0.01514,
+            "ci95_hi": 0.04228,
+            "se": 0.00698
+          },
+          "nll_nonpunct": {
+            "mean": -0.00765,
+            "ci95_lo": -0.01112,
+            "ci95_hi": -0.00386,
+            "se": 0.00182
+          },
+          "dP_punct_on_TRUE_pp": 0.228,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.265,
+          "dHard_FP_pp": 0.525,
+          "dHard_TP_pp": -0.961,
+          "logodds_true": {
+            "mean": 0.03137,
+            "ci95_lo": 0.01294,
+            "ci95_hi": 0.04903,
+            "se": 0.00948
+          },
+          "logodds_fp": {
+            "mean": -0.01972,
+            "ci95_lo": -0.03019,
+            "ci95_hi": -0.00886,
+            "se": 0.00545
+          },
+          "selective_logodds_gap": 0.05109,
+          "dAUROC": -1e-05,
+          "dAP": -0.00345,
+          "dBCE_saved": 0.00459
+        },
+        "qk_only_deltas": {
+          "nll_all": 0.00805,
+          "nll_punct": 0.08197,
+          "nll_nonpunct": -0.01214,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.617,
+          "dAUROC": 0.00353,
+          "dBCE_saved": 0.01111
+        },
+        "d1_cap_deltas": {
+          "nll_all": {
+            "mean": 0.00149,
+            "ci95_lo": -0.00044,
+            "ci95_hi": 0.0034,
+            "se": 0.001
+          },
+          "nll_punct": {
+            "mean": 0.04093,
+            "ci95_lo": 0.0341,
+            "ci95_hi": 0.04844,
+            "se": 0.00365
+          },
+          "nll_nonpunct": {
+            "mean": -0.00929,
+            "ci95_lo": -0.01057,
+            "ci95_hi": -0.00799,
+            "se": 0.0007
+          },
+          "dP_punct_on_NONPUNCT_FP_pp": 0.648,
+          "dAUROC": -0.00473,
+          "dBCE_saved": 0.0019
+        }
+      },
+      "zero": {
+        "conds": {
+          "abl_free": {
+            "nll_all": 5.01859,
+            "nll_punct": 2.12983,
+            "nll_nonpunct": 5.80784,
+            "mean_P_punct_all": 0.17869,
+            "mean_P_punct_on_TRUE": 0.35582,
+            "mean_P_punct_on_NONPUNCT_FP": 0.13029,
+            "prob_gap_TP_minus_FP": 0.22553,
+            "logodds_on_TRUE": -0.68972,
+            "logodds_on_NONPUNCT_FP": -2.88153,
+            "logodds_gap_TP_minus_FP": 2.19181,
+            "hard_argmax_FP_rate": 0.1837,
+            "hard_argmax_TP_rate": 0.59284,
+            "punct_AUROC": 0.85332,
+            "punct_AP": 0.52891,
+            "punct_BCE": 0.37668
+          },
+          "abl_clampAV": {
+            "nll_all": 5.02933,
+            "nll_punct": 2.25657,
+            "nll_nonpunct": 5.78689,
+            "mean_P_punct_all": 0.16389,
+            "mean_P_punct_on_TRUE": 0.32086,
+            "mean_P_punct_on_NONPUNCT_FP": 0.121,
+            "prob_gap_TP_minus_FP": 0.19986,
+            "logodds_on_TRUE": -0.88222,
+            "logodds_on_NONPUNCT_FP": -2.91937,
+            "logodds_gap_TP_minus_FP": 2.03715,
+            "hard_argmax_FP_rate": 0.15469,
+            "hard_argmax_TP_rate": 0.50153,
+            "punct_AUROC": 0.84245,
+            "punct_AP": 0.51411,
+            "punct_BCE": 0.39581
+          },
+          "abl_clampA": {
+            "nll_all": 5.02781,
+            "nll_punct": 2.17712,
+            "nll_nonpunct": 5.80666,
+            "mean_P_punct_all": 0.17761,
+            "mean_P_punct_on_TRUE": 0.34613,
+            "mean_P_punct_on_NONPUNCT_FP": 0.13157,
+            "prob_gap_TP_minus_FP": 0.21455,
+            "logodds_on_TRUE": -0.74961,
+            "logodds_on_NONPUNCT_FP": -2.79201,
+            "logodds_gap_TP_minus_FP": 2.0424,
+            "hard_argmax_FP_rate": 0.17653,
+            "hard_argmax_TP_rate": 0.57143,
+            "punct_AUROC": 0.84548,
+            "punct_AP": 0.52096,
+            "punct_BCE": 0.38737
+          },
+          "abl_clampV": {
+            "nll_all": 5.01981,
+            "nll_punct": 2.20679,
+            "nll_nonpunct": 5.78837,
+            "mean_P_punct_all": 0.16565,
+            "mean_P_punct_on_TRUE": 0.33025,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12068,
+            "prob_gap_TP_minus_FP": 0.20957,
+            "logodds_on_TRUE": -0.82086,
+            "logodds_on_NONPUNCT_FP": -2.99122,
+            "logodds_gap_TP_minus_FP": 2.17036,
+            "hard_argmax_FP_rate": 0.15994,
+            "hard_argmax_TP_rate": 0.52206,
+            "punct_AUROC": 0.85036,
+            "punct_AP": 0.5229,
+            "punct_BCE": 0.38537
+          },
+          "abl_cap_d1": {
+            "nll_all": 5.01969,
+            "nll_punct": 2.16791,
+            "nll_nonpunct": 5.79884,
+            "mean_P_punct_all": 0.17225,
+            "mean_P_punct_on_TRUE": 0.34587,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12481,
+            "prob_gap_TP_minus_FP": 0.22107,
+            "logodds_on_TRUE": -0.74474,
+            "logodds_on_NONPUNCT_FP": -2.8877,
+            "logodds_gap_TP_minus_FP": 2.14296,
+            "hard_argmax_FP_rate": 0.16579,
+            "hard_argmax_TP_rate": 0.57667,
+            "punct_AUROC": 0.85646,
+            "punct_AP": 0.53866,
+            "punct_BCE": 0.37853
+          }
+        },
+        "clampAV_deltas": {
+          "nll_all": {
+            "mean": 0.01074,
+            "ci95_lo": 0.0061,
+            "ci95_hi": 0.01503,
+            "se": 0.00223
+          },
+          "nll_punct": {
+            "mean": 0.12674,
+            "ci95_lo": 0.11418,
+            "ci95_hi": 0.13964,
+            "se": 0.00651
+          },
+          "nll_nonpunct": {
+            "mean": -0.02095,
+            "ci95_lo": -0.02575,
+            "ci95_hi": -0.01652,
+            "se": 0.00228
+          },
+          "dP_punct_on_TRUE_pp": 3.496,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.929,
+          "dHard_FP_pp": 2.901,
+          "dHard_TP_pp": 9.131,
+          "logodds_true": {
+            "mean": 0.1925,
+            "ci95_lo": 0.17595,
+            "ci95_hi": 0.20848,
+            "se": 0.00846
+          },
+          "logodds_fp": {
+            "mean": 0.03784,
+            "ci95_lo": 0.0256,
+            "ci95_hi": 0.05059,
+            "se": 0.00644
+          },
+          "selective_logodds_gap": 0.15466,
+          "dAUROC": 0.01087,
+          "dAP": 0.0148,
+          "dBCE_saved": 0.01913
+        },
+        "qk_only_deltas": {
+          "nll_all": 0.00922,
+          "nll_punct": 0.04729,
+          "nll_nonpunct": -0.00118,
+          "dP_punct_on_NONPUNCT_FP_pp": -0.128,
+          "dAUROC": 0.00784,
+          "dBCE_saved": 0.01069
+        },
+        "d1_cap_deltas": {
+          "nll_all": {
+            "mean": 0.0011,
+            "ci95_lo": -0.00089,
+            "ci95_hi": 0.00328,
+            "se": 0.00106
+          },
+          "nll_punct": {
+            "mean": 0.03807,
+            "ci95_lo": 0.03197,
+            "ci95_hi": 0.04472,
+            "se": 0.00328
+          },
+          "nll_nonpunct": {
+            "mean": -0.009,
+            "ci95_lo": -0.0106,
+            "ci95_hi": -0.00728,
+            "se": 0.00088
+          },
+          "dP_punct_on_NONPUNCT_FP_pp": 0.548,
+          "dAUROC": -0.00314,
+          "dBCE_saved": 0.00185
+        }
+      },
+      "matched_replace_3x": {
+        "conds": {
+          "abl_free": {
+            "nll_all": 5.08549,
+            "nll_punct": 2.3163,
+            "nll_nonpunct": 5.84208,
+            "mean_P_punct_all": 0.16992,
+            "mean_P_punct_on_TRUE": 0.31596,
+            "mean_P_punct_on_NONPUNCT_FP": 0.13002,
+            "prob_gap_TP_minus_FP": 0.18594,
+            "logodds_on_TRUE": -0.95434,
+            "logodds_on_NONPUNCT_FP": -2.83375,
+            "logodds_gap_TP_minus_FP": 1.87941,
+            "hard_argmax_FP_rate": 0.18529,
+            "hard_argmax_TP_rate": 0.54726,
+            "punct_AUROC": 0.80728,
+            "punct_AP": 0.46978,
+            "punct_BCE": 0.42174
+          },
+          "abl_clampAV": {
+            "nll_all": 5.07634,
+            "nll_punct": 2.34239,
+            "nll_nonpunct": 5.8233,
+            "mean_P_punct_all": 0.16567,
+            "mean_P_punct_on_TRUE": 0.31547,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12474,
+            "prob_gap_TP_minus_FP": 0.19073,
+            "logodds_on_TRUE": -0.98071,
+            "logodds_on_NONPUNCT_FP": -2.87473,
+            "logodds_gap_TP_minus_FP": 1.89401,
+            "hard_argmax_FP_rate": 0.17769,
+            "hard_argmax_TP_rate": 0.54216,
+            "punct_AUROC": 0.81083,
+            "punct_AP": 0.47652,
+            "punct_BCE": 0.4235
+          },
+          "abl_clampA": {
+            "nll_all": 5.09417,
+            "nll_punct": 2.41158,
+            "nll_nonpunct": 5.82709,
+            "mean_P_punct_all": 0.16356,
+            "mean_P_punct_on_TRUE": 0.30204,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12573,
+            "prob_gap_TP_minus_FP": 0.17631,
+            "logodds_on_TRUE": -1.06952,
+            "logodds_on_NONPUNCT_FP": -2.85078,
+            "logodds_gap_TP_minus_FP": 1.78126,
+            "hard_argmax_FP_rate": 0.17816,
+            "hard_argmax_TP_rate": 0.5126,
+            "punct_AUROC": 0.79544,
+            "punct_AP": 0.45962,
+            "punct_BCE": 0.43823
+          },
+          "abl_clampV": {
+            "nll_all": 5.05885,
+            "nll_punct": 2.245,
+            "nll_nonpunct": 5.82764,
+            "mean_P_punct_all": 0.17263,
+            "mean_P_punct_on_TRUE": 0.32988,
+            "mean_P_punct_on_NONPUNCT_FP": 0.12967,
+            "prob_gap_TP_minus_FP": 0.20021,
+            "logodds_on_TRUE": -0.8635,
+            "logodds_on_NONPUNCT_FP": -2.84789,
+            "logodds_gap_TP_minus_FP": 1.98439,
+            "hard_argmax_FP_rate": 0.18768,
+            "hard_argmax_TP_rate": 0.57318,
+            "punct_AUROC": 0.82269,
+            "punct_AP": 0.4862,
+            "punct_BCE": 0.40728
+          },
+          "abl_cap_d1": {
+            "nll_all": 5.08247,
+            "nll_punct": 2.34491,
+            "nll_nonpunct": 5.83042,
+            "mean_P_punct_all": 0.16325,
+            "mean_P_punct_on_TRUE": 0.30801,
+            "mean_P_punct_on_NONPUNCT_FP": 0.1237,
+            "prob_gap_TP_minus_FP": 0.18431,
+            "logodds_on_TRUE": -0.9975,
+            "logodds_on_NONPUNCT_FP": -2.86895,
+            "logodds_gap_TP_minus_FP": 1.87144,
+            "hard_argmax_FP_rate": 0.16866,
+            "hard_argmax_TP_rate": 0.52993,
+            "punct_AUROC": 0.812,
+            "punct_AP": 0.48058,
+            "punct_BCE": 0.42079
+          }
+        },
+        "clampAV_deltas": {
+          "nll_all": {
+            "mean": -0.00915,
+            "ci95_lo": -0.01337,
+            "ci95_hi": -0.00452,
+            "se": 0.00224
+          },
+          "nll_punct": {
+            "mean": 0.02609,
+            "ci95_lo": 0.0116,
+            "ci95_hi": 0.04123,
+            "se": 0.00785
+          },
+          "nll_nonpunct": {
+            "mean": -0.01878,
+            "ci95_lo": -0.02287,
+            "ci95_hi": -0.01478,
+            "se": 0.00209
+          },
+          "dP_punct_on_TRUE_pp": 0.049,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.528,
+          "dHard_FP_pp": 0.76,
+          "dHard_TP_pp": 0.51,
+          "logodds_true": {
+            "mean": 0.02638,
+            "ci95_lo": 0.00887,
+            "ci95_hi": 0.04501,
+            "se": 0.00954
+          },
+          "logodds_fp": {
+            "mean": 0.04098,
+            "ci95_lo": 0.02895,
+            "ci95_hi": 0.0531,
+            "se": 0.00606
+          },
+          "selective_logodds_gap": -0.0146,
+          "dAUROC": -0.00355,
+          "dAP": -0.00674,
+          "dBCE_saved": 0.00176
+        },
+        "qk_only_deltas": {
+          "nll_all": 0.00868,
+          "nll_punct": 0.09528,
+          "nll_nonpunct": -0.01499,
+          "dP_punct_on_NONPUNCT_FP_pp": 0.429,
+          "dAUROC": 0.01184,
+          "dBCE_saved": 0.01649
+        },
+        "d1_cap_deltas": {
+          "nll_all": {
+            "mean": -0.00302,
+            "ci95_lo": -0.00439,
+            "ci95_hi": -0.00134,
+            "se": 0.0008
+          },
+          "nll_punct": {
+            "mean": 0.02861,
+            "ci95_lo": 0.02393,
+            "ci95_hi": 0.03322,
+            "se": 0.00236
+          },
+          "nll_nonpunct": {
+            "mean": -0.01166,
+            "ci95_lo": -0.01318,
+            "ci95_hi": -0.01019,
+            "se": 0.00077
+          },
+          "dP_punct_on_NONPUNCT_FP_pp": 0.632,
+          "dAUROC": -0.00472,
+          "dBCE_saved": -0.00095
+        }
+      }
+    },
+    "rand_L1H0_QK_svd_20rep": {
+      "n_replicas": 20,
+      "mean": {
+        "nll_all": 5.02616,
+        "nll_punct": 1.78906,
+        "nll_nonpunct": 5.91059,
+        "mean_P_punct_all": 0.26161,
+        "mean_P_punct_on_TRUE": 0.46974,
+        "mean_P_punct_on_NONPUNCT_FP": 0.20475,
+        "prob_gap_TP_minus_FP": 0.265,
+        "logodds_on_TRUE": -0.16294,
+        "logodds_on_NONPUNCT_FP": -2.53626,
+        "logodds_gap_TP_minus_FP": 2.37333,
+        "hard_argmax_FP_rate": 0.38119,
+        "hard_argmax_TP_rate": 0.87064,
+        "punct_AUROC": 0.8139,
+        "punct_AP": 0.4682,
+        "punct_BCE": 0.40517
+      },
+      "sd": {
+        "nll_all": 0.00139,
+        "nll_punct": 0.0014,
+        "nll_nonpunct": 0.00204,
+        "mean_P_punct_all": 0.00074,
+        "mean_P_punct_on_TRUE": 0.00065,
+        "mean_P_punct_on_NONPUNCT_FP": 0.00079,
+        "prob_gap_TP_minus_FP": 0.00042,
+        "logodds_on_TRUE": 0.00293,
+        "logodds_on_NONPUNCT_FP": 0.00707,
+        "logodds_gap_TP_minus_FP": 0.00568,
+        "hard_argmax_FP_rate": 0.00226,
+        "hard_argmax_TP_rate": 0.00107,
+        "punct_AUROC": 0.00078,
+        "punct_AP": 0.00126,
+        "punct_BCE": 0.00079
+      },
+      "delta_vs_clean": {
+        "nll_all": 0.06236,
+        "nll_punct": -0.16326,
+        "nll_nonpunct": 0.12401,
+        "hard_FP_pp": 16.551,
+        "dAUROC": -0.05288,
+        "dBCE": 0.04795
+      }
+    }
+  },
+  "elapsed_sec": 4.18
+}
