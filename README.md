@@ -2,7 +2,8 @@
 
 A reproducible mechanistic interpretability study of **Daughter** (OpenAI's EIM-1 character-level Traditional Chinese poetry model: `638,976` `float32` parameters & buffers; `491,520` trainable weights + `147,456` frozen buffers).
 
-- **Plain-language overview:** [PLAIN_LANGUAGE_SUMMARY.md](PLAIN_LANGUAGE_SUMMARY.md)
+- **Start here — Main Essay:** [ESSAY.md](ESSAY.md) *(narrative walkthrough of the investigation, from the initial weight scan to the 128-coalition ablation, Pointer split-key copying, `L0H0 -> L1H0` self-repair check, and vocabulary reconstruction)*
+- **Plain-language technical overview:** [PLAIN_LANGUAGE_SUMMARY.md](PLAIN_LANGUAGE_SUMMARY.md)
 - **Full Technical Report (Paper I):** [PAPER_I_REPORT.md](PAPER_I_REPORT.md) · [Figures 1–15 Gallery](figures/index.html)
 - **Standalone Exploratory Study (Self-Repair / QK Re-Routing):** [self_repair_study/SELF_REPAIR_REPORT.md](self_repair_study/SELF_REPAIR_REPORT.md) · [Self-Repair Figures 1–5](self_repair_study/figures/index.html)
 - **Audit Trail & Resolution Ledger:** [AUDIT_RESOLUTION_LEDGER.md](AUDIT_RESOLUTION_LEDGER.md) *(reconciling [INDEPENDENT_AUDIT.md](INDEPENDENT_AUDIT.md), [CONSISTENCY_AUDIT.md](CONSISTENCY_AUDIT.md), [EXTERNAL_ROBUSTNESS.md](EXTERNAL_ROBUSTNESS.md), [HYDRA_EFFECT.md](HYDRA_EFFECT.md), and [LINGUISTIC_REVIEW.md](LINGUISTIC_REVIEW.md))*
@@ -64,6 +65,7 @@ analysis-of-daughter/
 ├── LICENSE                        # MIT (code) + CC BY 4.0 (manuscripts & figures)
 ├── THIRD_PARTY_NOTICES.md         # Provenance & licensing for on-demand external assets
 ├── README.md                      # This guide
+├── ESSAY.md                       # Main narrative essay (start here; figures in figures/essay/)
 ├── PLAIN_LANGUAGE_SUMMARY.md      # Accessible overview of methods, findings & uncertainties
 ├── PAPER_I_REPORT.md              # Main technical manuscript (Contributions I–III, 31 references)
 ├── AUDIT_RESOLUTION_LEDGER.md     # Issue-by-issue reconciliation of historical audits
@@ -73,7 +75,7 @@ analysis-of-daughter/
 ├── manifest/                      # Phase 0 checksums & prospectively specified hypotheses
 ├── src/                           # Clean-room daughter.py, fetch_assets.py, phase0–6c, figures, verifier
 ├── results/                       # Verified JSON outputs + immutable heldout_poems_1000.json fixture
-├── figures/                       # 15 SVG figures + figures/index.html gallery
+├── figures/                       # 15 SVG figures + figures/index.html gallery + figures/essay/ PNGs
 ├── audit/                         # Independent audit scripts, claim manifest & blinded linguistic sheets
 └── self_repair_study/             # Separate exploratory study of L0H0 -> L1H0 punctuation self-repair
     ├── SELF_REPAIR_REPORT.md      # Standalone report (Exp A–D + 20-replica controls + QK/OV surgery)
