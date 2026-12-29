@@ -2,7 +2,7 @@
 
 Follow-up working notes extending [Part 1](ESSAY.md) on Daughter (OpenAI EIM-1, `638,976` float32 parameters and buffers; `491,520` trainable + `147,456` frozen). Each note logs the starting question or hypothesis, what was run, what came back, what remains uncertain, and the exact scripts and outputs in this repository.
 
-*(Workflow note: I used AI coding and research agents extensively to write experiment scripts, build the interactive viewer, and assist with drafting these notes, while steering the questions and verifying the runs against the weights. An interactive summary of both parts is hosted at [https://tsschmidt1.github.io/daughter-analysis/](https://tsschmidt1.github.io/daughter-analysis/) and available offline at [docs/index.html](docs/index.html).)*
+*(An interactive summary of both parts is hosted at [https://tsschmidt1.github.io/daughter-slm-analysis/](https://tsschmidt1.github.io/daughter-slm-analysis/) and available offline at [docs/index.html](docs/index.html).)*
 
 ---
 
@@ -19,7 +19,7 @@ Inspected row/column norm structure across `descriptors`, solved for the pre-cen
 - Rows `0..95` (Block 1) are an exact binary `0/1` membership matrix (`1,245` ones across 383 tokens; only `<unk>` `＊` has zero tags), normalized per column to L2 norm `2.0` and row-centered. Tags group semantic and grammatical categories (pronouns, kinship, seasons, motion, sound, garments, quantifiers, particles, etc.).
 - Rows `96..127` (Block 2) are a 2-decimal Mandarin phonology table covering 19 rhyme finals (with partial cross-rhyme weights such as `0.62` for `-eng/-ing` and `0.50` for `-eng/-ong`), 8 initial/medial features, 4 tone features, and 1 non-Han flag (`dim 127`). These 32 rows were centered across 377 unique entries (376 Han characters plus one shared non-Han prototype), normalized to L2 norm `0.5`, copied onto all 8 non-Han tokens, and globally row-centered.
 - Tone encoding matches 375/376 Han characters against standard pinyin. The sole discrepancy is heteronym `重`, encoded as Tone 2 (*chóng*, "again"), consistent with its repetition tag in `dim 68` rather than Tone 4 (*zhòng*, "heavy").
-- Combined with the tiled unigram counts in `bias` (`489 B`) and the three log-decay formulas in `position.{0,1,2}` (`28 B`), all `590 KB` of frozen buffers reconstruct losslessly via a verified serialized disk round-trip of **`4,061 B` (`~4.06 KB` payload upper bound; `~5.0 KB` with decoder)**.
+- Combined with the tiled unigram counts in `bias` (`489 B`, `max err <= 2.38e-7`) and the three log-decay formulas in `position.{0,1,2}` (`28 B`, `max err <= 9.54e-7`), all `590 KB` of frozen buffers reconstruct within `9.54e-7` float32 tolerance via a serialized disk round-trip of **`4,061 B` (`~4.06 KB` payload upper bound; `~5.0 KB` with decoder)**.
 - At Step 400, ablating Block 1 degrades Generated-200 NLL by `+0.91` nats versus `+0.04` nats for all of Block 2 (which barely shifts consecutive-line rhyme mass).
 
 ### Limitations
@@ -130,7 +130,7 @@ Stripped punctuation from Daughter's own 100% in-vocabulary Han text (`0% <unk>`
 *Binary punctuation AUROC lift after `L0H0` mean ablation. Left: 100% in-vocabulary Daughter text re-punctuated at fixed 2- to 7-character intervals. Right: Generated poems corrupted with synthetic `<unk>` tokens.*
 
 ### Revised hypothesis
-Reference-mean calibration and **short regular clause cadence** jointly govern the external collapse. On zero-splicing within-poem `0% <unk>` streams under the phase-jittered reference, AUROC lift is positive only for short regular `2`- and `3`-char clauses (`+0.060`, `+0.078`) and turns flat/negative at `4`, `5`, and `7` characters (`-0.003`, `-0.016`, `-0.017`)—even though `L1H0`'s `d = 1` attention shift remains strong at `5`-char (`+8.54 pp`, retiring the earlier periodic `matched_ref` sparsity explanation). Crucially, **irregular spacing matched for the exact same punctuation count gives `-0.001` to `-0.006` at every density**, showing the coupling depends on short regular cadence rather than raw punctuation density.
+Reference-mean calibration and **short regular clause cadence** jointly govern the external weakening. Under the phase-jittered reference at `0% <unk>`, AUROC lift is positive for short regular `2`- and `3`-char clauses and weakens at `4`, `5`, and `7` characters—both on `len = 48` spliced streams (`2-ch +0.060`, `3-ch +0.083`, `4-ch +0.006`, `5-ch -0.018`, `7-ch -0.018`; `d = 1` shift `+9.32 pp` at `5`-char) and on `len = 28` within-poem zero-splicing streams (`2-ch +0.060`, `3-ch +0.078`, `4-ch -0.003`, `5-ch -0.016`, `7-ch -0.017`; `d = 1` shift `+8.54 pp` at `5`-char), retiring the earlier periodic `matched_ref` sparsity explanation. Crucially, **irregular spacing matched for the exact same punctuation count gives `-0.001` to `-0.006` at every density**, showing the coupling depends on short regular cadence rather than raw punctuation density.
 
 On `91` rare zero-OOV `16`-character human poetry spans (`83` unique parents, `1.57%` selection rate), a strict parent-disjoint split yields a small, borderline AUROC lift (`+0.0141 [-0.0018, +0.0297]` vs. matched 16-char generated `+0.0184 [+0.0118, +0.0253]`), while broad external human poetry shows no net all-token or AUROC protection.
 
@@ -176,7 +176,7 @@ How much of Daughter's 2.56 MB raw storage is functionally active, where does lo
 ### Findings
 
 ![Figure 5: Model Footprint and Marchenko–Pastur Spectral Spike Asymmetry](figures/essay_part2/5_capacity_and_spectra.svg)
-*Left: Raw float32 size vs. lossless frozen rules and symmetric `int4` quantization. Right: Marchenko–Pastur spike energy fraction across residual-writing vs. input-reading matrices.*
+*Left: Raw float32 size vs. compact frozen rules (`≤ 9.54e-7` float32 tolerance) and symmetric `int4` quantization. Right: Marchenko–Pastur spike energy fraction across residual-writing vs. input-reading matrices.*
 
 - Runtime activations span 41–49 of 128 dimensions for 95% variance (`PR 8.3 -> 18.1`). Symmetric `int4` quantization of trainable weights plus the `4.06 KB` serialized frozen rules shrinks the payload to `~250 KB` (`<10%` of raw size) with `+0.0126` nats on Gen-200 (`+0.0143` Fresh-200), but degrades `4×` more (`+0.0509` nats) on Archival EIM-1 Passages A+B. Ranked out-of-sample on `poems[200:600]`, pruning 50% of MLP neurons adds `+0.0150` nats on Gen-200; rank-48 SVD uses `57.81%` manifold DOF (`70.02%` factor storage) at `+0.0389` nats.
 - Marchenko–Pastur spectral checks show residual-writing and readout matrices (`*.o`, `*.second`, `output.*`) concentrate `82%–93%` of Frobenius energy into 30–39 spectral spikes above the random edge, whereas input-side readers (`input.meaning`, `layers.*.first`, `*.v`) retain `63%–80%` bulk energy (Figure 5, right).
@@ -196,7 +196,7 @@ Extrapolating from a 639K-parameter, 400-step model to larger architectures is s
 ## 8. Untrained-initialization and structural-prior ablations (zero-training control)
 
 ### Research question
-Does any of Daughter's `L0H0 -> L1H0` compensation, QK rerouting, `d = 1` shift, `{0, 1, 127}` dependency, punctuation AUROC lift, or clause-length sensitivity emerge purely at initialization from her frozen priors—and how do the trained weights interact with each frozen prior individually?
+Does any of Daughter's `L0H0 -> L1H0` compensation, QK rerouting, `d = 1` shift, `{0, 1, 127}` dependency, punctuation AUROC lift, or clause-length sensitivity emerge purely at initialization from its frozen priors—and how do the trained weights interact with each frozen prior individually?
 
 ### Method
 Constructed 12 zero-training variants evaluated on the identical 200-poem held-out split and `0% <unk>` clause-length splits (`2-ch`, `3-ch`, `5-ch`, `7-ch`), recomputing `L0H0` activation reference means from the disjoint 400-poem split separately for every variant and every random seed:

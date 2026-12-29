@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Inside Daughter (EIM-1) — Margin Companion Rail, Dwell Jargon Explainer &
-   Separate Plain-Language Walkthrough Tab Controller
+   Analysis of Daughter (EIM-1) — Margin Companion Rail, Dwell Jargon Explainer &
+   Separate Plain-Language Guide Controller
    Works cleanly alongside data.js, charts.js, app.js over file:// and HTTP.
    ========================================================================== */
 (function () {
@@ -78,7 +78,7 @@
               "<p>" + esc(item.what_daughter_did) + "</p>" +
             "</div>" +
             '<div class="analysis-block">' +
-              '<div class="analysis-block-lbl">What we measured</div>' +
+              '<div class="analysis-block-lbl">What I measured</div>' +
               "<p>" + esc(item.what_we_measured) + "</p>" +
             "</div>" +
             '<div class="analysis-block analysis-block-apply">' +
@@ -151,6 +151,17 @@
 
     if (state.viewMode === "walkthrough" && !state.walkthroughRendered) {
       renderWalkthrough();
+    }
+
+    if (!opts.skipHash && typeof history !== "undefined" && history.replaceState) {
+      var curHash = window.location.hash || "";
+      if (state.viewMode === "walkthrough") {
+        if (curHash !== "#walkthrough" && curHash.indexOf("#wt-") !== 0) {
+          history.replaceState(null, "", "#walkthrough");
+        }
+      } else if (curHash === "#walkthrough" || curHash.indexOf("#wt-") === 0) {
+        history.replaceState(null, "", opts.targetHash || "#overview");
+      }
     }
 
     if (!opts.skipScroll) {
@@ -335,7 +346,7 @@
   // -------------------- 3. Scroll-Synced Chapter Tracking --------------------
   function initChapterObserver() {
     var zoneIds = [
-      "overview", "architecture", "descriptors",
+      "overview", "findings", "architecture", "descriptors",
       "lab-1", "lab-2", "lab-3", "lab-4", "lab-5",
       "chronology", "epistemics", "analysis", "sources"
     ];
@@ -484,7 +495,7 @@
 
   function annotateAllTechnicalSections() {
     var secIds = [
-      "overview", "architecture", "descriptors",
+      "overview", "findings", "architecture", "descriptors",
       "lab-1", "lab-2", "lab-3", "lab-4", "lab-5",
       "chronology", "epistemics", "analysis"
     ];
@@ -609,6 +620,19 @@
           "</div>";
       }
 
+      var techDetailsBlock = "";
+      if (sec.technical_details && sec.technical_details.length) {
+        techDetailsBlock =
+          '<details class="wt-tech-details">' +
+            '<summary>Technical details &amp; numbers</summary>' +
+            '<ul>' +
+              sec.technical_details.map(function (item) {
+                return "<li>" + esc(item) + "</li>";
+              }).join("") +
+            '</ul>' +
+          '</details>';
+      }
+
       return (
         '<article class="wt-chapter" id="' + esc(sec.id) + '">' +
           '<div class="wt-chapter-top">' +
@@ -618,6 +642,7 @@
           '<h2 class="wt-chapter-title">' + esc(sec.title) + "</h2>" +
           '<p class="wt-chapter-lead">' + esc(sec.lead) + "</p>" +
           '<div class="wt-prose">' + paras + "</div>" +
+          techDetailsBlock +
           vizBlock +
           '<div class="wt-stats-grid">' + hl + "</div>" +
           '<div class="wt-chapter-foot">' +
@@ -654,7 +679,7 @@
     if (techBtn) {
       e.preventDefault();
       var targetId = techBtn.getAttribute("data-jump-tech");
-      setViewMode("technical", { skipScroll: true });
+      setViewMode("technical", { skipScroll: true, targetHash: "#" + targetId });
       setTimeout(function () {
         var el = document.getElementById(targetId);
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -703,6 +728,30 @@
     });
   }
 
+  // -------------------- URL Hash Sync (Restore mode + target in fresh tabs) --------------------
+  function syncModeFromHash(isInitial) {
+    var h = window.location.hash || "";
+    if (h === "#walkthrough" || h.indexOf("#wt-") === 0) {
+      var isSection = h.indexOf("#wt-") === 0;
+      setViewMode("walkthrough", { instant: !!isInitial, skipScroll: isSection, skipHash: true });
+      if (isSection) {
+        var targetId = h.slice(1);
+        setTimeout(function () {
+          var el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({ behavior: isInitial ? "auto" : "smooth", block: "start" });
+        }, 40);
+      }
+    } else if (h && state.viewMode === "walkthrough") {
+      var techTarget = document.getElementById(h.slice(1));
+      if (techTarget) {
+        setViewMode("technical", { instant: !!isInitial, skipScroll: true, skipHash: true });
+        setTimeout(function () {
+          techTarget.scrollIntoView({ behavior: isInitial ? "auto" : "smooth", block: "start" });
+        }, 40);
+      }
+    }
+  }
+
   // -------------------- Boot --------------------
   function boot() {
     renderDesignAnalysis();
@@ -712,10 +761,11 @@
     annotateAllTechnicalSections();
     observeDynamicInspectors();
 
-    // Support direct hash #walkthrough
-    if (window.location.hash === "#walkthrough") {
-      setViewMode("walkthrough", { instant: true });
-    }
+    // Restore Plain-Language Guide or specific #wt-* section in fresh tabs
+    syncModeFromHash(true);
+    window.addEventListener("hashchange", function () {
+      syncModeFromHash(false);
+    });
   }
 
   if (document.readyState === "loading") {

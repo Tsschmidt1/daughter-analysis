@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Inside Daughter (EIM-1) — Interactive Portfolio Controller
+   Analysis of Daughter (EIM-1) — Interactive Explorer Controller
    Consumes window.DAUGHTER_ATLAS (data.js) & window.DaughterCharts (charts.js)
    Classic synchronous script — works seamlessly over file:// and HTTP.
    ========================================================================== */
@@ -242,27 +242,27 @@
         accent: "",
       },
       {
-        label: "Frozen Prior Upper Bound",
+        label: "Frozen Buffer Payload",
         value: (m.frozen_symbolic_bytes / 1000).toFixed(2) + " KB",
-        note: m.provenance_compression_ratio + "× lossless disk round-trip of 590 KB frozen floats",
+        note: "Reconstructs 590 KB frozen floats within ≤9.54×10⁻⁷ f32 tol.",
         accent: "accent-amber",
       },
       {
-        label: "Decoded Corpus",
+        label: "Reconstructed Corpus",
         value: fmtInt(m.corpus_excerpts_laplace1) + " excerpts",
-        note: m.corpus_utf8_kb_laplace1 + " KB from static bias · 2 unseen fossils (貓, 幸)",
+        note: m.corpus_utf8_kb_laplace1 + " KB stats from static bias · 2 unseen tokens (貓, 幸)",
         accent: "accent-teal",
       },
       {
         label: "Inherited Input Var",
         value: fmtPct(ATLAS.charts_data.inherited_vs_acquired.variance_shares.in_meaning, 1),
-        note: "Frozen descriptors beat word overrides 2.25×–7.44× on Han",
+        note: "Frozen descriptors outweigh word overrides 2.25×–7.44× on Han",
         accent: "accent-amber",
       },
       {
         label: "Pointer Induction",
         value: ATLAS.charts_data.split_key_and_l1h1.pointer_induction.ptr_share_pct + "%",
-        note: "Single-layer :64 split-key copy share · 14.74× rare copy lift",
+        note: "Single-layer :64 split-key copy share · 4.89×–6.59× vocab-wide lift",
         accent: "",
       },
       {
@@ -292,21 +292,21 @@
     if (calib) {
       calib.innerHTML =
         '<div class="calib-card calib-proven">' +
-        '<div class="calib-head"><h3>Reproduced &amp; Mechanistically Verified</h3><span class="badge badge-teal">Zero-Import Audited</span></div>' +
+        '<div class="calib-head"><h3>What Held Up Under Independent Checks</h3><span class="badge badge-teal">Reproduced &amp; Audited</span></div>' +
         '<ul class="calib-list">' +
-        "<li><strong>100% frozen inversion:</strong> all 147,456 frozen floats (bias, 3 log-distance lenses, 128×384 descriptors) inverted to ≤1.19×10⁻⁷ float32 error and verified via a 4,061-byte serialized round-trip upper bound.</li>" +
+        "<li><strong>Frozen buffer reconstruction:</strong> all 147,456 frozen floats reconstruct within <code>≤9.54×10⁻⁷</code> float32 tolerance (descriptors <code>≤1.19×10⁻⁷</code>, bias <code>≤2.38×10⁻⁷</code>, positions <code>≤9.54×10⁻⁷</code>) from a 4,061-byte serialized payload upper bound.</li>" +
         "<li><strong>Exact 128-coalition Shapley &amp; Pointer trade-off:</strong> zero sampling error; 78.98% of L1H1's sign flip sits in sparse <code>k ≤ 2</code> coalitions; Pointer delivers 4.89×–6.59× counterbalanced copy lift with a −1.531-nat <code>d=0</code> adjacent exception.</li>" +
-        "<li><strong>Head roles &amp; conditional Step-400 coupling:</strong> <code>L1H1</code> is a clause-opening head (+0.212 Gen / +0.262 clean S→T Classical); <code>L0H0 → L1H0</code> punctuation coupling replicates on 200 fresh unseen poems (+0.242 <code>C_A_p</code>, +0.024 AUROC; 64%–69% rowwise contraction; <code>H1</code> random <code>L1H0</code> recovers 0.2% vs 40.9%); <code>dim 48</code> (+6.54 / +10.39 pp) and <code>債 ∈ dim 44</code> act causally.</li>" +
-        "<li><strong>Negative controls &amp; bug fixes:</strong> generic float32 decay clears bit-0 steganography, <code>貓–幸</code> is negative softmax drift, EIM-1 bigrams match classical controls (<em>p</em>=0.897), and 6 Part 2 pipeline/control bugs were fixed cleanly.</li>" +
+        "<li><strong>Observed functional contributions &amp; Step-400 coupling:</strong> <code>L1H1</code> supports clause openings (+0.212 Gen / +0.262 clean S→T Classical); <code>L0H0 → L1H0</code> punctuation coupling replicates on 200 fresh unseen poems (+0.242 <code>C_A_p</code>, +0.0235 ΔAUROC vs clamped, −0.0258 vs intact; 64%–69% rowwise contraction; <code>H1</code> random <code>L1H0</code> recovers 0.2% vs 40.9%); <code>dim 48</code> (+6.54 / +10.39 pp) and <code>債 ∈ dim 44</code> act causally.</li>" +
+        "<li><strong>Negative controls &amp; bug fixes:</strong> generic float32 decay clears bit-0 steganography, <code>貓–幸</code> is negative softmax drift, EIM-1 bigrams match classical controls (<em>p</em>=0.897), and 6 earlier Part 2 pipeline/control bugs were fixed cleanly.</li>" +
         "</ul>" +
         "</div>" +
         '<div class="calib-card calib-open">' +
         '<div class="calib-head"><h3>Bounded Scope &amp; Still Open</h3><span class="badge badge-amber">Honest Limits</span></div>' +
         '<ul class="calib-list">' +
-        "<li><strong>Single-checkpoint scope (N=1, Step 400):</strong> <code>L0H0 → L1H0</code> results establish conditional short-clause punctuation coupling on this checkpoint—not general self-repair or training-time backup selection.</li>" +
-        "<li><strong>Provisional English descriptor labels:</strong> the binary matrix is exact (1,245 ones), but all 96 English tag names remain unblinded guesses pending fluent Chinese linguist review (WS5 Part B unannotated).</li>" +
-        "<li><strong>Narrowed claims from Release Audit:</strong> Han-only <code>E_word</code> twin separation is null (<em>p</em>=0.133; driven by 11 non-Han punct pairs), <code>All-RMS-Frozen</code> is retired as standalone proof, and <code>int4</code> degrades 4× more on Archival A+B (+0.051 nats).</li>" +
-        "<li><strong>Missing archival inputs &amp; training runs:</strong> original agent logs, Jianing's 20 matched quadruplets, and from-scratch replica training remain outside this zero-training study.</li>" +
+        "<li><strong>Single-checkpoint scope (N=1, Step 400):</strong> <code>L0H0 → L1H0</code> results characterize conditional short-clause punctuation coupling on this checkpoint—not general self-repair or training-time backup selection.</li>" +
+        "<li><strong>Provisional English descriptor labels:</strong> the binary membership structure is recovered numerically (1,245 ones), but all 96 English tag names remain unblinded guesses pending fluent Chinese linguist review.</li>" +
+        "<li><strong>Narrowed claims after controls:</strong> Han-only <code>E_word</code> twin separation is null (<em>p</em>=0.133; driven by 11 non-Han punct pairs), <code>All-RMS-Frozen</code> is retired as standalone proof, and <code>int4</code> degrades 4× more on Archival A+B (+0.051 nats).</li>" +
+        "<li><strong>Missing archival inputs &amp; training runs:</strong> original agent scripts/logs, Jianing's 20 matched quadruplets, and from-scratch replica training remain outside this zero-training study.</li>" +
         "</ul>" +
         "</div>";
     }
@@ -316,8 +316,28 @@
       footMeta.textContent =
         "Canonical f32 SHA-256: " +
         m.canonical_weights_f32_sha256.slice(0, 16) +
-        "… · 13 Nodes · 128 Dims · " + ATLAS.sources.length + " Verified Sources";
+        "… · 13 Nodes · 128 Dims · " + ATLAS.sources.length + " Sources";
     }
+
+    // Wire featured "Search 貓 in descriptor explorer" button
+    document.querySelectorAll("[data-explore-cat]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var q = btn.getAttribute("data-explore-cat") || "貓";
+        state.descBlockFilter = "all";
+        state.descSearch = q;
+        var inp = document.getElementById("desc-search");
+        if (inp) inp.value = q;
+        var fp = document.getElementById("desc-filter-pills");
+        if (fp) {
+          fp.querySelectorAll(".filter-pill").forEach(function (p) {
+            p.classList.toggle("is-active", p.getAttribute("data-block") === "all");
+          });
+        }
+        selectDescriptorDim(88);
+        var sec = document.getElementById("descriptors");
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
   }
 
   // -------------------- 2. ARCHITECTURE EXPLORER --------------------
@@ -1031,7 +1051,7 @@
         '<ul class="mechanics-list">' +
         "<li><strong>Passive contraction + direction:</strong> intact <code>L1H0</code> favors non-Han (−1.504); <code>L0H0</code> pos-mean ablation contracts QK std by 31.9% and relaxes the gap to −0.633. Pure rowwise std contraction reproduces <strong>64.4% / 69.4%</strong> of <code>C_A_p</code> (Gen / Fresh) alongside directional rotation (<strong>78.9% / 69.9%</strong>); <code>RMSNorm1</code>-only freeze survives (+1.051), while All-RMS-Frozen is retired.</li>" +
         "<li><strong>Trained weights needed (Step 400):</strong> <code>H1</code> random <code>L1H0</code> inside trained Daughter (larger damage <code>D_init_p=+0.679</code>) recovers <strong>0.2%</strong> vs <strong>40.9%</strong>; removing <code>{0,1,127}</code> additively (<code>d0&gt;d1&gt;&gt;d127</code>) drops <code>C_A</code> by <strong>" + dropPct + "%</strong>.</li>" +
-        "<li><strong>Zero-OOV cadence limit:</strong> on within-poem streams with phase-jittered ref, AUROC lift is positive only on short regular 2–3 char clauses (<strong>+0.060 / +0.078</strong>) and collapses on 4–7 char (<strong>−0.003 to −0.017</strong>) AND irregular spacing (<strong>−0.001 to −0.006</strong>).</li>" +
+        "<li><strong>Zero-OOV cadence limits (two conditions):</strong> under phase-jittered ref, AUROC lift is positive on short regular 2–3 char clauses and weakens on 4–7 char clauses — both in the chart above (<code>len=48</code> spliced: <strong>+0.060 / +0.083 → +0.006 / −0.018 / −0.018</strong>) and on zero-splicing within-poem <code>len=28</code> streams (<strong>+0.060 / +0.078 → −0.003 / −0.016 / −0.017</strong>), while irregular spacing matched for punctuation count drops to <strong>−0.001 to −0.006</strong>.</li>" +
         "</ul>" +
         "</div>" +
 
@@ -1400,6 +1420,13 @@
       return;
     }
 
+    var GH_BASE = (ATLAS.meta.github_repo_url || "https://github.com/Tsschmidt1/daughter-slm-analysis") + "/blob/main/";
+    function toGitHubHref(pathStr) {
+      if (!pathStr) return null;
+      if (/^https?:\/\//i.test(pathStr)) return pathStr;
+      return GH_BASE + pathStr.replace(/^\.?\//, "");
+    }
+
     el.innerHTML = filtered
       .map(function (s) {
         var catBadge =
@@ -1411,9 +1438,28 @@
             ? "badge-indigo"
             : "badge-slate";
 
-        var artsHtml = (s.key_artifacts || [])
-          .map(function (a) { return '<span class="artifact-chip">' + esc(a) + "</span>"; })
+        var artLinks = s.artifact_links && s.artifact_links.length
+          ? s.artifact_links
+          : (s.key_artifacts || []).map(function (a) { return { label: a, repo_path: null }; });
+
+        var artsHtml = artLinks
+          .map(function (a) {
+            var href = toGitHubHref(a.repo_path);
+            if (href) {
+              return (
+                '<a class="artifact-chip artifact-chip-link" href="' + esc(href) +
+                '" target="_blank" rel="noopener noreferrer" title="Open on GitHub">' +
+                esc(a.label) + ' <span aria-hidden="true">↗</span></a>'
+              );
+            }
+            return '<span class="artifact-chip">' + esc(a.label) + "</span>";
+          })
           .join("");
+
+        var mainHref = toGitHubHref(s.path_ref);
+        var pathHtml = mainHref
+          ? '<a class="source-path-link" href="' + esc(mainHref) + '" target="_blank" rel="noopener noreferrer"><code>' + esc(s.path_ref) + '</code> ↗</a>'
+          : "<code>" + esc(s.path_ref) + "</code>";
 
         return (
           '<article class="source-card" id="source-' + esc(s.id) + '">' +
@@ -1428,7 +1474,7 @@
           '<p class="source-summary">' + esc(s.method_summary) + "</p>" +
           '<div class="source-artifacts">' + artsHtml + "</div>" +
           '<div class="source-verify"><strong>Verified:</strong> ' + esc(s.verified_checksum_or_sample) + "</div>" +
-          '<div class="source-path">Path: <code>' + esc(s.path_ref) + "</code></div>" +
+          '<div class="source-path">Primary file: ' + pathHtml + "</div>" +
           "</article>"
         );
       })

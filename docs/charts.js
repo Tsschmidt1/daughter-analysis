@@ -342,30 +342,30 @@
 
     // Explicit editorial node coordinates (viewBox 1120 x 476)
     var layout = {
-      descriptors:   { x: 184, y: 40,  w: 190, h: 56, sub: '96 bin + 32 phon · 3.47 KB' },
-      pos_curves:    { x: 454, y: 40,  w: 220, h: 56, sub: '7 scalars · 28 B (−2.5/−0.7/−0.45 ln d)' },
-      input_tok:     { x: 18,  y: 238, w: 132, h: 66, sub: '376 Han + 8 non-Han' },
-      word_embed:    { x: 184, y: 238, w: 158, h: 66, sub: '78.2% desc / 21.8% word' },
-      l0h0:          { x: 386, y: 174, w: 148, h: 56, sub: '#1 punct · pos.0 (−2.5)' },
-      l0h1:          { x: 386, y: 244, w: 148, h: 56, sub: 'Wide context · pos.1' },
-      l0mlp:         { x: 386, y: 314, w: 148, h: 56, sub: '128 ReLU · 0 dead' },
-      l1h0:          { x: 586, y: 174, w: 148, h: 56, sub: 'QK punct coupling' },
-      l1h1:          { x: 586, y: 244, w: 148, h: 56, sub: '68.3% :64 clause open', splitKey: true },
-      l1mlp:         { x: 586, y: 314, w: 148, h: 56, sub: '128 ReLU · PR→18.1' },
-      unembed_bias:  { x: 786, y: 180, w: 158, h: 68, sub: '74.7% desc + 489 B bias' },
-      pointer:       { x: 786, y: 304, w: 158, h: 68, sub: '62.7% :64 · 96.9% copy', splitKey: true },
-      joint_softmax: { x: 978, y: 238, w: 124, h: 72, sub: '384 + T≤128 scatter' }
+      descriptors:   { x: 184, y: 38,  w: 196, h: 60, sub: '96 bin + 32 phon · 3.47 KB' },
+      pos_curves:    { x: 450, y: 38,  w: 232, h: 60, sub: '7 scalars (−2.5 / −0.7 / −0.45 ln d)' },
+      input_tok:     { x: 18,  y: 236, w: 134, h: 68, sub: '376 Han + 8 non-Han' },
+      word_embed:    { x: 184, y: 236, w: 160, h: 68, sub: '78.2% desc / 21.8% word' },
+      l0h0:          { x: 384, y: 170, w: 152, h: 60, sub: '#1 punct · pos.0 (−2.5)' },
+      l0h1:          { x: 384, y: 242, w: 152, h: 60, sub: 'Wide context · pos.1' },
+      l0mlp:         { x: 384, y: 314, w: 152, h: 60, sub: '128 ReLU · 0 dead' },
+      l1h0:          { x: 584, y: 170, w: 152, h: 60, sub: 'QK punct coupling' },
+      l1h1:          { x: 584, y: 242, w: 152, h: 60, sub: '68.3% :64 clause open', splitKey: true },
+      l1mlp:         { x: 584, y: 314, w: 152, h: 60, sub: '128 ReLU · PR→18.1' },
+      unembed_bias:  { x: 786, y: 178, w: 160, h: 70, sub: '74.7% desc + 489 B bias' },
+      pointer:       { x: 786, y: 302, w: 160, h: 70, sub: '62.7% :64 · 96.9% copy', splitKey: true },
+      joint_softmax: { x: 978, y: 236, w: 124, h: 74, sub: '384 + T≤128 scatter' }
     };
 
     var out = '';
 
     // Top band: Frozen Blueprint
     out += '<rect x="16" y="14" width="1088" height="94" rx="10" fill="' + C.amberSoft + '" stroke="' + C.amberBorder + '" stroke-dasharray="5,4" stroke-width="1.2"/>';
-    out += '<rect x="28" y="23" width="136" height="20" rx="10" fill="#f5e8d3" stroke="' + C.amberBorder + '"/>';
-    out += '<text x="96" y="36.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7d4d23" letter-spacing="0.04em">FROZEN BLUEPRINT</text>';
-    out += '<text x="28" y="59" font-size="10.5" font-weight="600" fill="#7d4d23">147,456 floats → 4.06 KB</text>';
-    out += '<text x="28" y="74" font-size="10" fill="#8c5829">145.2× lossless round-trip</text>';
-    out += '<text x="28" y="90" font-size="9.5" fill="#8c5829">Injected before step 0</text>';
+    out += '<rect x="28" y="23" width="142" height="20" rx="10" fill="#f5e8d3" stroke="' + C.amberBorder + '"/>';
+    out += '<text x="99" y="36.5" text-anchor="middle" font-size="10" font-weight="700" fill="#6b3e19" letter-spacing="0.04em">FROZEN BUFFERS</text>';
+    out += '<text x="28" y="59" font-size="11.2" font-weight="700" fill="#6b3e19">147,456 floats → 4.06 KB</text>';
+    out += '<text x="28" y="75" font-size="10.2" fill="#7d4d23">Within ≤9.54×10⁻⁷ f32 tol.</text>';
+    out += '<text x="28" y="91" font-size="10" fill="#7d4d23">Supplied before step 0</text>';
 
     // Frozen bias mini-pill in Top Band feeding unembed_bias
     var biasDimmed = connectedSet && !connectedSet.unembed_bias ? 0.25 : 1;
@@ -397,9 +397,9 @@
       var html = '<g opacity="' + op + '">';
       html += '<path d="' + pathD + '" fill="none" stroke="' + color + '" stroke-width="' + sw + '"' + dashAttr + ' marker-end="url(#' + marker + ')"/>';
       if (labelText) {
-        var lw = Math.max(58, labelText.length * 5.6 + 12);
-        html += '<rect x="' + (lx - lw / 2) + '" y="' + (ly - 9) + '" width="' + lw + '" height="16" rx="8" fill="' + (labelBg || '#ffffff') + '" stroke="' + color + '" stroke-opacity="0.45" stroke-width="0.9"/>';
-        html += '<text x="' + lx + '" y="' + (ly + 2.5) + '" text-anchor="middle" font-size="9.2" font-weight="600" fill="' + color + '">' + esc(labelText) + '</text>';
+        var lw = Math.max(64, labelText.length * 6.0 + 14);
+        html += '<rect x="' + (lx - lw / 2) + '" y="' + (ly - 10) + '" width="' + lw + '" height="18" rx="9" fill="' + (labelBg || '#ffffff') + '" stroke="' + color + '" stroke-opacity="0.55" stroke-width="1"/>';
+        html += '<text x="' + lx + '" y="' + (ly + 3) + '" text-anchor="middle" font-size="10" font-weight="700" fill="' + color + '">' + esc(labelText) + '</text>';
       }
       html += '</g>';
       return html;
@@ -496,13 +496,13 @@
       // Top color accent strip
       out += '<rect x="' + (pos.x + 1) + '" y="' + (pos.y + 1) + '" width="' + (pos.w - 2) + '" height="4.5" rx="3" fill="' + stroke + '"/>';
 
-      // Short label + subtitle
-      out += '<text x="' + (pos.x + pos.w / 2) + '" y="' + (pos.y + 24) + '" text-anchor="middle" font-size="11.2" font-weight="700" fill="' + C.ink + '">' + esc(node.short_label) + '</text>';
-      out += '<text x="' + (pos.x + pos.w / 2) + '" y="' + (pos.y + 40) + '" text-anchor="middle" font-size="9.4" fill="' + C.muted + '">' + esc(pos.sub) + '</text>';
+      // Short label + subtitle (larger & higher contrast for readability)
+      out += '<text x="' + (pos.x + pos.w / 2) + '" y="' + (pos.y + 25) + '" text-anchor="middle" font-size="12.2" font-weight="700" fill="' + C.ink + '">' + esc(node.short_label) + '</text>';
+      out += '<text x="' + (pos.x + pos.w / 2) + '" y="' + (pos.y + 43) + '" text-anchor="middle" font-size="10.4" font-weight="500" fill="' + C.secondary + '">' + esc(pos.sub) + '</text>';
 
       // Param count pill at bottom-right if height allows
-      if (pos.h >= 64 && node.param_count > 0) {
-        out += '<text x="' + (pos.x + pos.w / 2) + '" y="' + (pos.y + 56) + '" text-anchor="middle" class="dc-mono" font-size="9" fill="' + badgeColor + '">' + (node.param_count / 1024).toFixed(0) + 'K floats</text>';
+      if (pos.h >= 66 && node.param_count > 0) {
+        out += '<text x="' + (pos.x + pos.w / 2) + '" y="' + (pos.y + 59) + '" text-anchor="middle" class="dc-mono" font-size="9.8" font-weight="600" fill="' + badgeColor + '">' + (node.param_count / 1024).toFixed(0) + 'K floats</text>';
       }
 
       // Split-Key [:64] purple badge for L1H1 and Pointer
@@ -570,8 +570,8 @@
 
     var out = '';
 
-    /* --- Panel A: Raw float32 vs Lossless Symbolic Compression (log10) --- */
-    out += panelTitle(22, 28, 'A', 'Raw Float32 vs Lossless Serialized Footprint', 'Log10 byte scale · Frozen 590 KB round-trips 145.2× to 4.06 KB (upper bound)');
+    /* --- Panel A: Raw float32 vs Compact Symbolic Reconstruction (log10) --- */
+    out += panelTitle(22, 28, 'A', 'Raw Float32 vs Compact Symbolic Payload', 'Log10 byte scale · 590 KB frozen floats reconstruct in 4.06 KB (≤9.54×10⁻⁷ tol.)');
 
     var ax0 = 178, ax1 = 492, ay0 = 64, ay1 = 328;
     var logMin = 1; // 10 B
@@ -634,7 +634,7 @@
     out += '<rect x="' + ax0 + '" y="356" width="11" height="8" rx="2" fill="#e9d5bb" stroke="' + C.light + '"/>';
     out += '<text x="' + (ax0 + 15) + '" y="363" font-size="10" fill="' + C.secondary + '">Raw float32 storage</text>';
     out += '<rect x="' + (ax0 + 130) + '" y="356" width="11" height="8" rx="2" fill="' + C.teal + '"/>';
-    out += '<text x="' + (ax0 + 145) + '" y="363" font-size="10" fill="' + C.secondary + '">Lossless symbolic / zlib</text>';
+    out += '<text x="' + (ax0 + 145) + '" y="363" font-size="10" fill="' + C.secondary + '">Compact symbolic (≤9.54×10⁻⁷) / zlib</text>';
 
     /* --- Panel B: Predictive Damage ΔNLL on Selected Corpus --- */
     out += '<line x1="528" y1="20" x2="528" y2="370" stroke="' + C.grid + '" stroke-width="1"/>';
@@ -1393,8 +1393,8 @@
       22,
       28,
       'A',
-      'Probe 4: Zero-<unk> Clause Cadence Sweep & Controls',
-      'Reference: ' + (refMode === 'matched_ref' ? 'Phase-Jittered Ref (0 collinearity)' : 'Daughter Gen Mean Ref') + ' · Regular 2–3 ch only; 5/7-ch & irregular fail'
+      'Probe 4: Zero-<unk> Clause Cadence Sweep (len=48 Spliced)',
+      'Ref: ' + (refMode === 'matched_ref' ? 'Phase-Jittered Ref (0 collinearity)' : 'Daughter Gen Mean Ref') + ' · Short regular 2–3 ch vs 4–7 ch'
     );
 
     var ax0 = 66, ax1 = 550, ay0 = 66, ay1 = 236;
@@ -2215,7 +2215,7 @@
       { label: 'Full checkpoint on disk', size: '2,556 KB', sub: '638,976 float32 numbers (100% raw)', pct: 1.0, col: '#959ca8' },
       { label: 'Frozen cheat sheet (raw f32)', size: '590 KB', sub: '147,456 frozen floats (descriptors + bias + positions)', pct: 590 / 2556, col: '#c6894d' },
       { label: 'Working 4-bit model (int4 + rules)', size: '250 KB', sub: '+0.013 nats Gen-200 (+0.014 Fresh-200), +0.051 nats Archival A+B', pct: 250 / 2556, col: '#3e7b76' },
-      { label: 'Serialized frozen cheat sheet', size: '4.06 KB', sub: 'Exact round-trip upper bound (145.2× smaller; ~5 KB with decoder)', pct: Math.max(0.014, 4.06 / 2556), col: '#46638c' }
+      { label: 'Serialized frozen cheat sheet', size: '4.06 KB', sub: 'Reconstructs 590 KB within ≤9.54×10⁻⁷ f32 tol. (~5 KB w/ decoder)', pct: Math.max(0.014, 4.06 / 2556), col: '#46638c' }
     ];
     var bx = 260, bwMax = 560;
     rows.forEach(function (r, idx) {
@@ -2314,7 +2314,7 @@
 
     // Bottom clean bar chart: zero-splicing phase-jittered cadence + irregular + <unk> control
     out += '<rect x="16" y="148" width="978" height="176" rx="12" fill="#ffffff" stroke="#e5e2da"/>';
-    out += '<text x="34" y="172" font-size="12.5" font-weight="700" fill="' + C.ink + '">Proof at 0% Unknown Words (Within-Poem, Phase-Jittered Ref): Punctuation AUROC Lift</text>';
+    out += '<text x="34" y="172" font-size="12.5" font-weight="700" fill="' + C.ink + '">Zero Unknown Words (Within-Poem len=28, Phase-Jittered Ref): Punctuation AUROC Lift</text>';
     var bars = [
       { lbl: '2-char regular\n(0% <unk>)', val: 0.060, col: '#3e7b76' },
       { lbl: '3-char regular\n(0% <unk>)', val: 0.078, col: '#56918c' },

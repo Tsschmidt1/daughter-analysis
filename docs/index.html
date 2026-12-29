@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Inside Daughter (EIM-1) — Mechanistic Interpretability &amp; Computational Archaeology Atlas</title>
-  <meta name="description" content="Complete mechanistic interpretability, provenance accounting, and computational archaeology portfolio for Daughter (EIM-1), a 638,976-parameter Traditional Chinese poetry transformer." />
+  <title>Analysis of Daughter — Mechanistic Interpretability of OpenAI's EIM-1 Poetry Model</title>
+  <meta name="description" content="An independent mechanistic interpretability investigation into Daughter, the 638,976-parameter Chinese poetry model trained by OpenAI's EIM-1 agents." />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <!-- Sticky Top Navigation & Reading Progress Bar -->
   <header class="site-header" id="site-nav">
     <div class="header-inner">
-      <a href="#overview" class="brand" aria-label="Inside Daughter (EIM-1) Home">
+      <a href="#overview" class="brand" aria-label="Analysis of Daughter Home">
         <span class="brand-glyph" aria-hidden="true">女</span>
         <span class="brand-text">
-          <strong>Daughter (EIM-1)</strong>
-          <span class="brand-sub">Interpretability Atlas</span>
+          <strong>Analysis of Daughter</strong>
+          <span class="brand-sub">EIM-1 Poetry Model</span>
         </span>
       </a>
 
       <div class="view-mode-tabs" id="view-mode-tabs" role="tablist" aria-label="Reading mode">
-        <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-view-mode="technical">Technical Atlas</button>
+        <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-view-mode="technical">Full Investigation</button>
         <button type="button" class="mode-tab" role="tab" aria-selected="false" data-view-mode="walkthrough">Plain-Language Guide</button>
       </div>
 
@@ -28,15 +28,14 @@
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="nav-links" id="nav-links" aria-label="Portfolio sections">
-        <a href="#overview" data-section="overview" class="nav-link is-active">Overview</a>
-        <a href="#architecture" data-section="architecture" class="nav-link">Architecture</a>
-        <a href="#descriptors" data-section="descriptors" class="nav-link">128-D Atlas</a>
-        <a href="#mechanisms" data-section="mechanisms" class="nav-link">Mechanism Labs</a>
-        <a href="#chronology" data-section="chronology" class="nav-link">Chronology</a>
-        <a href="#epistemics" data-section="epistemics" class="nav-link">Falsified &amp; Open</a>
-        <a href="#analysis" data-section="analysis" class="nav-link">Design Notes</a>
-        <a href="#sources" data-section="sources" class="nav-link">Sources</a>
+      <nav class="nav-links" id="nav-links" aria-label="Site sections">
+        <a href="#overview" data-section="overview" class="nav-link is-active">Introduction</a>
+        <a href="#findings" data-section="findings" class="nav-link">Findings</a>
+        <a href="#architecture" data-section="architecture" class="nav-link">Interactive Atlas</a>
+        <a href="#mechanisms" data-section="mechanisms" class="nav-link">Experiments &amp; Methods</a>
+        <a href="#chronology" data-section="chronology" class="nav-link">Research Journal</a>
+        <a href="#sources" data-section="sources" class="nav-link">Reproducibility</a>
+        <a href="https://github.com/Tsschmidt1/daughter-slm-analysis" class="nav-link nav-link-ext" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
     </div>
     <div class="reading-progress-track" aria-hidden="true">
@@ -46,34 +45,199 @@
 
   <div class="page-shell" id="technical-workspace">
     <main class="page-main">
-    <!-- ==================== 1. OVERVIEW ==================== -->
+    <!-- ==================== 1. INTRODUCTION & LANDING NARRATIVE ==================== -->
     <section id="overview" class="section section-hero">
       <div class="container">
-        <div class="hero-eyebrow">
-          <span class="eyebrow-dot"></span>
-          <span>Mechanistic Interpretability &amp; Computational Archaeology · Step-400 Audit</span>
-        </div>
-
-        <h1 class="hero-title" id="hero-title">Inside Daughter (EIM-1)</h1>
-        <p class="hero-subtitle" id="hero-subtitle">
-          Complete Mechanistic, Provenance &amp; Computational Archaeology Atlas
-        </p>
-
-        <div class="hero-thesis-card">
-          <p class="hero-thesis" id="hero-tagline">
-            Every parameter decoded, every circuit stress-tested, and every false alarm falsified across a 638,976-parameter Traditional Chinese poetry model built by autonomous AI agents.
+        <div class="prose-col">
+          <h1 class="hero-title" id="hero-title">Analysis of Daughter</h1>
+          <p class="hero-subtitle" id="hero-subtitle">
+            A mechanistic interpretability investigation into OpenAI's EIM-1 Chinese poetry model
           </p>
-          <p class="hero-thesis-detail">
-            Daughter is small enough to audit exhaustively—<strong>all 147,456 frozen floats</strong> inverted to machine precision (≤1.19×10⁻⁷), <strong>all 2⁷ = 128 coalitions</strong> enumerated exactly, and every major mechanism verified by zero-import regression tests—yet rich enough to exhibit single-layer hardware induction, conditional Step-400 punctuation coupling, non-Han twin repulsion, and cadence-dependent breakdown.
+
+          <div class="intro-prose">
+            <p>
+              OpenAI's EIM-1 agents trained a small Traditional Chinese poetry model on roughly 163 KB of their own writing and called it Daughter. It has 638,976 stored floating-point values in total—491,520 trainable weights and 147,456 frozen buffer values—across two layers and a 384-character vocabulary. That combination is unusual: it is small enough to inspect exhaustively, yet structured enough to mix hand-built linguistic tables with learned attention and copying mechanisms.
+            </p>
+            <p>
+              I stumbled into investigating Daughter while teaching myself mechanistic interpretability independently. I originally downloaded the checkpoint just to run it locally and see what was inside. A routine weight inspection flagged a couple of odd patterns—a bias matrix where every row looked identical, and strange bit-level patterns in the positional tables—that turned out to be mundane architectural choices. Checking why those alerts fired pulled me much further into the weights.
+            </p>
+            <p>
+              What I ultimately wanted to understand was straightforward: what did the EIM-1 agents explicitly encode into Daughter before training started, what did the model acquire on its own over 400 steps of training, and how do those two sources of information interact? This site walks through what held up, what turned out to be wrong, and the interactive tools and code behind each check.
+            </p>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#findings" class="cta-btn cta-btn-primary">Read the findings</a>
+            <a href="#architecture" class="cta-btn cta-btn-secondary">Open the interactive atlas</a>
+            <a href="https://github.com/Tsschmidt1/daughter-slm-analysis" class="cta-btn cta-btn-ghost" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+          <p class="intro-byline">
+            By <a href="https://github.com/Tsschmidt1" target="_blank" rel="noopener noreferrer">Tsschmidt1</a> · Checkpoint verified bit-for-bit against OpenAI's public browser sampler · All code and JSON outputs in <a href="https://github.com/Tsschmidt1/daughter-slm-analysis" target="_blank" rel="noopener noreferrer">daughter-slm-analysis ↗</a>.
           </p>
-          <div class="hero-meta-strip" id="hero-meta-strip"></div>
         </div>
+      </div>
+    </section>
 
-        <!-- 6 Vital Stat KPI Cards -->
-        <div class="kpi-grid" id="kpi-grid" aria-label="Key research metrics"></div>
+    <!-- ==================== 2. FINDINGS BY QUESTION + THINGS I GOT WRONG + PROGRESSION ==================== -->
+    <section id="findings" class="section section-tinted">
+      <div class="container">
+        <div class="prose-col">
+          <p class="section-kicker">Main Findings</p>
+          <h2 class="section-title">Five questions about Daughter</h2>
 
-        <!-- Glass-Box vs Still Open Calibration Callout -->
-        <div class="calibration-grid" id="epistemic-calibration"></div>
+          <div class="finding-list">
+            <article class="finding-item">
+              <h3>What did the agents explicitly build into Daughter?</h3>
+              <p>
+                Almost a quarter of Daughter's stored numbers (147,456 floats, 590 KB raw) never changed during training. They consist of three fixed logarithmic distance curves for attention, a static table of character frequencies matching OpenAI's published 1,689-excerpt / 163 KB corpus header, and a 128×384 character descriptor table. By undoing the column normalization on that table, I recovered a numerical construction consistent with all 147,456 frozen values within <code>9.54×10⁻⁷</code> float32 tolerance—compact enough to serialize into about 4.06 KB.
+              </p>
+              <p>
+                The descriptor table splits into 96 binary semantic and grammatical tags (with provisional English labels awaiting blind Chinese linguist review) and 32 Mandarin sound and tone features that match standard pinyin on 375 of 376 Han characters. Even characters that appear zero times in the reconstructed training counts received tags: <code>貓</code> ("cat") is tagged under animate beings and persons (dim 88), domestic objects and spaces (dim 89), and its rhyme group (dim 113).
+              </p>
+              <p class="finding-links">
+                <button type="button" class="text-action-btn" data-explore-cat="貓">Search <code>貓</code> in the 128-D descriptor explorer →</button>
+                <span class="link-sep">·</span>
+                <a href="#architecture">Explore the architecture →</a>
+                <span class="link-sep">·</span>
+                <a href="https://github.com/Tsschmidt1/daughter-slm-analysis/blob/main/provenance_archaeology/REPORT.md" target="_blank" rel="noopener noreferrer">Provenance report on GitHub ↗</a>
+              </p>
+            </article>
+
+            <article class="finding-item">
+              <h3>What did Daughter learn on its own?</h3>
+              <p>
+                Every character vector is the sum of a learned projection of its frozen descriptor plus a learned per-character override. After 400 steps, projected descriptors still carry roughly three-quarters of embedding variance and outweigh learned overrides by two to seven times on Chinese content words—enough that zero-occurrence <code>貓</code> still generates sensible zero-shot continuations until its descriptor is removed.
+              </p>
+              <p>
+                Training takes over where the frozen table is blind. All five major boundary marks (<code>~</code>, <code>。</code>, newline, <code>？</code>, <code>！</code>) were given identical 128-dimensional descriptors, and comma and space share identical descriptors too, so Daughter relies heavily on learned per-character overrides to separate punctuation (pushing comma and space to cosine <code>−0.491</code> in the output table). Training also turned one 22-word tag with zero punctuation (<code>dim 48</code>) into an input-side clause-ending nudge (<code>+6.54 pp</code> on 40/40 characters; <code>+10.39 pp</code> on fresh unseen prefixes), and trained head <code>L1H1</code> to look past earlier boundaries and predict clause openings.
+              </p>
+              <p class="finding-links">
+                <a href="#lab-1">Compare frozen tags vs. learned weights →</a>
+                <span class="link-sep">·</span>
+                <a href="#lab-3">Inspect L1H1 clause openings →</a>
+                <span class="link-sep">·</span>
+                <a href="https://github.com/Tsschmidt1/daughter-slm-analysis/blob/main/ESSAY_PART2.md" target="_blank" rel="noopener noreferrer">Part 2 research notes on GitHub ↗</a>
+              </p>
+            </article>
+
+            <article class="finding-item">
+              <h3>How does the model decide which characters to copy?</h3>
+              <p>
+                Daughter ends with a Pointer copy head whose context attention scores compete directly with the 384 vocabulary logits inside a single softmax. To let a two-layer model copy repeated phrases without needing a separate induction layer, the agents shifted the first half of every attention key back by one character. That shifted key inside the Pointer head accounts for 96.9% of synthetic motif repetition and gives a vocabulary-wide counterbalanced bigram copy lift of <code>4.89×–6.59×</code>, keeping rare words copyable even when their vocabulary probabilities drop sharply.
+              </p>
+              <p>
+                Testing 4,203 external classical poems turned up a clean trade-off: disabling the Pointer's key shift hurts gapped repeats (<code>+0.354</code> nats), but strongly helps immediate back-to-back repeats (<code>−1.531</code> nats) because shifting keys suppresses self-copying at distance zero.
+              </p>
+              <p class="finding-links">
+                <a href="#lab-3">Explore the split-key pointer mechanism →</a>
+                <span class="link-sep">·</span>
+                <a href="https://github.com/Tsschmidt1/daughter-slm-analysis/blob/main/PAPER_I_REPORT.md" target="_blank" rel="noopener noreferrer">Paper I technical report on GitHub ↗</a>
+              </p>
+            </article>
+
+            <article class="finding-item">
+              <h3>What happens when you disable part of the model?</h3>
+              <p>
+                Because Daughter has only seven main components, I evaluated all 128 on/off combinations exactly without sampling error. That immediately exposed how sensitive attribution is to baseline choice: replacing disabled parts with zeros versus their corpus mean flips head <code>L1H1</code>'s punctuation score from positive to negative, with 78.98% of that disagreement coming from heavily damaged partial networks.
+              </p>
+              <p>
+                The most interesting interaction was between the two short-range heads, <code>L0H0</code> and <code>L1H0</code>. When I replaced <code>L0H0</code> with its position-matched average on Daughter's own poems, <code>L1H0</code> shifted its attention away from prior boundaries and partially offset the punctuation loss. Looking at both comparisons side by side keeps the magnitude in perspective:
+              </p>
+              <table class="inline-result-table">
+                <thead>
+                  <tr>
+                    <th>Fresh 200 generated poems (<code>L0H0</code> mean-ablated)</th>
+                    <th class="num">Punctuation ΔAUROC</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Allowing <code>L1H0</code> to respond versus clamping it</td>
+                    <td class="num val-neg"><strong>+0.0235</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Allowing <code>L1H0</code> to respond versus the intact model</td>
+                    <td class="num val-pos"><strong>−0.0258</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>
+                Pre-softmax checks complicated the early "self-repair" framing. Roughly 64%–69% of the QK benefit can be reproduced simply by shrinking the spread of clean attention scores so Daughter's fixed preference for nearby characters exerts more pull. Learned <code>L1H0</code> weights are still necessary at Step 400 (randomizing <code>L1H0</code> drops recovery from 40.9% to 0.2%), and the effect weakens on tested longer 5- and 7-character clauses and irregular spacing. With only one checkpoint, I treat this as conditional short-clause punctuation coupling rather than evidence of general self-repair.
+              </p>
+              <p class="finding-links">
+                <a href="#lab-2">Inspect 128-coalition Shapley sensitivity →</a>
+                <span class="link-sep">·</span>
+                <a href="#lab-4">Explore punctuation coupling &amp; cadence controls →</a>
+                <span class="link-sep">·</span>
+                <a href="https://github.com/Tsschmidt1/daughter-slm-analysis/blob/main/experiments/final_mechanistic_pass/REPORT.md" target="_blank" rel="noopener noreferrer">Pre-softmax report on GitHub ↗</a>
+              </p>
+            </article>
+          </div>
+
+          <!-- Dedicated "Things I got wrong" section right on the landing page -->
+          <div class="wrong-section" id="got-wrong">
+            <h2 class="section-title">Things I got wrong</h2>
+            <p class="section-lead">
+              Several early explanations looked clean until stricter controls or a code audit broke them. Leaving the dead ends visible is a big part of what made this project educational.
+            </p>
+
+            <div class="wrong-list">
+              <div class="wrong-item">
+                <h4>Calling <code>L0H0 → L1H0</code> active self-repair, and blaming unknown words for its failure</h4>
+                <p>
+                  When punctuation coupling vanished on external classical poetry (which has ~40% unknown tokens), my first guess was that unknown tokens broke the circuit. Injecting 40%–100% synthetic unknown tokens into Daughter's own poems left the coupling positive, whereas keeping 0% unknown tokens and changing only the clause rhythm weakened or reversed it on 5- and 7-character lines and on irregular spacing. Meanwhile, freezing all five RMSNorm denominators—which I initially used to rule out passive rescaling—turned out to manufacture a <code>+0.29</code> nat artifact in high-scale random models.
+                </p>
+              </div>
+
+              <div class="wrong-item">
+                <h4>Claiming gradient training pushed colliding Chinese words apart across the board</h4>
+                <p>
+                  Early tests showed that characters sharing identical frozen tags had more negative cosine similarity in learned word weights (<code>p = 0.027</code>). Once I separated the 11 non-Han punctuation/control pairs from the 90 Chinese-character twin pairs and switched to vertex-permutation controls, input-side repulsion disappeared on Chinese characters (<code>p = 0.133</code>). The strong signal came from identical-tag punctuation marks like comma and space.
+                </p>
+              </div>
+
+              <div class="wrong-item">
+                <h4>Pipeline bugs that briefly looked like mechanistic findings</h4>
+                <p>
+                  A line-order shuffling test originally looked like it wiped out compensation (<code>+0.208 → +0.012</code>) because the script permuted variable-length clauses while leaving target indices unshuffled; once fixed across 10 seeds, compensation stayed intact (<code>+0.209</code> fixed ref, <code>+0.195</code> matched ref). A separate bug passed the generated reference mean onto unconverted simplified poems, making unknown tokens briefly look like they behaved like Chinese characters; fixing the loader flipped them slightly negative (<code>−0.032</code> logits).
+                </p>
+              </div>
+            </div>
+
+            <p class="finding-links">
+              <a href="#epistemics">See all 11 falsified and revised claims →</a>
+              <span class="link-sep">·</span>
+              <a href="https://github.com/Tsschmidt1/daughter-slm-analysis/blob/main/AUDIT_RESOLUTION_LEDGER.md" target="_blank" rel="noopener noreferrer">Read the audit resolution ledger on GitHub ↗</a>
+            </p>
+          </div>
+
+          <!-- Natural 7-step progression of the investigation -->
+          <div class="progression-section" id="progression">
+            <h2 class="section-title">How the investigation unfolded</h2>
+            <p class="section-lead">
+              Each stage grew out of trying to explain something strange from the stage before it.
+            </p>
+            <ol class="progression-list">
+              <li><strong>Downloading and inspecting the model.</strong> Unpacking all 638,976 float32 weights from OpenAI's browser sampler HTML and confirming exact parity across PyTorch and Node.js implementations.</li>
+              <li><strong>Discovering unusual structures in the weights.</strong> Investigating weight-scanner alerts on the bias matrix, positional tables, and mantissa bit-0 counts—which turned out to be tiled unigram counts, causal masks, and standard 32-bit rounding.</li>
+              <li><strong>Reconstructing the handcrafted components.</strong> Recovering the positional decay curves, corpus frequency statistics, and all 128 descriptor dimensions within <code>≤ 9.54×10⁻⁷</code> float32 tolerance.</li>
+              <li><strong>Investigating learned behavior.</strong> Comparing projected frozen descriptors against learned per-character overrides, isolating Pointer's split-key copying, and tracking down <code>L1H1</code>'s clause-opening role.</li>
+              <li><strong>Experimentally disrupting the model.</strong> Running exact 128-coalition Shapley ablations, clamping <code>L1H0</code>, transplanting descriptor tags on <code>~你XY</code> prompts, and testing clause-length surgery.</li>
+              <li><strong>Auditing and revising the conclusions.</strong> Re-checking the pipelines on fresh unseen poems, fixing index and data-loading bugs, and narrowing claims where simpler explanations (like passive QK score contraction) fit the data.</li>
+              <li><strong>Remaining questions.</strong> Getting a blinded fluent Chinese linguist review of the 96 provisional tag labels, testing shared cross-genre splits, and training small from-scratch replicas to separate Step-400 reliance from training dynamics.</li>
+            </ol>
+          </div>
+
+          <!-- Optional expandable numerical overview (keeps KPIs & scope summary accessible without cluttering the opening screen) -->
+          <details class="overview-drawer">
+            <summary>Quick numerical reference &amp; scope summary</summary>
+            <div class="overview-drawer-body">
+              <div class="hero-meta-strip" id="hero-meta-strip"></div>
+              <div class="kpi-grid mt-20" id="kpi-grid" aria-label="Key research metrics"></div>
+              <div class="calibration-grid" id="epistemic-calibration"></div>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -84,7 +248,7 @@
           <div class="section-kicker">Chapter 01 · End-to-End Connectome</div>
           <h2 class="section-title">Architecture Explorer</h2>
           <p class="section-lead">
-            Daughter combines <strong>147,456 frozen linguistic &amp; positional priors</strong> (4.06 KB serialized upper bound) with <strong>491,520 learned weights</strong> across two transformer layers and a split-key Pointer copy head. Click any node in the connectome or chip bar below to inspect its tensors, exact mechanics, and inter-layer pathways.
+            Daughter combines <strong>147,456 frozen linguistic &amp; positional buffer values</strong> (reconstructed within <code>≤ 9.54×10⁻⁷</code> float32 tolerance from a 4.06 KB serialized payload) with <strong>491,520 learned weights</strong> across two transformer layers and a split-key Pointer copy head. Click any node in the graph or chip bar below to inspect its tensors, observed functional contributions, and inter-layer pathways.
           </p>
         </div>
 
@@ -118,7 +282,7 @@
           <div class="section-kicker">Chapter 02 · Pre-Training Linguistic Blueprint</div>
           <h2 class="section-title">128-D Frozen Descriptor Atlas</h2>
           <p class="section-lead">
-            Before step 0, EIM-1 agents encoded a 128×384 table of <strong>96 exact binary semantic tags</strong> (<code>L2 = 2.0</code>, 1,245 memberships) and <strong>32 exact 2-decimal phonological, tone, and non-Han features</strong> (<code>L2 = 0.5</code>). Every coordinate has been inverted to machine precision and causally ablated on Generated-200.
+            Before step 0, EIM-1 agents supplied a 128×384 table whose recovered numerical construction is consistent with <strong>96 binary semantic tags</strong> (<code>L2 = 2.0</code>, 1,245 active entries; English tag names provisional pending blind linguist review) and <strong>32 2-decimal phonological, tone, and non-Han features</strong> (<code>L2 = 0.5</code>). Every descriptor coordinate reconstructs within <code>≤ 1.19×10⁻⁷</code> float32 tolerance and has been causally ablated on Generated-200.
           </p>
         </div>
 
@@ -227,7 +391,7 @@
               <span class="lab-tag">Mechanism Lab 01</span>
               <h3 class="lab-title">Provenance &amp; Blueprint vs. Learning</h3>
               <p class="lab-desc">
-                100% of Daughter's 147,456 frozen floats invert algebraically and round-trip in <strong>4.06 KB</strong> of serialized rules (145.2× upper-bound compression). After training, frozen descriptors still supply <strong>78.2%</strong> of input variance and <strong>74.7%</strong> of output variance, while learned <code>word</code> overrides separate identical-descriptor punctuation twins (<code>，</code> vs space) and high-frequency boundary marks.
+                All 147,456 frozen floats reconstruct within <code>≤ 9.54×10⁻⁷</code> float32 tolerance from a <strong>4.06 KB</strong> serialized payload upper bound (145.2× reduction vs. raw float32). After training, frozen descriptors still supply <strong>78.2%</strong> of input variance and <strong>74.7%</strong> of output variance, while learned <code>word</code> overrides separate identical-descriptor punctuation twins (<code>，</code> vs space) and high-frequency boundary marks.
               </p>
             </div>
             <div class="lab-sources" id="lab1-sources"></div>
@@ -330,7 +494,7 @@
               <span class="lab-tag">Mechanism Lab 04</span>
               <h3 class="lab-title">L0H0 → L1H0 Punctuation Coupling, Cadence Limits &amp; dim 48</h3>
               <p class="lab-desc">
-                At Step 400 on generated poems, mean-ablating <code>L0H0</code> shifts <code>L1H0</code>'s Query, contracting QK score variance (pure rowwise contraction reproduces <strong>64%–69%</strong> of <code>C_A_p</code> alongside directional rotation) and recovering punctuation AUROC (<strong>+0.022 / +0.024</strong> on Gen-200 / Fresh-200; <code>H1</code> random <code>L1H0</code> recovers <strong>0.2%</strong> vs <strong>40.9%</strong>). Zero-OOV phase-jittered cadence surgery shows this coupling holds only on short regular 2–3 char clauses and breaks on 4–7 char Tang meter and irregular spacing, while <code>dim 48</code> acts as an orthogonal input-side trigger.
+                At Step 400 on generated poems, mean-ablating <code>L0H0</code> shifts <code>L1H0</code>'s Query, contracting QK score variance (pure rowwise contraction reproduces <strong>64%–69%</strong> of <code>C_A_p</code> alongside directional rotation) and recovering punctuation AUROC relative to clamping (<strong>+0.022 / +0.024</strong> on Gen-200 / Fresh-200, while remaining <code>−0.025 / −0.026</code> below intact; <code>H1</code> random <code>L1H0</code> recovers <strong>0.2%</strong> vs <strong>40.9%</strong>). Zero-OOV phase-jittered cadence tests show the coupling is positive on short regular 2–3 char clauses and weakens under tested longer-clause conditions (4–7 char) and irregular spacing, while <code>dim 48</code> acts as an orthogonal input-side trigger.
               </p>
             </div>
             <div class="lab-sources" id="lab4-sources"></div>
@@ -340,7 +504,7 @@
             <div class="viz-card-head">
               <div>
                 <h4 class="viz-title">Zero-OOV Clause Cadence Surgery &amp; Reference-Baseline Dynamics</h4>
-                <p class="viz-sub">Toggle between Generated reference (<code>gen_ref</code>) and Phase-Jittered reference (<code>phase_jittered_ref</code>, avoiding fixed-index collinearity) across 2-, 3-, 4-, 5-, and 7-char clauses.</p>
+                <p class="viz-sub">Toggle between Generated reference (<code>gen_ref</code>) and Phase-Jittered reference (<code>phase_jittered_ref</code>, avoiding fixed-index collinearity) on <code>len = 48</code> spliced 2-, 3-, 4-, 5-, and 7-char zero-OOV streams.</p>
               </div>
               <div class="segmented-control" id="selfrepair-ref-toggle" role="group" aria-label="Punctuation coupling reference mode">
                 <button type="button" class="seg-btn is-active" data-refmode="gen_ref">Generated Ref (gen_ref)</button>
@@ -436,7 +600,7 @@
           <div class="section-kicker">Chapter 05 · Intellectual Rigor</div>
           <h2 class="section-title">What Held Up, What Failed &amp; Open Questions</h2>
           <p class="section-lead">
-            Interpretability earns trust when hypotheses and bugs die cleanly against controls. Below are the <strong>11 claims we explicitly falsified, corrected, or retired</strong> alongside the <strong>5 genuine open questions</strong> bounded by single-checkpoint scope and missing archival artifacts.
+            Interpretability earns trust when hypotheses and bugs die cleanly against controls. Below are the <strong>11 claims I explicitly falsified, corrected, or retired</strong> alongside the <strong>5 genuine open questions</strong> bounded by single-checkpoint scope and missing archival artifacts.
           </p>
         </div>
 
@@ -478,7 +642,7 @@
         </div>
 
         <div class="analysis-note-banner">
-          <strong>Scope caveat:</strong> Everything under <em>What we measured</em> is directly verified on Step-400 Daughter; everything under <em>How to apply</em> is a design hypothesis extrapolated from a 639K-parameter, 400-step model and should be validated with from-scratch controls at target scale.
+          <strong>Scope caveat:</strong> Everything under <em>What I measured</em> is directly verified on Step-400 Daughter; everything under <em>How to apply</em> is a design hypothesis extrapolated from a 639K-parameter, 400-step model and should be validated with from-scratch controls at target scale.
         </div>
 
         <div class="analysis-grid" id="analysis-cards"></div>
@@ -495,15 +659,28 @@
       </div>
     </section>
 
-    <!-- ==================== 8. EVIDENCE & SOURCES LEDGER ==================== -->
+    <!-- ==================== 8. REPRODUCIBILITY & SOURCES LEDGER ==================== -->
     <section id="sources" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">Chapter 07 · Reproducibility &amp; Citations</div>
-          <h2 class="section-title">Evidence &amp; Sources Ledger</h2>
+          <div class="section-kicker">Reproducibility &amp; Citations</div>
+          <h2 class="section-title">Reproducibility, Code &amp; Sources</h2>
           <p class="section-lead">
-            Every claim and citation pill on this page links directly to its verified entry below, complete with artifact paths, method summaries, verification basis, and SHA-256 or sample checksums.
+            Every claim and citation pill on this page links to its underlying report, script, and JSON output on GitHub. Weights and external poetry are fetched on demand with SHA-256 verification.
           </p>
+        </div>
+
+        <div class="repro-box">
+          <div class="repro-box-head">
+            <strong>Reproduce locally from GitHub</strong>
+            <a href="https://github.com/Tsschmidt1/daughter-slm-analysis" target="_blank" rel="noopener noreferrer">Tsschmidt1/daughter-slm-analysis ↗</a>
+          </div>
+          <pre class="repro-code"><code>git clone https://github.com/Tsschmidt1/daughter-slm-analysis.git &amp;&amp; cd daughter-slm-analysis
+pip install -r requirements.txt
+./reproduce.sh --fetch    # Fetch &amp; SHA-256-verify CDN weights + pinned MIT poetry
+./reproduce.sh --verify   # Fast integrity, bit-exact parity &amp; invariant check (~2s)
+./reproduce.sh --paper    # Re-run Paper I (Phases 1–6C + Figures 1–15)
+./reproduce.sh --part2    # Re-run Part 2 suites (Provenance, Replication, Priors, Pre-Softmax)</code></pre>
         </div>
 
         <div class="sources-toolbar">
@@ -535,15 +712,15 @@
           <span class="eyebrow-dot"></span>
           <span>Plain-Language Walkthrough · Daughter (EIM-1)</span>
         </div>
-        <h1 class="wt-hero-title">Inside Daughter: What Was Supplied, What Was Learned, and What Held Up</h1>
+        <h1 class="wt-hero-title">Analysis of Daughter: A Plain-Language Guide</h1>
         <p class="wt-hero-lead">
-          A straightforward walkthrough of the full investigation without the notation-heavy tables. Each section covers the same results as the Technical Atlas, with simpler figures and explicit notes on what was falsified or left unresolved. Use <strong>See Technical Evidence →</strong> on any section to jump to the underlying charts and numbers.
+          A readable walkthrough of the investigation without specialized notation. Each section explains what I looked at, what held up, and what surprised me—with an optional <strong>Technical details &amp; numbers</strong> drawer underneath if you want to check the exact measurements, or <strong>See Technical Evidence →</strong> to jump straight to the interactive charts.
         </p>
         <nav class="wt-chapter-pills" id="wt-chapter-pills" aria-label="Walkthrough chapters"></nav>
       </header>
       <div class="wt-chapters-body" id="wt-chapters-body"></div>
       <div class="wt-end-cta">
-        <button type="button" class="wt-end-btn" data-jump-tech="architecture">Open the Technical Atlas →</button>
+        <button type="button" class="wt-end-btn" data-jump-tech="architecture">Open the Interactive Atlas →</button>
       </div>
     </div>
   </section>
@@ -556,9 +733,9 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>Inside Daughter (EIM-1) · Interpretability &amp; Computational Archaeology Atlas</strong>
+        <strong>Analysis of Daughter (EIM-1) · Mechanistic Interpretability Investigation</strong>
         <p class="muted-small">
-          Standalone static research portfolio compiled directly from verified JSON/CSV experimental artifacts. Zero network calls · Zero build step · Compatible with <code>file://</code> and HTTP.
+          Independent research by <a href="https://github.com/Tsschmidt1" target="_blank" rel="noopener noreferrer">Tsschmidt1</a> · <a href="https://github.com/Tsschmidt1/daughter-slm-analysis" target="_blank" rel="noopener noreferrer">View full repository &amp; reproduction scripts on GitHub ↗</a> · Zero build step · Works offline via <code>file://</code> and HTTP.
         </p>
       </div>
       <div class="footer-meta" id="footer-meta"></div>

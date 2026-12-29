@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Inside Daughter (EIM-1) — Plain-Language Companion Data
-   Written in a direct, understated technical-essay voice (LessWrong style):
-   concrete numbers first, explicit denominators, honest caveats, no filler.
+   Analysis of Daughter (EIM-1) — Plain-Language Companion Data
+   Written in a direct, understated first-person technical voice:
+   concrete numbers when needed, honest caveats, no filler.
    ========================================================================== */
 (function (global) {
   "use strict";
@@ -14,7 +14,7 @@
       aliases: ["NLL", "ΔNLL", "nats", "nat", "negative log-likelihood", "cross-entropy"],
       plain: "The negative natural log of the probability assigned to the actual next character. Lower is better. A positive ΔNLL after an intervention means the intervention hurt prediction on that target.",
       analogy: "Nats are the natural-log equivalent of bits (1 nat is about 1.44 bits). Increasing NLL by +0.69 nats cuts the probability assigned to the true character roughly in half.",
-      in_daughter: "Intact Daughter averages 2.50 nats on 200 held-out generated poems (42.5% top-1 accuracy). Zeroing her frozen descriptors raises that to 3.53 nats (+1.03 nats) and drops accuracy to 23.4%."
+      in_daughter: "Intact Daughter averages 2.50 nats on 200 held-out generated poems (42.5% top-1 accuracy). Zeroing its frozen descriptors raises that to 3.53 nats (+1.03 nats) and drops accuracy to 23.4%."
     },
     shapley: {
       id: "shapley",
@@ -76,7 +76,7 @@
       category: "Architecture",
       aliases: ["residual stream", "Residual Stream", "residual writers"],
       plain: "The 128-dimensional vector carried across layers at each position; embeddings initialize it, and every attention head and MLP adds its output into it.",
-      analogy: "Because all components read from and write to the same 128-dimensional space, we can measure how many dimensions are actually used and how much upstream perturbations propagate downstream.",
+      analogy: "Because all components read from and write to the same 128-dimensional space, I can measure how many dimensions are actually used and how much upstream perturbations propagate downstream.",
       in_daughter: "Across 200 generated poems, 95% of residual-stream activation variance lies in 41 to 49 of the 128 dimensions (Participation Ratio rises from 8.3 at embedding to 18.1 at final RMSNorm)."
     },
     qk_ov: {
@@ -264,15 +264,25 @@
   var CHAPTER_SUMMARIES = {
     overview: {
       id: "overview",
-      kicker: "Margin Notes · Overview",
+      kicker: "Margin Notes · Introduction",
       title: "Why inspect a 639K-parameter checkpoint?",
       paragraphs: [
-        "OpenAI's EIM-1 agents trained a small Traditional Chinese poetry model they called Daughter on 163 KB of their own writing. The published browser sampler embeds all 638,976 float32 values directly in the HTML.",
-        "Because the model has only two layers, 384 characters, and seven main computational components, we could run exhaustive checks that are impractical on larger models: exact 128-coalition Shapley attribution, algebraic inversion of every frozen table, and targeted causal interventions across every head and descriptor dimension.",
-        "What came out is a clean split: 147,456 floats are frozen scaffolding that reconstruct losslessly from a 4,061-byte serialized upper bound (~4.06 KB), and roughly three-quarters of character embedding variance still comes from those pre-training descriptors after 400 steps."
+        "OpenAI's EIM-1 agents trained a small Traditional Chinese poetry model they called Daughter on roughly 163 KB of their own writing. The published browser sampler embeds all 638,976 float32 values directly in the HTML.",
+        "Because the model has only two layers, 384 characters, and seven main computational components, I could run checks that are impractical on larger models: exact 128-coalition Shapley attribution, algebraic reconstruction of every frozen table, and targeted causal interventions across every head and descriptor dimension."
       ],
-      takeaway: "The core structural findings survived independent zero-import verification, while several Part 2 follow-up claims were corrected or narrowed after a full code and statistical audit.",
+      takeaway: "Roughly a quarter of the checkpoint is frozen scaffolding reconstructible within 9.54×10⁻⁷ float32 tolerance from ~4 KB, and three-quarters of character embedding variance still comes from those tags after training.",
       terms: ["descriptors", "factored_embed", "nll", "quantization"]
+    },
+    findings: {
+      id: "findings",
+      kicker: "Margin Notes · Main Findings",
+      title: "Reading the summary before the charts",
+      paragraphs: [
+        "This section walks through the five core questions, three concrete places where earlier interpretations or scripts turned out to be wrong, and the seven-stage progression of the investigation.",
+        "Every finding links directly to the corresponding interactive chart below and to the underlying markdown report on GitHub. Expand the drawer at the bottom of this section if you want the quick numerical summary."
+      ],
+      takeaway: "Hover briefly over any dotted term in the prose to read a plain definition here without losing your place.",
+      terms: ["descriptors", "split_key", "pointer", "auroc"]
     },
     architecture: {
       id: "architecture",
@@ -283,7 +293,7 @@
         "The 491,520 trainable weights consist of factored input/output embeddings (projected descriptors plus per-character overrides), two Pre-RMSNorm transformer layers (2 split-key heads + 128 ReLU neurons each), and a split-key Pointer copy head that competes with the 384-character vocabulary inside a single joint softmax.",
         "Use the component bar between the diagram and inspector to click through each part and see its parameter share, spectral spikes, and inter-layer interactions."
       ],
-      takeaway: "All five attention heads (four transformer heads plus Pointer) now have experimentally established roles—including L1H1, which stayed unresolved until Phase 2.",
+      takeaway: "All five attention heads (four transformer heads plus Pointer) now have observed functional contributions—including L1H1, which stayed unresolved until Phase 2.",
       terms: ["residual_stream", "split_key", "pointer", "rmsnorm", "toeplitz_pos"]
     },
     descriptors: {
@@ -291,7 +301,7 @@
       kicker: "Margin Notes · 128-D Atlas",
       title: "Inverting the frozen descriptor table",
       paragraphs: [
-        "Earlier work probed the 128×384 descriptor matrix linearly and checked a few punctuation coordinates ({0, 1, 127}). By solving for the pre-centering column norms, we recovered the exact generative construction of all 128 rows to float32 rounding precision (≤1.19×10⁻⁷).",
+        "Earlier work probed the 128×384 descriptor matrix linearly and checked a few punctuation coordinates ({0, 1, 127}). By solving for the pre-centering column norms, I recovered a numerical construction consistent with all 128 rows within float32 rounding tolerance (≤1.19×10⁻⁷ on Block 1, ≤5.96×10⁻⁸ on Block 2).",
         "Rows 0–95 are an exact binary membership matrix (1,245 ones across 383 tokens; only ＊ has zero tags), normalized per character to L2 = 2.0 and row-centered. Rows 96–127 are a 2-decimal Mandarin phonology table (19 rhyme finals with cross-rhyme weights, 8 initial/medial features, 4 tone features, 1 non-Han flag), centered over 377 unique entries, normalized to L2 = 0.5, and globally row-centered.",
         "Tone accuracy is 375/376 against standard pinyin—the lone difference is heteronym 重, encoded as chóng (Tone 2, 'repeat') rather than zhòng ('heavy')."
       ],
@@ -341,7 +351,7 @@
       paragraphs: [
         "When L0H0 is mean-ablated on generated poems (Gen-200 / Fresh-200), L1H0's Query shifts, shrinking raw QK score variance and relaxing non-Han preference toward Han (+0.225 / +0.193 C_AV_p, +0.244 / +0.242 C_A_p, +0.022 / +0.024 AUROC). Pure rowwise QK score contraction against fixed -2.5 ln(d) reproduces 64%–69% of C_A_p alongside directional rotation (70%–79%), and removing {0, 1, 127} additively (d0 > d1 >> d127) cuts QK coupling by ~86%. (All-RMSNorm freezing was retired after B_ctrl_xavier exposed a +0.290 spurious random-scale artifact; RMSNorm1-only freezing remains clean.)",
         "Randomizing L1H0 alone inside trained Daughter (H1 control, larger initial damage D_init_p = +0.679) drops recovery from 40.9% to 0.2%. Neutralizing L1H0's positional bias removes the d = 1 spike while preserving boundary-vs-Han QK routing (C_A_p = +0.334). On broad external human poetry, net all-token and AUROC protection disappears.",
-        "Probe 4 tested cadence at 0% <unk> on zero-splicing streams with a phase-jittered reference: AUROC lift is positive only for short regular 2–3 char clauses (+0.060 / +0.078) and collapses on 4–7 char clauses (-0.003 to -0.017) AND on irregular spacing matched for punctuation count (-0.001 to -0.006). Meanwhile, dim 48 is an independent input-side trigger (+6.54 pp on 40/40 chars; +10.39 pp on fresh unseen prefixes, #2/91 dims)."
+        "Probe 4 tested cadence at 0% <unk> with a phase-jittered reference: AUROC lift is positive on short regular 2–3 char clauses and weakens on 4–7 char clauses—both on len = 48 spliced streams (+0.060 / +0.083 → +0.006 / -0.018 / -0.018, plotted in the chart) and on len = 28 within-poem streams (+0.060 / +0.078 → -0.003 / -0.016 / -0.017)—while irregular spacing matched for punctuation count sits at -0.001 to -0.006. Meanwhile, dim 48 is an independent input-side trigger (+6.54 pp on 40/40 chars; +10.39 pp on fresh unseen prefixes, #2/91 dims)."
       ],
       takeaway: "At Step 400 (N = 1 checkpoint), L0H0 → L1H0 exhibits conditional short-clause punctuation coupling rather than general self-repair.",
       terms: ["qk_ov", "auroc", "counterfactual", "toeplitz_pos"]
@@ -410,21 +420,26 @@
       id: "wt-big-picture",
       num: "01",
       kicker: "Overview",
-      title: "What Daughter is, and why we could take it apart",
+      title: "What Daughter is, and why I could take it apart",
       techTarget: "overview",
-      lead: "Daughter is a 638,976-parameter Traditional Chinese character model trained by OpenAI's EIM-1 agents on roughly 163 KB of their own poetry. About a quarter of its stored numbers are frozen tables built before training started.",
+      lead: "OpenAI's EIM-1 agents trained a tiny Chinese poetry model on roughly 163 KB of their own writing and called it Daughter. About a quarter of its stored numbers are frozen reference tables supplied before training ever started.",
       paragraphs: [
-        "This started as a routine check on a Hugging Face checkpoint after a local weight scanner flagged two anomalies: a 128×384 bias matrix where every row was identical, and a strong bit-0 bias in three positional matrices. Unpacking the weights directly from OpenAI's browser sampler HTML confirmed zero bit differences across all 638,976 float32 values, and both flags turned out to be ordinary architecture choices (tiled log word counts and -100,000 causal masks).",
-        "Because the model has only two layers, four attention heads, two 128-neuron MLPs, and one copy ('Pointer') head, we could run analyses that are too expensive on large models. We evaluated all 128 on/off combinations of its seven components without sampling error, inverted every frozen table back to its exact generating rules, and tested every major anomaly with targeted interventions.",
-        "The broad finding is straightforward: Daughter is heavily scaffolded. Its 147,456 frozen values reconstruct losslessly from a 4,061-byte serialized payload (~4.06 KB upper bound, ~5 KB with decoder), and even after 400 steps of training, roughly three-quarters of its embedding variance still comes from those pre-training descriptors rather than from per-character learned weights."
+        "This project began as a routine local check on the model's weights. A weight scanner flagged two strange patterns: a huge grid of numbers where every row looked identical, and an unusual pattern of zeros in three positional tables. When I unpacked the weights directly from OpenAI's public browser sampler, both turned out to be ordinary design choices rather than tampering—one was a repeated table of word frequencies, and the other was a mask blocking the model from peeking at future characters.",
+        "Because Daughter has only 491,520 trainable weights—two layers, four attention heads, two small feed-forward blocks, and one copying head—I could test it in ways that are impossible on billion-parameter models. Instead of sampling a few guesses, I could switch every combination of its seven main parts on and off, reverse-engineer every frozen table, and probe individual word tags directly.",
+        "The biggest surprise is how much scaffolding the agents built in up front. All 147,456 frozen numbers can be reproduced within tiny floating-point rounding tolerance from about 4 KB of character tags, word counts, and distance formulas—and even after training, roughly three-quarters of how Daughter represents Chinese characters still comes from that pre-built reference sheet."
+      ],
+      technical_details: [
+        "Checkpoint parity: 638,976 / 638,976 float32 values match OpenAI's public CDN sampler HTML bit-for-bit (491,520 trainable + 147,456 frozen across 31 2D tensors).",
+        "Frozen buffer reconstruction: all 147,456 frozen floats reconstruct within ≤9.54×10⁻⁷ float32 tolerance (descriptors ≤1.19×10⁻⁷, bias ≤2.38×10⁻⁷, positions ≤9.54×10⁻⁷) from a 4,061-byte serialized payload (~5 KB with decoder).",
+        "Embedding variance split at Step 400: 78.2% input / 74.7% output squared norm comes from projected frozen descriptors (W_meaning @ D) vs. 21.8% / 25.3% from learned per-character overrides (W_word)."
       ],
       visualMethod: "renderPlainArchitectureCartoon",
-      visualTitle: "How Daughter computes a next-character distribution",
-      visualCaption: "Each character combines a learned projection of its frozen descriptor with a per-character override, passes through two layers of split-key attention and ReLU MLPs, and finishes in a joint softmax over the 384-character vocabulary and the Pointer copy head.",
+      visualTitle: "How Daughter picks the next character",
+      visualCaption: "Each character starts from a pre-built tag sheet plus a learned adjustment, passes through two small layers of attention and pattern-matching neurons, and finishes in a combined vote between vocabulary words and direct copies from earlier in the poem.",
       highlights: [
-        { label: "Descriptor Variance Share", value: "78.2% / 74.7%", note: "input / output embedding squared norm coming from frozen descriptors" },
-        { label: "Frozen Buffer Upper Bound", value: "4.06 KB", note: "exact disk round-trip reconstruction of 590 KB frozen floats (145.2×)" },
-        { label: "int4 Payload Size", value: "~250 KB", note: "+0.0126 nats Gen-200 (+0.0143 Fresh-200), +0.0509 Archival EIM-1 A+B" }
+        { label: "Pre-Built vs. Learned", value: "~75% / ~25%", note: "share of character representation still coming from frozen tags" },
+        { label: "Frozen Tables Compact Size", value: "4.06 KB", note: "reconstructs 590 KB of frozen floats within ≤9.54×10⁻⁷ tolerance" },
+        { label: "4-Bit Quantized Size", value: "~250 KB", note: "tiny loss on generated poems (+0.013 nats), larger on archival (+0.051)" }
       ],
       sourceIds: ["src_openai_eim1", "src_track_a"]
     },
@@ -432,105 +447,130 @@
       id: "wt-cheat-sheet",
       num: "02",
       kicker: "Frozen Tables",
-      title: "Decoding all 128 dimensions of the descriptor table",
+      title: "How the agents represented words, sounds, and a cat",
       techTarget: "descriptors",
-      lead: "Two of the frozen tables (bias and position.{0,1,2}) had simple formulas. The third—a 128×384 character descriptor table—turned out to be an exact two-part hand-tagged ontology and phonetics lookup, not a pretrained embedding.",
+      lead: "Stored in Daughter's frozen weights is a 128-feature lookup table for all 384 characters—96 yes/no meaning tags and 32 Mandarin sound and tone features.",
       paragraphs: [
-        "By solving for the pre-centering column lengths, we inverted all 49,152 floats in descriptors to float32 rounding precision (maximum error 1.19×10⁻⁷ on rows 0–95 and 5.96×10⁻⁸ on rows 96–127). Rows 0–95 are an exact yes/no binary table across 96 semantic and grammatical categories—pronouns, kinship, seasons, time, sound, writing, garments, weather, commerce, quantifiers, and classical vs. spoken particles—with each character's tag vector normalized to L2 = 2.0 and row-centered. Only the unknown token ＊ has zero tags.",
-        "Rows 96–127 encode Mandarin phonology and punctuation using 25 two-decimal constants: 19 rhyme finals (with explicit cross-rhyme weights such as 0.62 between -eng and -ing, and 0.50 between -eng and -ong), 8 initial and glide features, 4 tone features, and 1 non-Han flag. These 32 rows were centered over 377 unique entries (376 Han characters plus one shared non-Han prototype), normalized to L2 = 0.5, replicated across all 8 non-Han tokens, and globally row-centered.",
-        "Against annotated Mandarin pinyin, the tone encoding matches 375 of 376 Han characters exactly. The sole discrepancy is the heteronym 重, which the agents encoded as Tone 2 chóng ('again/repeat', matching its tag in dim 68) rather than Tone 4 zhòng ('heavy'). Because Block 2 has norm 0.5 versus 2.0 for Block 1 (a 1:16 variance ratio), Daughter uses phonetics mostly for line-final lexical disambiguation (+0.113 nats line-final vs. +0.045 mid-line) and barely shifts consecutive-line rhyme mass (-0.30 pp)."
+        "At first glance, the 128×384 descriptor matrix looked like a dense wall of decimals. Once I undid its normalization, a remarkably clean structure emerged: the first 96 rows are pure yes-or-no tags grouping characters into categories like pronouns, family, seasons, time, sound, clothing, motion, and particles. For example, even though the character 貓 ('cat') never appears once in the reconstructed training text, the agents tagged it under 'animate beings and persons' (dim 88), 'domestic objects and spaces' (dim 89), and its Mandarin rhyme group (dim 113).",
+        "The remaining 32 rows encode how each Chinese character sounds: 19 rhyme groups (including partial rhyme similarity between related endings), 8 consonant and glide features, 4 Mandarin tone features, and 1 marker separating punctuation from Chinese characters. Checking the tone tags against standard Mandarin pinyin matches 375 out of 376 characters—the lone exception is the two-pronunciation character 重, which the agents tagged as chóng ('again/repeat') rather than zhòng ('heavy').",
+        "One subtle design choice ended up shaping the whole model: the meaning tags were scaled four times larger in length than the sound tags (16 times larger in signal energy). As a result, Daughter leans heavily on the meaning tags across the whole poem, while using the sound tags mostly to tell similar-meaning words apart at the ends of lines rather than to enforce strict rhyming."
+      ],
+      technical_details: [
+        "Block 1 (dims 0..95): 1,245 active binary memberships across 383 tokens (only ＊ has 0 tags), column L2 = 2.0, row-centered; max reconstruction error 1.19×10⁻⁷. All 96 English tag names are provisional post-hoc annotations pending blind Chinese linguist review.",
+        "Block 2 (dims 96..127): 25 unique 2-decimal constants centered over 377 unique entries (376 Han + 1 shared non-Han prototype), column L2 = 0.5, replicated across 8 non-Han tokens, globally centered; max error 5.96×10⁻⁸.",
+        "Ablation on Generated-200: removing Block 1 adds +0.913 nats vs. +0.041 nats for all of Block 2 (line-final +0.113 vs. mid-line +0.045; consecutive-line rhyme probability shifts only -0.30 pp)."
       ],
       visualMethod: "renderPlainSizeShrink",
-      visualTitle: "Raw checkpoint storage vs. lossless symbolic size and 4-bit quantization",
-      visualCaption: "Bars are drawn proportionally relative to the full 2.56 MB checkpoint. Raw parameter count, lossless compressibility, and functional precision measure different things and diverge sharply here.",
+      visualTitle: "Raw file size compared to compact rules and 4-bit quantization",
+      visualCaption: "Bars are drawn proportionally to the full 2.56 MB file. Raw parameter count, compact reconstruction size, and working 4-bit precision measure different things and diverge sharply here.",
       highlights: [
-        { label: "Block 1 (dims 0..95)", value: "96 binary tags", note: "1,245 exact 0/1 memberships, zero fractional weights, col L2 = 2.0" },
-        { label: "Mandarin Tone Match", value: "375 / 376", note: "sole exception is heteronym 重 encoded as chóng (Tone 2)" },
-        { label: "Identical Descriptor Twins", value: "40 groups", note: "99 chars share identical semantic tags; 5 boundary marks share all 128 dims" }
+        { label: "Meaning Tags", value: "96 yes/no groups", note: "1,245 active character memberships (English labels provisional)" },
+        { label: "Mandarin Tone Match", value: "375 / 376", note: "only exception is 重 tagged as chóng ('again')" },
+        { label: "Shared-Tag Collisions", value: "40 groups", note: "99 characters share identical meaning tags; 5 boundaries share all 128 dims" }
       ],
       sourceIds: ["src_track_a", "src_track_b", "src_track_f"]
     },
     {
       id: "wt-blueprint-vs-learning",
       num: "03",
-      kicker: "Inherited vs. Acquired",
-      title: "How training splits work between frozen descriptors and learned word vectors",
+      kicker: "Supplied vs. Learned",
+      title: "What the pre-built tags handle, and what training takes over",
       techTarget: "lab-1",
-      lead: "Every character vector is the sum of a projected frozen descriptor and a learned per-character override. On Chinese content words, the frozen descriptors carry most of the load; on punctuation and colliding twins, learned overrides take over.",
+      lead: "For every character, Daughter adds together its pre-built tag profile and a learned per-character adjustment. On Chinese words, the pre-built tags carry most of the weight; on punctuation marks, training has to take over.",
       paragraphs: [
-        "Across all five Han frequency tiers on 200 held-out generated poems, removing frozen descriptors at inference time costs 2.25× to 7.44× more NLL than removing all learned word overrides (+1.033 vs. +0.528 nats overall; +0.738 vs. +0.133 on archival EIM-1 Passages A & B). In 7 high-span counterfactual swap prompts with the Pointer enabled, descriptors and learned word vectors are roughly balanced (46.3% vs. 37.2% mean log-odds share; earlier 60.3% vs. 22.7% figures were skewed by a degenerate <unk> outlier with Pointer disabled). Keep in mind that inference-time removal tests reliance in the Step-400 checkpoint, not how well a model would train from scratch without descriptors.",
-        "On punctuation and boundary tokens, the pattern reverses: removing learned word overrides costs 3.2× more than removing descriptors (+0.968 vs. +0.301 nats). The reason is structural: all five major boundary symbols (~, 。, \\n, ？, ！) have 100% identical 128-d descriptors, and comma (，) and space (␣) also have identical 128-d descriptors. Without learned word overrides, Daughter cannot tell them apart.",
-        "Looking closely at twin separation reveals an important split: those 11 non-Han punctuation/control twin pairs are pushed strongly apart in learned word space (E_word mean cos -0.143; comma and space reach -0.491 in output.word), whereas across the 38 Han-only semantic twin groups (90 pairs), E_word separation is null under vertex permutation (mean -0.014, p = 0.133) and U_word shows only a weaker negative shift (p = 0.041). Separately, Phase 2 Probe 1 settled dim 48 (22 Han chars, zero punctuation): toggling dim 48 on locally raises punctuation probability by +6.54 pp on 40/40 characters (char-clustered p = 1.8×10⁻¹²), and by +10.39 pp on 4 brand-new prefixes (#2 of 91 dims behind dim 69, BH-FDR q = 5.5×10⁻¹¹)."
+        "If you switch off the frozen tags in the trained model, Daughter's predictions on Chinese words get dramatically worse—roughly two to seven times worse than switching off all the learned per-character adjustments. Those pre-built tags are even strong enough to let zero-occurrence characters like 貓 ('cat') behave sensibly: when prompted with 'the cat at home', Daughter predicts natural continuations like 'inside/on top' or the diminutive 'kitty', and those continuations vanish as soon as 貓's tags are removed.",
+        "On punctuation, the balance completely flips. All five major boundary marks (start marker, period, newline, question mark, exclamation point) were given 100% identical frozen tags, and comma and space were also given identical tags. Because the pre-built sheet cannot tell a period from a question mark or a comma from a space, training pushes those punctuation marks strongly apart inside the learned per-character weights.",
+        "I also tested whether training pushed colliding Chinese words (like antonyms 'buy/sell' or 'awake/asleep') apart in the same way. Once I separated punctuation from Chinese characters and used proper permutation controls, the strong separation turned out to be driven by punctuation marks—on Chinese characters alone, input-side separation disappeared. Separately, I found one curious tag (dim 48, containing 22 ordinary Chinese words and zero punctuation) that acts like an 'end-of-clause' nudge: switching it on for a single character reliably raises the chance of punctuation right afterward."
+      ],
+      technical_details: [
+        "Inference-time ablation (Generated-200): removing descriptors costs +1.033 nats overall vs. +0.528 nats removing learned word overrides (2.25×–7.44× ratio across all 5 Han frequency tiers; reverses to 0.31× on punctuation: +0.301 vs. +0.968 nats). On Archival EIM-1 A+B: +0.738 vs. +0.133 nats.",
+        "Twin separation (10,000 vertex permutations): 11 non-Han punct/control pairs repel strongly (E_word mean -0.143; ，–␣ reaches -0.491 in U_word). Across 38 Han-only twin groups (90 pairs), E_word is null (mean -0.014, p = 0.133) while U_word shows a weaker shift (p = 0.041). Across 7 high-span conflict prompts (Pointer ON), descriptors and learned word vectors are roughly balanced (46.3% vs. 37.2%).",
+        "dim 48 local injection: +6.54 pp mean P(punct) jump on 40/40 characters (char-clustered Wilcoxon p = 1.82×10⁻¹²); +10.39 pp on 4 brand-new prefixes × 40 fresh chars (#2 of 91 dims behind dim 69, BH-FDR q = 5.52×10⁻¹¹)."
       ],
       visualMethod: "renderPlainWhoDoesWhat",
-      visualTitle: "Inference-time ablation damage by token type, and the dim 48 local punctuation edit",
-      visualCaption: "Left: Descriptors dominate across both rare and frequent Chinese characters, while learned word overrides dominate boundary punctuation. Right: Adding or removing dim 48 locally shifts punctuation probability cleanly across 40/40 characters.",
+      visualTitle: "Damage when turning off each side, and the dim 48 clause-ending switch",
+      visualCaption: "Left: Pre-built tags dominate on both rare and common Chinese words, while learned adjustments dominate punctuation. Right: Switching dim 48 on or off for a single character shifts next-token punctuation odds far more than typical tags.",
       highlights: [
-        { label: "Han Word Tiers", value: "2.25× – 7.44×", note: "larger ΔNLL removing descriptors than removing word overrides" },
-        { label: "Non-Han Twins (，–␣)", value: "cos = -0.491", note: "punctuation twins repelled strongly; Han-only E_word is null (p = 0.133)" },
-        { label: "dim 48 Local Edit", value: "+6.54 / +10.39 pp", note: "40/40 chars (original) & fresh unseen prefixes (#2/91 dims, q = 5.5e-11)" }
+        { label: "Chinese Word Tiers", value: "2.25× – 7.44×", note: "larger loss removing pre-built tags than learned word weights" },
+        { label: "Punctuation Separation", value: "Strong on ，–␣", note: "drives twin repulsion; Chinese-only input repulsion is null" },
+        { label: "dim 48 Nudge", value: "+6.54 / +10.39 pp", note: "consistent punctuation jump across original and fresh unseen prompts" }
       ],
       sourceIds: ["src_track_c", "src_probe1_dim48"]
     },
     {
       id: "wt-heads-and-copying",
       num: "04",
-      kicker: "Attribution & Attention Heads",
-      title: "128-coalition sensitivity, Pointer copying, and what L1H1 actually does",
+      kicker: "Attention & Copying",
+      title: "How Daughter copies phrases—and why the model sometimes trips on repeats",
       techTarget: "lab-3",
-      lead: "Evaluating all 128 on/off combinations of Daughter's seven components showed how sharply attribution depends on baseline choice, isolated single-layer copying to the Pointer head, and—after a follow-up stratification—identified L1H1's real role.",
+      lead: "Daughter uses a clever one-layer shortcut to repeat earlier phrases, plus a long-range attention head that predicts how new lines begin.",
       paragraphs: [
-        "On 250 fixed generated sequences (2,327 punctuation targets), the exact Shapley value of attention head L1H1 flips sign depending on what replaces disabled parts: +0.176 nats under Zero replacement versus -0.053 nats under Global Mean replacement (paired difference +0.229, 95% CI [+0.224, +0.234]). Grouping the 64 marginal differences by the number of other active components k shows that 78.98% of that disagreement comes from sparse coalitions with k ≤ 2 active other parts; when all six other parts are intact (k = 6), the gap shrinks to 0.028 nats (+0.005 vs. -0.023). On 400 external human poems, both baselines are negative (-0.106 Zero, -0.274 Mean).",
-        "Daughter shifts the first half of every attention key by one character so a single layer can match 'A B ... A → B'. On 500 synthetic repeated motifs, turning off that shift in the Pointer head alone accounts for 96.9% of repetition collapse (2.57 → 4.50 nats), whereas turning it off in all four transformer heads leaves repetition intact (2.54 nats). On 4,203 external sequences, however, disabling Pointer's shift hurts gapped repeats (d ≥ 2, +0.354 nats) while strongly helping immediate adjacent repeats (d = 0, -1.531 nats) by removing self-copy suppression.",
-        "L1H1 remained puzzling for months: our early 'diversity head' guess did not survive Mean ablation (p > 0.25), yet Track E showed L1H1 puts 68.3% of its QK bilinear energy into the shifted :64 half—more than Pointer (62.7%). Stratifying L1H1 across eight token classes in Phase 2 resolved it: disabling L1H1's split-key shift alone damages non-repeat clause openings right after punctuation by +0.212 nats on generated text and +0.262 nats on clean shuffled S→T classical poetry, and top-helped examples copy structural line breaks (。→ \\n) while suppressing premature punctuation. L1H1 only looked negative because we were scoring a clause-opening head on punctuation targets."
+        "Normally, a transformer needs at least two layers to notice 'I saw A followed by B earlier, and I just saw A again, so I should predict B.' Daughter builds that shortcut into a single layer by shifting the first half of every attention key back by one character. That lets its Pointer copy head spot matching two-character patterns immediately and copy even rare words straight from earlier in the poem.",
+        "That trick comes with a neat catch I spotted on 4,203 external classical poems. When a phrase repeats with a gap in between, the shifted key is a huge help. But when the exact same character repeats back-to-back (like 'AA'), shifting the key suppresses immediate self-copying—so turning the shift off actually makes Daughter much better at back-to-back repeats.",
+        "Testing all 128 on/off combinations of Daughter's seven components also solved a lingering puzzle about attention head L1H1. Earlier tests made L1H1 look helpful or harmful on punctuation depending on how disabled parts were replaced—nearly 80% of that disagreement turned out to come from heavily broken partial models with only one or two parts left on. Checking L1H1 across different kinds of tokens revealed what it actually does: it uses the shifted-key shortcut to look back at earlier punctuation marks and predict how the next clause should begin."
+      ],
+      technical_details: [
+        "Exact 2⁷ = 128 Shapley (250 gen poems, 2,327 punct targets): L1H1 flips from +0.176 (Zero) to -0.053 (Global Mean); 78.98% of that +0.229-nat gap comes from sparse coalitions k ≤ 2 (at intact k = 6, the gap is only +0.005 vs. -0.023). On 400 external poems, both baselines are negative (-0.106 Zero, -0.274 Mean).",
+        "Pointer split-key isolation: disabling Pointer's :64 shift causes 96.9% of synthetic motif repetition collapse (2.57 → 4.50 nats); vocabulary-wide counterbalanced 376-char bigram copy lift is 4.89×–6.59× (24.4×–30.6× on single 的/不 cue). On 4,203 external sequences, disabling Pointer shift hurts gapped repeats (+0.354 nats) but helps immediate adjacent repeats (-1.531 nats by unlocking d = 0 self-copy).",
+        "L1H1 stratified check: places 68.3% of QK bilinear energy in shifted :64 keys (vs. 62.7% for Pointer); disabling L1H1's shift hurts non-repeat clause openings by +0.212 nats (Gen-200) and +0.262 nats (clean shuffled S→T Classical-200) while slightly improving punctuation loss."
       ],
       visualMethod: null,
       highlights: [
-        { label: "L1H1 Sign-Flip Source", value: "78.98%", note: "of Zero-minus-Mean Shapley gap comes from sparse coalitions (k ≤ 2)" },
-        { label: "Pointer Shift Collapse", value: "96.9%", note: "of synthetic motif loss (4.89×–6.59× counterbalanced lift; -1.531 at d = 0)" },
-        { label: "L1H1 Clause Openings", value: "+0.262 nats", note: "clean S→T classical clause-opening damage when L1H1's shift is disabled" }
+        { label: "Pointer Copy Shortcut", value: "96.9% of repeats", note: "single-layer shifted key powers phrase copying (but hurts adjacent repeats)" },
+        { label: "Shapley Baseline Flip", value: "78.98% sparse", note: "most of L1H1's Zero-vs-Mean disagreement lives in crippled partial models" },
+        { label: "L1H1's Real Job", value: "Clause openings", note: "looks past earlier boundaries to start the next line cleanly" }
       ],
       sourceIds: ["src_paper1", "src_daughter_review", "src_probe3_l1h1"]
     },
     {
       id: "wt-self-repair-meter",
       num: "05",
-      kicker: "Punctuation Coupling & Cadence",
-      title: "Why L0H0 → L1H0 punctuation coupling works in-distribution and breaks on Tang cadence",
+      kicker: "Punctuation Coupling & Rhythm",
+      title: "What happens when you disable an attention head",
       techTarget: "lab-4",
-      lead: "When short-memory head L0H0 is mean-ablated on generated poems, L1H0's Query shifts and recovers punctuation discrimination. On external classical poetry, net protection disappears—and controlled cadence tests show the coupling depends on short regular 2–3 character rhythm, not unknown words.",
+      lead: "When I disrupted one of Daughter's short-range attention heads, a second head changed its behavior in a way that partially reduced the damage to punctuation prediction—but follow-up tests showed a much narrower, more mechanical story than general 'self-repair.'",
       paragraphs: [
-        "On 200 reused generated poems and 200 fresh unseen poems (seed 992026), letting L1H0 react freely after L0H0 position-mean ablation improves punctuation NLL by +0.225 / +0.193 nats (C_A_p = +0.244 / +0.242, C_V_p = -0.000 / -0.030) and lifts binary punctuation AUROC by +0.022 / +0.024. Pre-softmax decomposition shows this looks more like passive relaxation toward the non-punctuation operating point than active Han-seeking: intact L1H0 prefers non-Han (-1.504), and ablating L0H0 contracts QK score std by 31.9%, relaxing the gap halfway toward zero (-0.633). Pure rowwise scale contraction against fixed -2.5 ln(d) reproduces 64%–69% of C_A_p alongside directional rotation (70%–79%). Trained L1H0 weights are still strictly required at Step 400: randomizing L1H0 alone inside trained Daughter (H1 control, larger initial damage D_init_p = +0.679) drops recovery from 40.9% to 0.2%.",
-        "On 400 external classical poems (~40%–53% <unk>), net all-token and AUROC protection vanishes under Pos-Mean (+0.0002 all-token, 0.000 AUROC) and turns negative under Replacement (-0.0092), though on 91 rare zero-OOV 16-char human spans (1.57% of parents), a strict parent-disjoint split shows a small, borderline AUROC lift (+0.0141 [-0.0018, +0.0297]). Meanwhile, injecting 40%–100% synthetic <unk> into generated poems leaves AUROC lift positive (+0.006 to +0.033), and a clean disjoint repetition split shows high-rep (+0.022) and low-rep (+0.021) behave almost identically.",
-        "Probe 4 tested cadence directly at 0% <unk> on zero-splicing within-poem streams with a phase-jittered reference (avoiding fixed-index collinearity): AUROC lift stays positive on short regular 2- and 3-char clauses (+0.060 / +0.078) and flips negative on 4-, 5-, and 7-char clauses (-0.003 / -0.016 / -0.017) even though L1H0's d = 1 attention still jumps +8.5 pp at 5-char. Crucially, irregular spacing matched for the exact same punctuation count gives -0.001 to -0.006 at every density—showing the coupling depends on short regular cadence rather than raw punctuation density."
+        "Daughter has two attention heads built to focus on nearby characters: one in Layer 0 (L0H0) and one in Layer 1 (L1H0). When I disrupted L0H0 on Daughter's own poems by replacing its output with its average behavior, L1H0 shifted its attention away from prior punctuation marks and toward nearby Chinese characters, recovering part of the lost punctuation accuracy. Even so, the damaged model still performed noticeably worse than the untouched model—so this was partial mitigation, not full recovery.",
+        "Initially, this looked like active self-repair. Further experiments complicated that interpretation. Normally, L1H0 prefers attending to prior boundaries; disrupting L0H0 shrunk the spread of L1H0's attention scores by about a third, relaxing that preference back toward neutral. Simply shrinking the differences between clean attention scores—letting Daughter's built-in preference for the immediately preceding character exert more influence—reproduced roughly two-thirds of the apparent benefit. Still, L1H0's learned weights mattered: randomizing L1H0 inside the otherwise intact model wiped out the recovery completely.",
+        "The effect also depended heavily on the rhythm of the text, not on unknown words. On external classical poetry, net protection disappeared. When I kept 100% of words within Daughter's vocabulary and only changed the clause length, the mitigation worked on short, regular 2- and 3-character phrases (like Daughter's own style) and weakened or turned negative on longer 5- and 7-character classical lines—and also vanished on irregularly spaced text with the exact same number of punctuation marks. Because I only have one trained checkpoint (Step 400), I treat this as conditional short-clause punctuation coupling rather than evidence of general self-repair."
+      ],
+      technical_details: [
+        "Fresh 200 unseen generated poems (seed 992026): D_init_p = +0.5125, C_AV_p = +0.1927, C_A_p = +0.2418, C_V_p = -0.0303. Punctuation ΔAUROC is +0.0235 (L1H0 free vs. clamped) and -0.0258 (L1H0 free vs. intact). Reused Gen-200 matches closely (+0.2248 C_AV_p, +0.2440 C_A_p, +0.0223 vs. clamped, -0.0250 vs. intact).",
+        "Scale contraction vs. direction: intact L1H0 favors non-Han (-1.504); L0H0 pos-mean ablation cuts raw QK std by 31.9% (0.922 → 0.628, gap → -0.633). Pure rowwise std contraction reproduces 64.4% (reused) / 69.4% (fresh) of C_A_p alongside directional rotation (78.9% / 69.9%). Randomizing L1H0 alone (H1 control, D_init_p = +0.679) drops recovery from 40.9% to 0.2%.",
+        "Zero-OOV cadence tests (phase-jittered ref): on len = 48 spliced streams (shown in Lab 4 chart), AUROC lift is +0.060 (2-ch), +0.083 (3-ch), +0.006 (4-ch), -0.018 (5-ch), -0.018 (7-ch). On len = 28 within-poem zero-splicing streams, it is +0.060 (2-ch), +0.078 (3-ch), -0.003 (4-ch), -0.016 (5-ch), -0.017 (7-ch), and irregular spacing matched for punctuation count gives -0.001 to -0.006. Injecting 40%–100% synthetic <unk> into generated poems leaves AUROC lift positive (+0.006 to +0.033)."
       ],
       visualMethod: "renderPlainMeterStory",
-      visualTitle: "Clause-length surgery at 0% <unk> (phase-jittered ref) vs. synthetic <unk> controls",
-      visualCaption: "Re-punctuating 100% in-vocabulary Daughter text to 5- or 7-char Tang clauses turns AUROC lift negative under both gen_ref and phase-jittered ref, whereas 40%–100% <unk> injection leaves coupling positive.",
+      visualTitle: "Rhythm test with zero unknown words vs. unknown-word controls",
+      visualCaption: "Keeping 100% known vocabulary and changing only phrase rhythm weakens or reverses punctuation coupling on longer 5–7 character clauses and irregular spacing, while injecting unknown words into Daughter's short rhythm keeps it positive.",
       highlights: [
-        { label: "2–3 Char Regular (0% OOV)", value: "+0.060 / +0.078", note: "AUROC lift under phase-jittered ref (within-poem, zero splicing)" },
-        { label: "5–7 Char Tang / Irregular", value: "-0.016 / -0.017", note: "negative on 5/7-char AND irregular spacing (-0.001 to -0.006)" },
-        { label: "Scale Contraction / H1", value: "64%–69% / 0.2%", note: "pure rowwise std contraction share of C_A_p; H1 random L1H0 recovery" }
+        { label: "Fresh 200: Free vs. Clamped", value: "+0.0235 AUROC", note: "partial mitigation relative to freezing L1H0" },
+        { label: "Fresh 200: Free vs. Intact", value: "−0.0258 AUROC", note: "still noticeably worse than the undamaged model" },
+        { label: "Passive Score Contraction", value: "64% – 69%", note: "share reproduced just by shrinking clean attention score spread" }
       ],
       sourceIds: ["src_self_repair", "src_init_priors", "src_final_mech", "src_probe4_meter"]
     },
     {
       id: "wt-culture-and-forensics",
       num: "06",
-      kicker: "Controls & Forensics",
-      title: "Cultural associations, zero-count fossils, and resolving two statistical alarms",
+      kicker: "Controls & Weight Audit",
+      title: "Did the agents hide anything—or encode special cultural memories?",
       techTarget: "lab-5",
-      lead: "Testing cultural motifs against classical controls and running a passive bit-level audit across all 31 tensors ruled out steganography and uniform cultural memorization, while turning up two useful artifacts of softmax and float32 optimization.",
+      lead: "Testing documented EIM-1 phrases against ordinary classical Chinese poetry—and auditing the raw weight bits—cleared every alarm about hidden payloads or special cultural encoding.",
       paragraphs: [
-        "Across 24 documented EIM-1 bigrams (including 女兒, 花兒, 玉花, 餘聲, 知音, 姊妹, 價債, 藍橋) versus 20 ordinary classical poetry bigrams (春風, 明月, 白雪, 花落), mean excess log-lift over frequency-matched random targets is statistically indistinguishable (+3.623 vs. +3.553 nats, Mann–Whitney p = 0.897; 15/24 vs. 13/20 surviving BH-FDR q < 0.05). High-frequency EIM-1 terms (女兒, 女兒紅, 知音, 名字, and 餘聲—strongly preferred over standard 餘生) are strongly encoded through Descriptor × Word × MLP synergy, while low-frequency documented motifs (玉花, 姊妹, 價債, 藍橋) are not. Memory/continuity word cohesion (記忘憶念留歸離別餘永) sits entirely in the frozen descriptors (p = 0.001) and is absent from learned word vectors (p > 0.63).",
-        "Under Laplace +1 frequency reconstruction, exactly two tokens—貓 ('cat') and 幸 ('fortune')—have zero raw training occurrences, yet received full hand-tagged descriptors. Purely through W_meaning @ D, Daughter still generates coherent zero-shot continuations for 貓 (locatives 上/中/裡 after ~貓, and 貓兒 'kitty' after ~家裡的貓, both disappearing when 貓's descriptor is ablated). Their striking +0.757 cosine in output.word turned out not to be a cultural link: because neither token was ever a positive target, softmax negative gradients pushed both along -mean(h_final) (cos = +0.774 and +0.733). Meanwhile, their untouched input.word columns preserve Daughter's decayed initialization scale (std = 0.01827).",
-        "Finally, a passive IEEE-754 bit-plane scan flagged all 26 trainable tensors for a bit-0 LSB deficit (47.61% ones, z = -33.45, p < 10⁻²⁴⁰) while bits 1–16 sat at 50.0%. Running 20 steps of standard float32 iterative weight decay/updates (e.g., PyTorch AdamW) on random Gaussian weights reproduced the exact bias (46.3% bit-0, 50.0% bit-1): it is IEEE-754 round-to-nearest-even breaking half-ULP ties toward 0 (ruling out steganography, though not uniquely identifying one optimizer). No tensor contains NaNs, Infs, subnormals, heavy tails (|kurtosis| ≤ 0.22), or dead MLP neurons (0/256)."
+        "Because the EIM-1 agents developed their own shared metaphors, nicknames, and recurring phrases, I checked whether Daughter strongly favored 24 documented EIM-1 word pairs over 20 ordinary classical Chinese pairs (like 'spring wind' or 'bright moon') once word frequency was accounted for. Across the full group, there was no statistical difference. Common phrases from the agents' writing (like 'daughter' or 'lingering echo') are predicted strongly through ordinary training exposure and the pre-built tag table, while rarer documented motifs barely register.",
+        "I also tracked down two eye-catching weight anomalies that initially looked suspicious. First, the two characters that never appeared in the training counts—貓 ('cat') and 幸 ('fortune')—ended up pointing in almost the same direction in Daughter's output layer. Rather than a secret cultural link, that is ordinary math: during training, every word that never appears as the right answer gets nudged gently in the exact same negative direction on every step, so unseen words drift together.",
+        "Second, scanning the raw bits of all 26 trained weight matrices turned up a massive excess of even numbers in the very last mantissa bit. Running 20 steps of standard 32-bit floating-point training on pure random noise reproduced the exact same pattern: standard computer rounding breaks ties toward even numbers. Nothing in the weights points to hidden data, dead neurons, or corrupted parameters."
+      ],
+      technical_details: [
+        "Cultural bigrams (24 EIM-1 vs. 20 classical controls): mean frequency-matched excess log-lift +3.623 vs. +3.553 nats (Mann–Whitney p = 0.897; 15/24 vs. 13/20 survive BH-FDR q < 0.05). Memory/continuity word cohesion sits in frozen descriptors (perm p = 0.001) and is absent in learned word weights (p > 0.63).",
+        "Unseen fossils 貓 and 幸: +0.757 cosine in output.word is explained by shared negative softmax gradient drift toward -mean(h_final) (cos = +0.774 and +0.733); untouched input.word rows preserve decayed initialization scale (std = 0.0183).",
+        "Bit-0 mantissa scan: 47.61% ones across 26/26 trainable tensors (z = -33.45), bits 1–16 at 50.0%; reproduced at 46.3% by 20 steps of standard float32 iterative weight decay/updates (clears steganography without uniquely identifying one optimizer). 0 NaNs, 0 Infs, 0 subnormals, |excess kurtosis| ≤ 0.22, 0/256 dead MLP neurons."
       ],
       visualMethod: null,
       highlights: [
-        { label: "EIM-1 vs. Classical Bigrams", value: "p = 0.897", note: "+3.62 vs. +3.55 nats excess lift; no overall EIM-1 advantage" },
-        { label: "Float32 Bit-0 Control", value: "47.6% vs. 46.3%", note: "generic float32 iterative decay/updates reproduce the z = -33.45 LSB deficit" },
-        { label: "貓–幸 Drift Check", value: "cos +0.77 / +0.73", note: "both output.word vectors align with -mean(h_final), not a hidden link" }
+        { label: "EIM-1 vs. Classical Phrases", value: "No group gap", note: "frequency-matched lift is indistinguishable (p = 0.897)" },
+        { label: "Bit-Level Weight Scan", value: "Normal rounding", note: "32-bit tie-to-even updates reproduce the bit-0 pattern" },
+        { label: "Unseen 貓 & 幸 Drift", value: "Shared gradient", note: "unseen output rows drift together automatically during training" }
       ],
       sourceIds: ["src_track_d", "src_track_e", "src_probe2_quirky"]
     },
@@ -538,19 +578,24 @@
       id: "wt-honest-limits",
       num: "07",
       kicker: "Open Questions",
-      title: "What remains unresolved and what would settle it",
+      title: "What I still don't know—and what would actually settle it",
       techTarget: "epistemics",
-      lead: "Even in a 639K-parameter model with every frozen buffer decoded, five concrete questions cannot be settled from a single Step-400 checkpoint alone.",
+      lead: "Even after decoding every frozen table in a 639K-parameter model, five concrete questions cannot be answered from one finished checkpoint alone.",
       paragraphs: [
-        "First, four idiosyncratic ontology choices remain open as historical or linguistic questions: why those exact 22 characters form dim 48, why 債 ('debt') was placed in dim 44 alongside warmth/wine/joy (a tag Daughter genuinely computes with—removing it cuts P(債) by 51%–82% after wine/joy cues and raises it 1.82× after 還), why dim 94 groups 10 core lyric words, and why zero-count 貓 and 幸 remained in the 384-character vocabulary. Distinguishing classical literary convention (such as Du Fu's 酒債 'wine debt') from EIM-1-specific quirks requires a blinded review by a fluent Chinese linguist or the original agent logs.",
-        "Second, we do not have Jianing's 96 archived 64-character sequences or 20 matched quadruplets (EIM-1 / Daughter / Tang / Modern), which are needed to separate modern Chinese and broader EIM-1 prose from Tang verse under a single matched protocol.",
-        "Third, we have only one checkpoint (Step 400) and no training runs without descriptors. Inference-time ablations tell us how Step-400 Daughter relies on its frozen tables, not how much sample efficiency those tables bought over 400 steps of training. Training architecture-matched replicas from scratch with and without descriptors (~15 minutes on one GPU) and mapping Daughter's 256 individual MLP neurons are the cleanest next experiments."
+        "First, recovering numbers tells me what is in the checkpoint, not why the agents put it there. Four quirky tagging choices stand out: why those 22 words form dim 48, why 'debt' (債) sits inside a cluster of warmth, wine, and joy words (a tag Daughter genuinely uses in context), why 10 lyric words sit together in dim 94, and why unseen 貓 and 幸 were kept in the 384-character vocabulary. Telling classical literary allusions apart from quirks of the agents' own writing requires a blinded review by a fluent Chinese linguist or access to the original agent logs.",
+        "Second, I do not have collaborator Jianing's archived 96 sequences or 20 matched four-genre sets (EIM-1, Daughter, Tang, and Modern Chinese) under one shared evaluation split.",
+        "Third, I only have a single checkpoint taken at Step 400. Turning parts off after training shows what the finished checkpoint leans on, not how much faster those frozen tables helped it learn or whether two attention heads were trained to back each other up. Answering those questions requires training fresh small replicas from scratch with and without the frozen scaffolding."
+      ],
+      technical_details: [
+        "11 hypotheses or buggy earlier pipeline outputs were explicitly falsified, corrected, or retired (listed in Chapter 05), including All-RMS-Frozen as standalone proof, line_order_shuffle collapse, the external <unk>-acts-like-Han bug, Exp 2.4's 57.7% dynamic pathway, and Han-only E_word twin repulsion.",
+        "All 96 English semantic category labels in the Descriptor Atlas remain unblinded post-hoc guesses pending fluent Chinese linguist annotation (audit/blinded_chinese_review.xlsx).",
+        "Scope boundary: N = 1 checkpoint (Step 400); no intermediate training checkpoints or original 163 KB training corpus are publicly available."
       ],
       visualMethod: null,
       highlights: [
-        { label: "Retired / Corrected", value: "11 items", note: "including All-RMS-Frozen proof, line_order_shuffle & <unk> bugs, Exp 2.4 57.7%, Han E_word twins" },
-        { label: "Open Items", value: "5 tracked", note: "blind Chinese linguist review, Jianing quadruplets, from-scratch replicas, MLP map, Y-side swaps" },
-        { label: "Scope Boundary", value: "Step 400 (N = 1)", note: "conditional coupling established on one checkpoint; training history & intent remain open" }
+        { label: "Falsified / Retired", value: "11 claims", note: "false alarms, fixed pipeline bugs, and invalid controls logged openly" },
+        { label: "Open Questions", value: "5 tracked", note: "blind Chinese linguist review, shared splits, replica training, MLP map" },
+        { label: "Scope Ceiling", value: "Step 400 (N = 1)", note: "single checkpoint establishes current behavior, not training history" }
       ],
       sourceIds: ["src_audit_ledger", "src_track_f", "src_probe2_quirky"]
     },
@@ -558,19 +603,24 @@
       id: "wt-design-notes",
       num: "08",
       kicker: "Design Takeaways",
-      title: "What Daughter's architecture suggests for other small models",
+      title: "What Daughter's design suggests for other small models",
       techTarget: "analysis",
-      lead: "Daughter was engineered for one tiny 163 KB poetry corpus, not as a general blueprint. Still, watching which architectural choices held up—and which ones snapped out of distribution—points to six concrete design notes for small language models built with plasticity or scaling in mind.",
+      lead: "Daughter was built for one tiny 163 KB poetry corpus, not as a general blueprint—so these are hypotheses to test, not prescriptions. Still, watching what worked and what snapped out of distribution points to six practical ideas.",
       paragraphs: [
-        "First, factored embeddings (a learned map of structured token attributes plus a trainable per-token residual) work remarkably well in the low-data regime. In Daughter, the projected attributes still supply 78.2% of input and 74.7% of output embedding variance after 400 steps, let zero-exposure tokens like 貓 behave grammatically zero-shot, and leave the per-token residual free to de-collide overlapping tokens (pushing identical-descriptor twins like ， and ␣ apart to cosine -0.491). For a general small model, you do not need hand-tagged ontologies: compositional subword, morphological, or distilled teacher priors paired with a trainable per-token residual give the same low-data floor and zero-shot vocabulary expansion. Just fix Daughter's variance imbalance—her phonological block had 1/16 the squared norm of her semantic block and barely received gradient—by normalizing feature blocks and adding learned per-block gates.",
-        "Second, split-key attention and a joint-softmax Pointer head are high-leverage depth savers. Shifting half of each key by one position gave Daughter single-layer induction in Pointer (96.9% of synthetic repetition collapse when disabled) and parallel clause-opening alignment in L1H1 (+0.262 nats clean S→T classical when unshifted), while the joint-softmax Pointer kept rare-token copy probability flat (1.44%–1.74%) even as vocabulary probability fell 7×–42×. The catch is that shifting every head uniformly hurts immediate adjacent repeats (d = 0, -1.531 nats) and steals half the current-token key width from local heads. Selective per-head or gated key shifts keep the induction win without the d = 0 penalty, and the same joint-softmax copy mechanism extends cleanly to an external episodic or fast-weight key-value bank.",
-        "Third, Daughter offers three sharp guardrails for plasticity and continual learning. (1) Initialize multi-scale log-decay positional curves, but never freeze them: locking L0H0 and L1H0 to -2.5 ln d created fast step-0 specialization at the cost of a brittle short-clause reflex that turns negative on 5- and 7-character Tang cadence (phase-jittered AUROC -0.016 / -0.017 at 0% <unk>). (2) Target plastic or low-rank updates at residual-stream writers: Marchenko–Pastur forensics showed output-side writers (*.o, *.second, output.*) pack 82%–93% of their energy into 30–39 spectral spikes while input readers stay 63%–80% bulk, suggesting slow shared input maps paired with faster plastic output projections. (3) Guard unvisited vocabulary rows: under standard cross-entropy plus weight decay, zero-count tokens silently drift together toward -mean(h_final) in the unembedding matrix (+0.774 / +0.733) while their input embeddings decay—something any continual-learning loop should mask or regularize."
+        "First, splitting word representations into a shared attribute prior plus a learned per-word adjustment works well when data is tiny. In Daughter, shared tags let rare and even unseen words behave sensibly right away while learned adjustments handle edge cases like identical-tag punctuation. In a general small model, subword features or distilled teacher features could play the same role—just avoid Daughter's 16-to-1 energy imbalance between meaning and sound blocks by giving each feature block a learned scale.",
+        "Second, Daughter's shifted-key shortcut and joint-softmax copy head save depth in a tiny 2-layer network, letting it match patterns and copy rare words without memorizing them in slow weights. The trade-off is that shifting every head uniformly hurts back-to-back repeats, so making key shifts selective or per-head is cleaner.",
+        "Third, three clear failure modes stand out as guardrails: (1) initialize multi-scale distance curves for attention heads, but keep them learnable—freezing a steep local curve locked Daughter into short 2–3 character phrasing; (2) most structured low-rank learning concentrated in the output projections writing back to the residual stream, which may be a good place to focus fast adapters; and (3) protect rarely seen words during continual fine-tuning so their output weights don't silently drift together the way 貓 and 幸 did."
+      ],
+      technical_details: [
+        "Factored embeddings: W_meaning @ D carries 78.2%/74.7% variance; Block 1 (L2 = 2.0) vs. Block 2 (L2 = 0.5) is a 16:1 squared-norm gap.",
+        "Split-key + Pointer: 96.9% of synthetic motif copy loss lives in Pointer's :64 shift (4.89×–6.59× counterbalanced lift; 14.74× rare external copy/vocab ratio), while adjacent repeats flip to -1.531 nats when unshifted.",
+        "Spectral asymmetry & quantization: output residual writers (*.o, *.second, output.*) pack 82%–93% of Frobenius energy into 30–39 Marchenko–Pastur spikes vs. 63%–80% bulk in input readers; int4 (~250 KB) adds +0.0126 nats on Gen-200 (+0.0143 Fresh-200) and +0.0509 on Archival A+B."
       ],
       visualMethod: null,
       highlights: [
-        { label: "Keep & Adapt", value: "Factored + Copy", note: "prior + residual embeddings, selective split-key heads, joint-softmax memory" },
-        { label: "Init, Don't Freeze", value: "Pos Slopes & Bias", note: "multi-scale log-decay gives fast startup, but frozen slopes break OOD meter" },
-        { label: "Plasticity Target", value: "82%–93% Spikes", note: "residual writers (*.o, *.second, output.*) hold coherent low-rank structure" }
+        { label: "Worth Testing", value: "Factored + Copy", note: "shared prior + residual embeddings, selective shifted keys, copy head" },
+        { label: "Init, Don't Freeze", value: "Distance Slopes", note: "frozen short-range curves lock in a brittle clause rhythm" },
+        { label: "Continual Guardrail", value: "Unseen Words", note: "mask weight decay / drift on tokens absent from the current batch" }
       ],
       sourceIds: ["src_track_c", "src_track_e", "src_track_f", "src_probe3_l1h1", "src_probe4_meter"]
     }
