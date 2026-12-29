@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" style="background:#ffffff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect x="0" y="0" width="920" height="440" fill="#ffffff"/>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#111827">Figure 1. Implementation Parity (Deliver-First Float64 Cross-Checks)</text>
+  <text x="24" y="48" font-size="11.5" fill="#4b5563">Left: Exact rounding-interval agreement on 21/21 deterministic 376-Han &amp; probe checks. Right: Passages A &amp; B across reference baselines.</text>
+  <rect x="56" y="80" width="380" height="300" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="246.0" y="70" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">A. 376-Han &amp; Probe Triples (21/21 Exact Rounding Match)</text>
+  <line x1="56" y1="380" x2="436" y2="80" stroke="#9ca3af" stroke-dasharray="4,4"/>
+  <line x1="56.0" y1="380" x2="56.0" y2="384" stroke="#6b7280"/>
+  <text x="56.0" y="397" text-anchor="middle" font-size="10" fill="#4b5563">0%</text>
+  <line x1="52" y1="380.0" x2="56" y2="380.0" stroke="#6b7280"/>
+  <text x="48" y="383.0" text-anchor="end" font-size="10" fill="#4b5563">0%</text>
+  <line x1="151.0" y1="380" x2="151.0" y2="384" stroke="#6b7280"/>
+  <text x="151.0" y="397" text-anchor="middle" font-size="10" fill="#4b5563">25%</text>
+  <line x1="52" y1="305.0" x2="56" y2="305.0" stroke="#6b7280"/>
+  <text x="48" y="308.0" text-anchor="end" font-size="10" fill="#4b5563">25%</text>
+  <line x1="246.0" y1="380" x2="246.0" y2="384" stroke="#6b7280"/>
+  <text x="246.0" y="397" text-anchor="middle" font-size="10" fill="#4b5563">50%</text>
+  <line x1="52" y1="230.0" x2="56" y2="230.0" stroke="#6b7280"/>
+  <text x="48" y="233.0" text-anchor="end" font-size="10" fill="#4b5563">50%</text>
+  <line x1="341.0" y1="380" x2="341.0" y2="384" stroke="#6b7280"/>
+  <text x="341.0" y="397" text-anchor="middle" font-size="10" fill="#4b5563">75%</text>
+  <line x1="52" y1="155.0" x2="56" y2="155.0" stroke="#6b7280"/>
+  <text x="48" y="158.0" text-anchor="end" font-size="10" fill="#4b5563">75%</text>
+  <line x1="436.0" y1="380" x2="436.0" y2="384" stroke="#6b7280"/>
+  <text x="436.0" y="397" text-anchor="middle" font-size="10" fill="#4b5563">100%</text>
+  <line x1="52" y1="80.0" x2="56" y2="80.0" stroke="#6b7280"/>
+  <text x="48" y="83.0" text-anchor="end" font-size="10" fill="#4b5563">100%</text>
+  <text x="246.0" y="414" text-anchor="middle" font-size="11" fill="#374151">Reported in Thread (%)</text>
+  <text x="16" y="230.0" text-anchor="middle" font-size="11" fill="#374151" transform="rotate(-90 16 230.0)">Observed Float64 (%)</text>
+  <circle cx="133.67" cy="318.68" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="82.11" cy="359.39" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="87.31" cy="355.28" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="93.73" cy="350.22" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="143.36" cy="311.02" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="113.04" cy="334.96" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="81.38" cy="359.96" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="323.82" cy="168.55" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="410.16" cy="100.39" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="96.62" cy="347.94" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="108.48" cy="338.58" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <circle cx="154.78" cy="302.02" r="4.5" fill="#2563eb" opacity="0.85"/>
+  <rect x="102.24" y="336.35" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="150.76" y="298.02" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="152.55" y="296.62" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="158.86" y="291.65" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="238.16" y="229.02" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="238.66" y="228.65" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="120.86" y="321.65" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="135.87" y="309.79" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <rect x="171.66" y="281.52" width="8" height="8" fill="#dc2626" opacity="0.85"/>
+  <circle cx="74" cy="100" r="4.5" fill="#2563eb"/><text x="84" y="104" font-size="10.5" fill="#111827">376-Han checks (12/12 PASS)</text>
+  <rect x="70" y="114" width="8" height="8" fill="#dc2626"/><text x="84" y="122" font-size="10.5" fill="#111827">Period probe triples (9/9 PASS)</text>
+  <rect x="500" y="80" width="395" height="300" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="697.5" y="70" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">B. Archival Passages A &amp; B (Punct Compensation, nats)</text>
+  <line x1="500" y1="305.0" x2="895" y2="305.0" stroke="#374151" stroke-width="1"/>
+  <line x1="496" y1="380.0" x2="500" y2="380.0" stroke="#6b7280"/>
+  <text x="492" y="383.0" text-anchor="end" font-size="10" fill="#4b5563">-0.1</text>
+  <line x1="496" y1="305.0" x2="500" y2="305.0" stroke="#6b7280"/>
+  <text x="492" y="308.0" text-anchor="end" font-size="10" fill="#4b5563">+0.0</text>
+  <line x1="496" y1="230.0" x2="500" y2="230.0" stroke="#6b7280"/>
+  <text x="492" y="233.0" text-anchor="end" font-size="10" fill="#4b5563">+0.1</text>
+  <line x1="496" y1="155.0" x2="500" y2="155.0" stroke="#6b7280"/>
+  <text x="492" y="158.0" text-anchor="end" font-size="10" fill="#4b5563">+0.2</text>
+  <line x1="496" y1="80.0" x2="500" y2="80.0" stroke="#6b7280"/>
+  <text x="492" y="83.0" text-anchor="end" font-size="10" fill="#4b5563">+0.3</text>
+  <rect x="507.9" y="215.8" width="11.0" height="89.2" fill="#111827" opacity="0.88"/>
+  <rect x="520.4" y="207.5" width="11.0" height="97.5" fill="#2563eb" opacity="0.88"/>
+  <rect x="532.9" y="218.6" width="11.0" height="86.4" fill="#10b981" opacity="0.88"/>
+  <rect x="545.4" y="202.5" width="11.0" height="102.5" fill="#f59e0b" opacity="0.88"/>
+  <text x="532.9" y="396" text-anchor="middle" font-size="10" fill="#374151">A: C</text>
+  <rect x="573.7" y="120.5" width="11.0" height="184.5" fill="#111827" opacity="0.88"/>
+  <rect x="586.2" y="119.3" width="11.0" height="185.7" fill="#2563eb" opacity="0.88"/>
+  <rect x="598.8" y="121.2" width="11.0" height="183.8" fill="#10b981" opacity="0.88"/>
+  <rect x="611.3" y="203.4" width="11.0" height="101.6" fill="#f59e0b" opacity="0.88"/>
+  <text x="598.8" y="396" text-anchor="middle" font-size="10" fill="#374151">A: A-cl</text>
+  <rect x="639.6" y="305.0" width="11.0" height="12.0" fill="#111827" opacity="0.88"/>
+  <rect x="652.1" y="305.0" width="11.0" height="9.5" fill="#2563eb" opacity="0.88"/>
+  <rect x="664.6" y="305.0" width="11.0" height="8.4" fill="#10b981" opacity="0.88"/>
+  <rect x="677.1" y="277.6" width="11.0" height="27.4" fill="#f59e0b" opacity="0.88"/>
+  <text x="664.6" y="396" text-anchor="middle" font-size="10" fill="#374151">A: Froz</text>
+  <rect x="705.4" y="104.8" width="11.0" height="200.2" fill="#111827" opacity="0.88"/>
+  <rect x="717.9" y="106.3" width="11.0" height="198.7" fill="#2563eb" opacity="0.88"/>
+  <rect x="730.4" y="118.8" width="11.0" height="186.2" fill="#10b981" opacity="0.88"/>
+  <rect x="742.9" y="305.0" width="11.0" height="25.7" fill="#f59e0b" opacity="0.88"/>
+  <text x="730.4" y="396" text-anchor="middle" font-size="10" fill="#374151">B: C</text>
+  <rect x="771.2" y="134.0" width="11.0" height="171.0" fill="#111827" opacity="0.88"/>
+  <rect x="783.7" y="136.2" width="11.0" height="168.8" fill="#2563eb" opacity="0.88"/>
+  <rect x="796.2" y="147.5" width="11.0" height="157.5" fill="#10b981" opacity="0.88"/>
+  <rect x="808.8" y="305.0" width="11.0" height="51.5" fill="#f59e0b" opacity="0.88"/>
+  <text x="796.2" y="396" text-anchor="middle" font-size="10" fill="#374151">B: A-cl</text>
+  <rect x="837.1" y="236.8" width="11.0" height="68.2" fill="#111827" opacity="0.88"/>
+  <rect x="849.6" y="238.7" width="11.0" height="66.3" fill="#2563eb" opacity="0.88"/>
+  <rect x="862.1" y="241.7" width="11.0" height="63.3" fill="#10b981" opacity="0.88"/>
+  <rect x="874.6" y="287.1" width="11.0" height="17.9" fill="#f59e0b" opacity="0.88"/>
+  <text x="862.1" y="396" text-anchor="middle" font-size="10" fill="#374151">B: Froz</text>
+  <rect x="510" y="408" width="10" height="10" fill="#111827"/>
+  <text x="524" y="417" font-size="10" fill="#111827">Thread</text>
+  <rect x="605" y="408" width="10" height="10" fill="#2563eb"/>
+  <text x="619" y="417" font-size="10" fill="#111827">Gen400 ref</text>
+  <rect x="700" y="408" width="10" height="10" fill="#10b981"/>
+  <text x="714" y="417" font-size="10" fill="#111827">Sens48 ref</text>
+  <rect x="795" y="408" width="10" height="10" fill="#f59e0b"/>
+  <text x="809" y="417" font-size="10" fill="#111827">Zero abl</text>
+</svg>

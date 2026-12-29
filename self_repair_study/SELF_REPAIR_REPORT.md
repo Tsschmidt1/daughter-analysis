@@ -1,6 +1,6 @@
 # Exploratory Study: Compensatory Self-Repair in Daughter
 
-> **Scope & Separation Notice:** This is a standalone exploratory investigation housed in `self_repair_study/`, kept separate from the main manuscript ([PAPER_I_REPORT.md](../PAPER_I_REPORT.md)) pending independent multi-model validation. All runs use read-only weights unpacked on demand via `src/fetch_assets.py`.
+> **Scope, Separation & Post-Audit Notice:** This is a standalone exploratory investigation housed in `self_repair_study/`, kept separate from the main manuscript ([PAPER_I_REPORT.md](../PAPER_I_REPORT.md)). All results characterize conditional `L0H0 -> L1H0` punctuation coupling on a single Step-400 checkpoint (`N = 1`). Two methodological updates from subsequent controls ([init_priors_study](../experiments/init_priors_study/REPORT.md) and [final_mechanistic_pass](../experiments/final_mechanistic_pass/REPORT.md)) apply to the interpretation below: (1) freezing **all five** RMSNorm denominators creates a `+0.23–+0.29` nat spurious compensation artifact in untrained high-scale random models (`B_ctrl_xavier`), so All-RMS-Frozen figures should not be used as standalone proof of active computation (`RMSNorm1`-only freezing in `final_mechanistic_pass` avoids this artifact); (2) Experiment D's linear chord interpolation $u(\alpha)$ shrinks intermediate activation variance (`0.5×` at $\alpha = 0.5$), confounding off-manifold norm shrinkage with circuit dynamics, so its "four dynamical regimes" framing is retired. All runs use read-only weights unpacked on demand via `src/fetch_assets.py`.
 
 ---
 
@@ -44,7 +44,7 @@ Positive values ($\Delta \text{NLL}_{\text{clamp}} > 0$) indicate compensation (
 
 **Preserved Negative Results:**
 - **No Pointer Self-Repair:** Across all 6 upstream components and all 3 interventions, `Pointer` almost never compensates for upstream ablation—instead, it consistently **amplifies damage** on repeated content (`-0.0445` to `-0.1643` for `L0H0 → Pointer`) because corrupted residual streams corrupt `pointer.{q,k}` matching.
-- **No Broad Content-Token Self-Repair:** Outside punctuation, no pair achieves consistent positive clamping compensation across interventions on either repeated or non-repeated content tokens.
+- **No Broad Content-Token Self-Repair:** On punctuation, `L0H0 → L1H0` is the only pair achieving consistent positive clamping deltas across all 6 cells; on content tokens, smaller consistent positive deltas also occur for `L1H0 → L1MLP` (`+0.0014` to `+0.0247` nats across all 6 cells on `all` and `rep_content`) and `L0MLP/L1MLP → Pointer` on non-repeated content.
 - **`L0H1 → *` and `L1H1 → *` Show Negligible Repair:** Ablating the broad-context heads produces near-zero or slightly negative clamping deltas on nearly all downstream targets (except a mild `L0H1 → L1H0` external punct effect of `+0.0206–0.0452` under Pos-Mean/Repl that does *not* replicate on generated poems).
 
 ![Self-Repair Figure 1: Exhaustive 19-Pair Compensation Heatmap](figures/sr_fig1_compensation_heatmap.svg)

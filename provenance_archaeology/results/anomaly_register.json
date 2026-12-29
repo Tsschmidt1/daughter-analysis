@@ -1,0 +1,87 @@
+{
+  "unresolved_anomalies": [
+    {
+      "id": "ANOM-01",
+      "category": "descriptor_ontology",
+      "title": "Enigmatic high-cadence dim 48 (n=22, zero punct, #2 punct ablation impact)",
+      "evidence_level": 4,
+      "key_metrics": {
+        "n_members": 22,
+        "delta_punct_nll": 0.033,
+        "pre_punct_rate_gen1000": 0.4559,
+        "other_han_pre_punct_rate": 0.2712,
+        "mw_p_pre_punct": 0.00027,
+        "pingsheng_frac": 0.682,
+        "fisher_p_pingsheng": 0.02777
+      },
+      "resolution_requirement": "Original EIM-1 descriptor-construction script/logs or human Chinese linguist corpus inspection."
+    },
+    {
+      "id": "ANOM-02",
+      "category": "descriptor_ontology",
+      "title": "Culturally idiosyncratic semantic memberships (dim 94 EIM-1 core, 債 in dim 44 warmth/joy, 貓 in dim 88/89)",
+      "evidence_level": 3,
+      "key_metrics": {
+        "dim94_delta_all_nll": 0.017,
+        "dim94_rank": 7,
+        "cat_dims": [88, 89],
+        "debt_in_dim44": true
+      },
+      "resolution_requirement": "Independent fluent Chinese linguist review and EIM-1 message-board archival records."
+    },
+    {
+      "id": "ANOM-03",
+      "category": "corpus_provenance",
+      "title": "Zero raw occurrence tokens (貓, 幸) retained in 384-character vocabulary with handcrafted descriptors",
+      "evidence_level": 2,
+      "key_metrics": {
+        "smoothed_counts": {"貓": 1, "幸": 1},
+        "laplace1_raw_counts": {"貓": 0, "幸": 0}
+      },
+      "resolution_requirement": "Original 163 KB training text or vocabulary-filtering script."
+    },
+    {
+      "id": "ANOM-04",
+      "category": "mechanistic_role",
+      "title": "L1H1 highest split-key shifted-half bilinear energy (68.3%) despite negative punctuation Mean Shapley",
+      "evidence_level": 2,
+      "key_metrics": {
+        "l1h1_prev_bilinear_share": 0.683,
+        "pointer_prev_bilinear_share": 0.627
+      },
+      "resolution_requirement": "Targeted content-token QK/OV dissection and split-key ablation of L1H1."
+    },
+    {
+      "id": "ANOM-05",
+      "category": "generalization_boundary",
+      "title": "L0H0->L1H0 self-repair survives 10-20% synthetic <unk> injection but collapses on external classical poetry",
+      "evidence_level": 4,
+      "key_metrics": {
+        "gen_pos_mean_all_token": 0.0399,
+        "ext_pos_mean_all_token": 0.0002
+      },
+      "resolution_requirement": "Jianing's matched 20-quadruplet (EIM-1 / Daughter / Tang / Modern) dataset and expanded zero-OOV natural controls."
+    },
+    {
+      "id": "ANOM-06",
+      "category": "mechanistic_routing",
+      "title": "Local X-position k0 x k127 descriptor swap fails to reproduce global triple-removal routing collapse",
+      "evidence_level": 3,
+      "key_metrics": {
+        "global_triple_removal_ca_drop_pct": 86.3,
+        "clean_q_patch_share_pct": 92.6,
+        "local_x_swap_d1_pp": 0.43
+      },
+      "resolution_requirement": "Query-side (Y-token) vs key-side (X-token) factorial descriptor-swap intervention."
+    }
+  ],
+  "resolved_anomalies": [
+    {"id": "RES-01", "title": "26/26 trainable tensor bit-0 LSB deficit (47.61%, z=-33.45)", "cause": "IEEE-754 round-to-nearest-even in float32 AdamW updates (replicated at 46.33% by synthetic PyTorch AdamW)."},
+    {"id": "RES-02", "title": "貓-幸 output.word cosine = +0.7566", "cause": "Shared negative softmax gradient drift on zero-count targets (cos with -mean_h = +0.774 / +0.733)."},
+    {"id": "RES-03", "title": "254 IEEE-754 negative zeros (-0.0)", "cause": "Exact 127+127 subdiagonal entries -2.5*ln(1) and -0.7*ln(1) in position.0 and position.1."},
+    {"id": "RES-04", "title": "Continuous negative values in descriptors[96:128]", "cause": "Exact 377-entry row-centering + L2=0.5 normalization + 8-token non-Han replication + 384-entry centering (max err 5.96e-8)."},
+    {"id": "RES-05", "title": "1/376 Mandarin tone discrepancy (重)", "cause": "Standard heteronym chóng (Tone 2, repeat) vs zhòng (Tone 4, heavy)."},
+    {"id": "RES-06", "title": "Security scanner rank-1 bias & position LSB flags", "cause": "128x tiled log frequency bias & -100000 causal masks."},
+    {"id": "RES-07", "title": "Different safetensors file SHA-256 across local mirrors", "cause": "Header key ordering only; 0 bit diffs across all 638,976 float32 values."}
+  ]
+}

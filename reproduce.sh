@@ -6,6 +6,7 @@
 #   ./reproduce.sh --figures      # Fast (~2s): regenerate all 20 SVG figures from cached JSON results (offline)
 #   ./reproduce.sh --paper        # Full Paper I pipeline (Phases 1-6C + Figures 1-15)
 #   ./reproduce.sh --self-repair  # Standalone Self-Repair Study (Exp A-D + 20-replica randomization + Figures)
+#   ./reproduce.sh --part2        # Part 2 suites (Provenance Tracks A-F, Probes, Rep 1228, Init Priors, Final Pass)
 #   ./reproduce.sh --all          # Everything + verification
 
 set -euo pipefail
@@ -53,6 +54,27 @@ run_self_repair() {
   "$PYTHON_BIN" "$REPO_ROOT/self_repair_study/src/run_punct_bias_audit.py"
 }
 
+run_part2() {
+  run_fetch
+  echo "==> Running Part 2 suites (Provenance Archaeology, Phase 2 Probes, Replication 1228, Init Priors, Final Pass)..."
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/track_a_provenance.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/track_b_descriptor_atlas.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/track_c_inherited_vs_acquired.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/track_d_cultural_archaeology.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/track_e_forensics.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/track_f_capacity.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/export_catalogs.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/phase2_deep_probes.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/generate_figures.py"
+  "$PYTHON_BIN" "$REPO_ROOT/provenance_archaeology/scripts/generate_phase2_figure.py"
+  "$PYTHON_BIN" "$REPO_ROOT/experiments/replication_1228/src/phaseC_corpus_corruption.py"
+  "$PYTHON_BIN" "$REPO_ROOT/experiments/init_priors_study/run_init_priors_study.py"
+  "$PYTHON_BIN" "$REPO_ROOT/experiments/init_priors_study/run_followup_135.py"
+  "$PYTHON_BIN" "$REPO_ROOT/experiments/final_mechanistic_pass/run_exp1_presoftmax.py"
+  "$PYTHON_BIN" "$REPO_ROOT/experiments/final_mechanistic_pass/run_exp2_descriptors.py"
+  "$PYTHON_BIN" "$REPO_ROOT/experiments/final_mechanistic_pass/generate_figures.py"
+}
+
 run_verify() {
   run_fetch
   echo "==> Running automated reproducibility & integrity verification..."
@@ -80,15 +102,20 @@ case "$MODE" in
     run_figures
     run_verify
     ;;
+  --part2)
+    run_part2
+    run_verify
+    ;;
   --all)
     run_paper
     run_self_repair
+    run_part2
     run_figures
     run_verify
     ;;
   *)
     echo "Unknown mode: $MODE"
-    echo "Usage: $0 [--fetch | --verify | --figures | --paper | --self-repair | --all]"
+    echo "Usage: $0 [--fetch | --verify | --figures | --paper | --self-repair | --part2 | --all]"
     exit 1
     ;;
 esac

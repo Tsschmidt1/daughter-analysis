@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" style="background:#f9f8f5;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <rect x="0.5" y="0.5" width="959" height="409" rx="12" fill="#f9f8f5" stroke="#e5e2da"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#424c5c"/></marker><marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#3e7b76"/></marker><marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#b5743b"/></marker></defs>
+<text x="24" y="32" font-size="15.5" font-weight="700" fill="#1c222b">Best-Supported Computational Pathway for L0H0 → L1H0 Compensation (Pos-Mean Ablation)</text>
+<text x="24" y="51" font-size="11" fill="#6e7785">Solid arrows = causally established by patching/interventions; dashed = modulation / spatial expression. Exact magnitudes from Step-400 Daughter.</text>
+<rect x="24" y="80" width="196" height="118" rx="8" fill="#fbf5ec" stroke="#b5743b" stroke-width="1.5"/>
+<text x="36" y="100" font-size="11" font-weight="700" fill="#b5743b">1. Factored Input (x0)</text>
+<text x="36" y="116" font-size="9.5" fill="#424c5c">W_word + W_meaning @ D</text>
+<text x="36" y="130" font-size="9.5" fill="#424c5c">d0 (pause) &amp; d1 (boundary)</text>
+<text x="36" y="144" font-size="9.5" fill="#424c5c">drive main effects (additive;</text>
+<text x="36" y="158" font-size="9.5" fill="#424c5c">d127 is minor: ~7% of C_A).</text>
+<text x="36" y="172" font-size="9.5" fill="#424c5c">W_word separates 呀/啊 vs ，/。</text>
+<rect x="256" y="74" width="206" height="98" rx="8" fill="#faf1f1" stroke="#b5565c" stroke-width="1.5"/>
+<text x="268" y="94" font-size="11" font-weight="700" fill="#b5565c">2A. L0H0 (pos.0) + L0MLP</text>
+<text x="268" y="110" font-size="9.5" fill="#424c5c">Pos-mean ablation of L0H0:</text>
+<text x="268" y="124" font-size="9.5" fill="#424c5c">D_init_punct = +0.550 nats.</text>
+<text x="268" y="138" font-size="9.5" fill="#424c5c">Alters x_in_l1 at query pos t</text>
+<text x="268" y="152" font-size="9.5" fill="#424c5c">(RMSNorm1 slightly dampens ΔQ).</text>
+<rect x="256" y="206" width="206" height="108" rx="8" fill="#edf2f7" stroke="#46638c" stroke-width="1.5"/>
+<text x="268" y="226" font-size="11" font-weight="700" fill="#46638c">2B. Static Historical K &amp; V</text>
+<text x="268" y="242" font-size="9.5" fill="#424c5c">ΔS_K ≈ 0 (−1.2% of ΔGap),</text>
+<text x="268" y="256" font-size="9.5" fill="#424c5c">but static K encodes {d0, d1}</text>
+<text x="268" y="270" font-size="9.5" fill="#424c5c">(corrupting K cuts C_A −65%).</text>
+<text x="268" y="284" font-size="9.5" fill="#424c5c">Static V carries boundary-vs-Han</text>
+<text x="268" y="298" font-size="9.5" fill="#424c5c">value contrast (corrupt V −46%).</text>
+<rect x="504" y="74" width="212" height="134" rx="8" fill="#eef6f5" stroke="#3e7b76" stroke-width="1.5"/>
+<text x="516" y="94" font-size="11" font-weight="700" fill="#3e7b76">3. L1H0 QK Boundary Gate</text>
+<text x="516" y="110" font-size="9.5" fill="#424c5c">Δq_t (99.7% of ΔGap; 89% dir;</text>
+<text x="516" y="124" font-size="9.5" fill="#424c5c">87% in unshifted [64:] half)</text>
+<text x="516" y="138" font-size="9.5" fill="#424c5c">× static k_j ⇒ ΔGap(Han−nHan)</text>
+<text x="516" y="152" font-size="9.5" fill="#424c5c">= +0.872 (punct) vs +0.081 (nonp).</text>
+<text x="516" y="166" font-size="9.5" fill="#424c5c">Single scalar gap: 95–106% suf.,</text>
+<text x="516" y="180" font-size="9.5" fill="#424c5c">88–105% nec. (rand ctrl 5–8%).</text>
+<rect x="504" y="232" width="212" height="86" rx="8" fill="#f3f1ec" stroke="#b5743b" stroke-width="1.5"/>
+<text x="516" y="252" font-size="11" font-weight="700" fill="#b5743b">Positional Funnel (position.0)</text>
+<text x="516" y="268" font-size="9.5" fill="#424c5c">−2.5 ln(d) in L1H0 is NOT needed</text>
+<text x="516" y="282" font-size="9.5" fill="#424c5c">for compensation (L1H0 neut C_A</text>
+<text x="516" y="296" font-size="9.5" fill="#424c5c">= +0.334), but funnels shed mass</text>
+<text x="516" y="310" font-size="9.5" fill="#424c5c">onto d=1 (+9.4pp) &amp; Tang failure.</text>
+<rect x="752" y="92" width="186" height="128" rx="8" fill="#ffffff" stroke="#46638c" stroke-width="1.5"/>
+<text x="764" y="112" font-size="11" font-weight="700" fill="#46638c">4. Retrieval &amp; Readout</text>
+<text x="764" y="128" font-size="9.5" fill="#424c5c">Shedding non-Han → Han</text>
+<text x="764" y="142" font-size="9.5" fill="#424c5c">retrieves Han V contrast.</text>
+<text x="764" y="156" font-size="9.5" fill="#424c5c">C_AV_p = +0.225 (41% recov.)</text>
+<text x="764" y="170" font-size="9.5" fill="#424c5c">ΔAUROC = +0.0223.</text>
+<text x="764" y="184" font-size="9.5" fill="#424c5c">Output {d0,d1} scales logit</text>
+<text x="764" y="198" font-size="9.5" fill="#424c5c">gain without changing A10.</text>
+<rect x="24" y="338" width="914" height="54" rx="8" fill="#f3f1ec" stroke="#e5e2da"/>
+<text x="38" y="357" font-size="10.2" font-weight="700" fill="#1c222b">Boundary Conditions &amp; Scope Limits</text>
+<text x="38" y="373" font-size="9.5" fill="#424c5c">• Specific to pos-mean ablation: under zero ablation, ΔGap(Han−nonHan) flips negative (−0.28) and C_A_p collapses (+0.002).  • &lt;unk&gt; behaves like Han (+0.08), not punct (−1.22).</text>
+<text x="38" y="386" font-size="9.5" fill="#424c5c">• Requires trained L1H0 (H1 damage-matched random L1H0 recovers 0.2% vs. 40.9%).  • Breaks on 5/7-char Tang meter when L1H0 keeps −2.5 ln(d).</text>
+<path d="M 220 124 L 252 118" fill="none" stroke="#424c5c" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 220 166 L 252 246" fill="none" stroke="#424c5c" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 462 118 L 500 118" fill="none" stroke="#3e7b76" stroke-width="2.0" marker-end="url(#arrTeal)"/>
+<text x="481" y="111" font-size="9" font-weight="700" text-anchor="middle" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">Δq_t</text>
+<path d="M 462 232 L 500 176" fill="none" stroke="#46638c" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="476" y="196" font-size="8.8" font-weight="700" text-anchor="middle" fill="#46638c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">K</text>
+<path d="M 462 292 C 560 328, 690 326, 780 224" fill="none" stroke="#46638c" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="738" y="302" font-size="8.8" font-weight="700" fill="#46638c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">V (46% of C_A)</text>
+<path d="M 610 232 L 610 212" fill="none" stroke="#b5743b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrAmber)"/>
+<path d="M 716 144 L 748 144" fill="none" stroke="#3e7b76" stroke-width="2.0" marker-end="url(#arrTeal)"/>
+<text x="732" y="137" font-size="8.8" font-weight="700" text-anchor="middle" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">A10</text>
+</svg>

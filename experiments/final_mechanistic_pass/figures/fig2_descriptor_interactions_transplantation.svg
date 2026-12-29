@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 445" width="960" height="445" role="img" style="background:#f9f8f5;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <rect x="0.5" y="0.5" width="959" height="444" rx="12" fill="#f9f8f5" stroke="#e5e2da"/>
+<text x="24" y="32" font-size="15.5" font-weight="700" fill="#1c222b">Experiment 2: {d0, d1, d127} Factorial Additivity, Transplantation &amp; Stage Patching</text>
+<text x="24" y="51" font-size="11.2" fill="#6e7785">Left: Exact 2³ Yates effects on C_A_punct. Middle: ~你XY transplantation (呀/啊 ↔ ，/。). Right: Stage patching restoring M_orig into M_no3.</text>
+<rect x="20" y="64" width="294" height="362" rx="9" fill="#ffffff" stroke="#e5e2da"/>
+<text x="34" y="87" font-size="11.8" font-weight="700" fill="#1c222b">A. 2³ Factorial Effects (C_A_p)</text>
+<text x="34" y="103" font-size="9.5" fill="#6e7785">Additive main effects; tiny interactions</text>
+<line x1="146.3" y1="116" x2="146.3" y2="338" stroke="#424c5c"/>
+<text x="146.3" y="352" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">0.00</text>
+<line x1="182.1" y1="116" x2="182.1" y2="338" stroke="#ebe8e0"/>
+<text x="182.1" y="352" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">0.05</text>
+<line x1="217.9" y1="116" x2="217.9" y2="338" stroke="#ebe8e0"/>
+<text x="217.9" y="352" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">0.10</text>
+<line x1="253.7" y1="116" x2="253.7" y2="338" stroke="#ebe8e0"/>
+<text x="253.7" y="352" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">0.15</text>
+<text x="126" y="135" font-size="9.5" font-weight="700" text-anchor="end" fill="#1c222b">Main: d0 (pause)</text>
+<rect x="146.3" y="124" width="103.1" height="15" rx="3" fill="#46638c"/>
+<text x="253.4" y="135" font-size="9" font-weight="700" fill="#46638c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.1440</text>
+<text x="126" y="165" font-size="9.5" font-weight="700" text-anchor="end" fill="#1c222b">Main: d1 (bound)</text>
+<rect x="146.3" y="154" width="39.2" height="15" rx="3" fill="#3e7b76"/>
+<text x="189.5" y="165" font-size="9" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.0547</text>
+<text x="126" y="195" font-size="9.5" font-weight="700" text-anchor="end" fill="#1c222b">Main: d127 (nHan)</text>
+<rect x="146.3" y="184" width="10.7" height="15" rx="3" fill="#b5743b"/>
+<text x="161.1" y="195" font-size="9" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.0150</text>
+<text x="126" y="225" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">2-way: d0 × d1</text>
+<rect x="146.3" y="214" width="2.4" height="15" rx="3" fill="#8a94a2"/>
+<text x="152.7" y="225" font-size="9" font-weight="700" fill="#8a94a2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.0033</text>
+<text x="126" y="255" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">2-way: d0 × d127</text>
+<rect x="146.3" y="244" width="3.8" height="15" rx="3" fill="#8a94a2"/>
+<text x="154.1" y="255" font-size="9" font-weight="700" fill="#8a94a2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.0053</text>
+<text x="126" y="285" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">2-way: d1 × d127</text>
+<rect x="146.3" y="274" width="1.5" height="15" rx="3" fill="#8a94a2"/>
+<text x="151.2" y="285" font-size="9" font-weight="700" fill="#8a94a2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.0012</text>
+<text x="126" y="315" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">3-way: d0×d1×d127</text>
+<rect x="144.0" y="304" width="2.3" height="15" rx="3" fill="#b5565c"/>
+<text x="150.3" y="315" font-size="9" font-weight="700" fill="#b5565c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">-0.0032</text>
+<rect x="32" y="364" width="270" height="48" rx="6" fill="#f3f1ec"/>
+<text x="40" y="382" font-size="9.2" font-weight="700" fill="#1c222b">30 Matched Random Triplets</text>
+<text x="40" y="398" font-size="9" fill="#424c5c">C_A_p = +0.2487 ± 0.0073 (vs. +0.0335)</text>
+<rect x="328" y="64" width="304" height="362" rx="9" fill="#ffffff" stroke="#e5e2da"/>
+<text x="342" y="87" font-size="11.8" font-weight="700" fill="#1c222b">B. Local X Swap (Δd1 in ~你XY)</text>
+<rect x="342" y="96" width="10" height="10" rx="2" fill="#3e7b76"/>
+<text x="356" y="105" font-size="9.5" fill="#424c5c">呀/啊 ← ，/。</text>
+<rect x="456" y="96" width="10" height="10" rx="2" fill="#b5743b"/>
+<text x="470" y="105" font-size="9.5" fill="#424c5c">，/。 ← 呀/啊</text>
+<line x1="445.8" y1="116" x2="445.8" y2="374" stroke="#424c5c"/>
+<text x="445.8" y="388" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0pp</text>
+<line x1="512.0" y1="116" x2="512.0" y2="374" stroke="#ebe8e0"/>
+<text x="512.0" y="388" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+10pp</text>
+<line x1="578.2" y1="116" x2="578.2" y2="374" stroke="#ebe8e0"/>
+<text x="578.2" y="388" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+20pp</text>
+<text x="420" y="140" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">Baseline (none)</text>
+<rect x="442.8" y="124" width="3.0" height="10.5" rx="2" fill="#3e7b76"/>
+<text x="449.8" y="133" font-size="8.6" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">-0.5</text>
+<rect x="445.8" y="137" width="135.0" height="10.5" rx="2" fill="#b5743b"/>
+<text x="584.9" y="146" font-size="8.6" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+20.4</text>
+<text x="420" y="181" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">d127 only</text>
+<rect x="439.2" y="165" width="6.7" height="10.5" rx="2" fill="#3e7b76"/>
+<text x="449.8" y="174" font-size="8.6" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">-1.0</text>
+<rect x="445.8" y="178" width="135.0" height="10.5" rx="2" fill="#b5743b"/>
+<text x="584.8" y="187" font-size="8.6" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+20.4</text>
+<text x="420" y="222" font-size="9.5" font-weight="700" text-anchor="end" fill="#1c222b">d0 + d1 + d127</text>
+<rect x="445.8" y="206" width="16.7" height="10.5" rx="2" fill="#3e7b76"/>
+<text x="466.5" y="215" font-size="8.6" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+2.5</text>
+<rect x="445.8" y="219" width="123.9" height="10.5" rx="2" fill="#b5743b"/>
+<text x="573.8" y="228" font-size="8.6" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+18.7</text>
+<text x="420" y="263" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">All 128 D only</text>
+<rect x="445.8" y="247" width="45.0" height="10.5" rx="2" fill="#3e7b76"/>
+<text x="494.8" y="256" font-size="8.6" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+6.8</text>
+<rect x="445.8" y="260" width="66.4" height="10.5" rx="2" fill="#b5743b"/>
+<text x="516.2" y="269" font-size="8.6" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+10.0</text>
+<text x="420" y="304" font-size="9.5" font-weight="700" text-anchor="end" fill="#1c222b">W_word only</text>
+<rect x="445.8" y="288" width="66.4" height="10.5" rx="2" fill="#3e7b76"/>
+<text x="516.2" y="297" font-size="8.6" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+10.0</text>
+<rect x="445.8" y="301" width="45.0" height="10.5" rx="2" fill="#b5743b"/>
+<text x="494.8" y="310" font-size="8.6" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+6.8</text>
+<text x="420" y="345" font-size="9.5" font-weight="500" text-anchor="end" fill="#1c222b">All D + W_word</text>
+<rect x="445.8" y="329" width="135.0" height="10.5" rx="2" fill="#3e7b76"/>
+<text x="584.9" y="338" font-size="8.6" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+20.4</text>
+<rect x="442.8" y="342" width="3.0" height="10.5" rx="2" fill="#b5743b"/>
+<text x="449.8" y="351" font-size="8.6" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">-0.5</text>
+<text x="342" y="414" font-size="8.9" fill="#424c5c">W_word explains 50–65% of swap; {0,1,127} only 8–14%.</text>
+<rect x="646" y="64" width="294" height="362" rx="9" fill="#ffffff" stroke="#e5e2da"/>
+<text x="660" y="87" font-size="11.8" font-weight="700" fill="#1c222b">C. Stage Patching into M_no3</text>
+<text x="660" y="103" font-size="9.5" fill="#6e7785">Restoring M_orig stage → C_A_p (and recov.)</text>
+<line x1="742.0" y1="114" x2="742.0" y2="386" stroke="#ebe8e0"/>
+<text x="742.0" y="400" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.0</text>
+<line x1="794.6" y1="114" x2="794.6" y2="386" stroke="#ebe8e0"/>
+<text x="794.6" y="400" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.1</text>
+<line x1="847.2" y1="114" x2="847.2" y2="386" stroke="#ebe8e0"/>
+<text x="847.2" y="400" font-size="9" text-anchor="middle" fill="#6e7785" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.2</text>
+<text x="736" y="133.0" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">M_no3 baseline</text>
+<rect x="742" y="122.0" width="17.6" height="14" rx="2.5" fill="#8a94a2"/>
+<text x="763.6" y="132.5" font-size="8.4" font-weight="700" fill="#8a94a2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.034 (10%)</text>
+<text x="736" y="162.5" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">+ L0H0 only</text>
+<rect x="742" y="151.5" width="25.7" height="14" rx="2.5" fill="#b5743b"/>
+<text x="771.7" y="162.0" font-size="8.4" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.049 (11%)</text>
+<text x="736" y="192.0" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">+ L0MLP only</text>
+<rect x="742" y="181.0" width="36.4" height="14" rx="2.5" fill="#b5743b"/>
+<text x="782.4" y="191.5" font-size="8.4" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.069 (18%)</text>
+<text x="736" y="221.5" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">+ L1H0 Q only</text>
+<rect x="742" y="210.5" width="22.7" height="14" rx="2.5" fill="#5e7fa6"/>
+<text x="768.7" y="221.0" font-size="8.4" font-weight="700" fill="#5e7fa6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.043 (13%)</text>
+<text x="736" y="251.0" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">+ L1H0 K only</text>
+<rect x="742" y="240.0" width="48.3" height="14" rx="2.5" fill="#46638c"/>
+<text x="794.3" y="250.5" font-size="8.4" font-weight="700" fill="#46638c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.092 (26%)</text>
+<text x="736" y="280.5" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">+ L1H0 QK</text>
+<rect x="742" y="269.5" width="63.9" height="14" rx="2.5" fill="#46638c"/>
+<text x="809.9" y="280.0" font-size="8.4" font-weight="700" fill="#46638c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.121 (34%)</text>
+<text x="736" y="310.0" font-size="9.3" font-weight="500" text-anchor="end" fill="#1c222b">+ L1H0 V only</text>
+<rect x="742" y="299.0" width="31.3" height="14" rx="2.5" fill="#74608c"/>
+<text x="777.3" y="309.5" font-size="8.4" font-weight="700" fill="#74608c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.059 (17%)</text>
+<text x="736" y="339.5" font-size="9.3" font-weight="700" text-anchor="end" fill="#1c222b">+ L1H0 QKV</text>
+<rect x="742" y="328.5" width="121.7" height="14" rx="2.5" fill="#3e7b76"/>
+<text x="867.7" y="339.0" font-size="8.4" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.231 (58%)</text>
+<text x="736" y="369.0" font-size="9.3" font-weight="700" text-anchor="end" fill="#1c222b">M_orig full</text>
+<rect x="742" y="358.0" width="128.3" height="14" rx="2.5" fill="#3e7b76"/>
+<text x="874.3" y="368.5" font-size="8.4" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">+0.244 (44%)</text>
+<text x="660" y="418" font-size="8.8" fill="#424c5c">Q, K, and V all needed (QKV restores 95% of C_A_p).</text>
+</svg>

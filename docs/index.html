@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inside Daughter (EIM-1) — Mechanistic Interpretability &amp; Computational Archaeology Atlas</title>
+  <meta name="description" content="Complete mechanistic interpretability, provenance accounting, and computational archaeology portfolio for Daughter (EIM-1), a 638,976-parameter Traditional Chinese poetry transformer." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation & Reading Progress Bar -->
+  <header class="site-header" id="site-nav">
+    <div class="header-inner">
+      <a href="#overview" class="brand" aria-label="Inside Daughter (EIM-1) Home">
+        <span class="brand-glyph" aria-hidden="true">女</span>
+        <span class="brand-text">
+          <strong>Daughter (EIM-1)</strong>
+          <span class="brand-sub">Interpretability Atlas</span>
+        </span>
+      </a>
+
+      <div class="view-mode-tabs" id="view-mode-tabs" role="tablist" aria-label="Reading mode">
+        <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-view-mode="technical">Technical Atlas</button>
+        <button type="button" class="mode-tab" role="tab" aria-selected="false" data-view-mode="walkthrough">Plain-Language Guide</button>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Portfolio sections">
+        <a href="#overview" data-section="overview" class="nav-link is-active">Overview</a>
+        <a href="#architecture" data-section="architecture" class="nav-link">Architecture</a>
+        <a href="#descriptors" data-section="descriptors" class="nav-link">128-D Atlas</a>
+        <a href="#mechanisms" data-section="mechanisms" class="nav-link">Mechanism Labs</a>
+        <a href="#chronology" data-section="chronology" class="nav-link">Chronology</a>
+        <a href="#epistemics" data-section="epistemics" class="nav-link">Falsified &amp; Open</a>
+        <a href="#analysis" data-section="analysis" class="nav-link">Design Notes</a>
+        <a href="#sources" data-section="sources" class="nav-link">Sources</a>
+      </nav>
+    </div>
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-bar" id="reading-progress"></div>
+    </div>
+  </header>
+
+  <div class="page-shell" id="technical-workspace">
+    <main class="page-main">
+    <!-- ==================== 1. OVERVIEW ==================== -->
+    <section id="overview" class="section section-hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Mechanistic Interpretability &amp; Computational Archaeology · Step-400 Audit</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">Inside Daughter (EIM-1)</h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          Complete Mechanistic, Provenance &amp; Computational Archaeology Atlas
+        </p>
+
+        <div class="hero-thesis-card">
+          <p class="hero-thesis" id="hero-tagline">
+            Every parameter decoded, every circuit stress-tested, and every false alarm falsified across a 638,976-parameter Traditional Chinese poetry model built by autonomous AI agents.
+          </p>
+          <p class="hero-thesis-detail">
+            Daughter is small enough to audit exhaustively—<strong>all 147,456 frozen floats</strong> inverted to machine precision (≤1.19×10⁻⁷), <strong>all 2⁷ = 128 coalitions</strong> enumerated exactly, and every major mechanism verified by zero-import regression tests—yet rich enough to exhibit single-layer hardware induction, conditional Step-400 punctuation coupling, non-Han twin repulsion, and cadence-dependent breakdown.
+          </p>
+          <div class="hero-meta-strip" id="hero-meta-strip"></div>
+        </div>
+
+        <!-- 6 Vital Stat KPI Cards -->
+        <div class="kpi-grid" id="kpi-grid" aria-label="Key research metrics"></div>
+
+        <!-- Glass-Box vs Still Open Calibration Callout -->
+        <div class="calibration-grid" id="epistemic-calibration"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ARCHITECTURE EXPLORER ==================== -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 01 · End-to-End Connectome</div>
+          <h2 class="section-title">Architecture Explorer</h2>
+          <p class="section-lead">
+            Daughter combines <strong>147,456 frozen linguistic &amp; positional priors</strong> (4.06 KB serialized upper bound) with <strong>491,520 learned weights</strong> across two transformer layers and a split-key Pointer copy head. Click any node in the connectome or chip bar below to inspect its tensors, exact mechanics, and inter-layer pathways.
+          </p>
+        </div>
+
+        <div class="viz-card">
+          <div class="viz-card-head">
+            <div>
+              <h3 class="viz-title">Full-Model Computational Graph (31 Tensors · 638,976 Floats)</h3>
+              <p class="viz-sub">Interactive connectome — click any component in the graph or the bar below to inspect weights, provenance, and interactions.</p>
+            </div>
+            <div class="legend-inline">
+              <span class="legend-chip legend-frozen">Frozen Prior</span>
+              <span class="legend-chip legend-learned">Learned Weights</span>
+              <span class="legend-chip legend-hybrid">Hybrid Readout</span>
+            </div>
+          </div>
+          <div class="chart-stage chart-stage-arch" id="chart-architecture-map"></div>
+        </div>
+
+        <!-- Component selector placed between the graph and inspector so both stay visible -->
+        <div class="node-pill-strip node-pill-strip-mid" id="arch-quick-pills" role="tablist" aria-label="Architecture nodes"></div>
+
+        <!-- Inspector Drawer directly beneath the selector -->
+        <div class="inspector-drawer" id="arch-inspector" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. DESCRIPTOR ATLAS (128-D) ==================== -->
+    <section id="descriptors" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 02 · Pre-Training Linguistic Blueprint</div>
+          <h2 class="section-title">128-D Frozen Descriptor Atlas</h2>
+          <p class="section-lead">
+            Before step 0, EIM-1 agents encoded a 128×384 table of <strong>96 exact binary semantic tags</strong> (<code>L2 = 2.0</code>, 1,245 memberships) and <strong>32 exact 2-decimal phonological, tone, and non-Han features</strong> (<code>L2 = 0.5</code>). Every coordinate has been inverted to machine precision and causally ablated on Generated-200.
+          </p>
+        </div>
+
+        <!-- Block Causal Summary Strip -->
+        <div class="block-strip" id="desc-block-strip"></div>
+
+        <!-- Interactive 128-dim Chart -->
+        <div class="viz-card">
+          <div class="viz-card-head">
+            <div>
+              <h3 class="viz-title">All 128 Descriptor Dimensions — Causal Ablation &amp; Projection Energy</h3>
+              <p class="viz-sub">Click any bar/dimension to inspect its exact Chinese members, glosses, and causal NLL profile.</p>
+            </div>
+            <div class="segmented-control" id="desc-metric-toggle" role="group" aria-label="Descriptor chart metric">
+              <button type="button" class="seg-btn is-active" data-metric="delta_all_nll">All ΔNLL</button>
+              <button type="button" class="seg-btn" data-metric="delta_punct_nll">Punct ΔNLL</button>
+              <button type="button" class="seg-btn" data-metric="delta_line_final_nll">Line-Final ΔNLL</button>
+              <button type="button" class="seg-btn" data-metric="in_eff_energy">Input Energy</button>
+            </div>
+          </div>
+          <div class="chart-stage chart-stage-wide" id="chart-descriptor-overview"></div>
+        </div>
+
+        <!-- Searchable/Sortable Table + Sticky Live Dimension Inspector -->
+        <div class="atlas-workspace">
+          <div class="atlas-table-panel card">
+            <div class="atlas-controls">
+              <div class="search-box">
+                <label for="desc-search" class="sr-only">Search dimensions, labels, glosses, or Chinese characters</label>
+                <input
+                  type="search"
+                  id="desc-search"
+                  class="text-input"
+                  placeholder="Search dim ID, label, gloss, or character (e.g. 48, 貓, 債, moon, rhyme)…"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="filter-pills" id="desc-filter-pills" role="group" aria-label="Filter descriptor block">
+                <button type="button" class="filter-pill is-active" data-block="all">All (128)</button>
+                <button type="button" class="filter-pill" data-block="semantic_binary">Semantic 0..95</button>
+                <button type="button" class="filter-pill" data-block="rhyme_final">Rhyme 96..114</button>
+                <button type="button" class="filter-pill" data-block="initial_medial">Init/Med 115..122</button>
+                <button type="button" class="filter-pill" data-block="tone">Tone 123..126</button>
+                <button type="button" class="filter-pill" data-block="non_han">Non-Han 127</button>
+                <button type="button" class="filter-pill filter-pill-warn" data-block="review">Flagged [REVIEW]</button>
+              </div>
+              <div class="table-meta-row">
+                <span id="desc-count-label" class="muted-small">Showing 128 of 128 dimensions</span>
+                <span class="muted-small">Click column headers to sort · Click row to inspect</span>
+              </div>
+            </div>
+
+            <div class="table-scroll">
+              <table class="data-table atlas-table">
+                <thead id="desc-table-head">
+                  <tr>
+                    <th data-sort="id" class="sortable is-sorted-asc">Dim</th>
+                    <th data-sort="label" class="sortable">Label &amp; Preview</th>
+                    <th data-sort="n_members" class="sortable num">Chars</th>
+                    <th data-sort="delta_all_nll" class="sortable num">All ΔNLL</th>
+                    <th data-sort="delta_punct_nll" class="sortable num">Punct ΔNLL</th>
+                    <th data-sort="delta_line_final_nll" class="sortable num">Line-Final</th>
+                    <th data-sort="in_eff_energy" class="sortable num">In Energy</th>
+                  </tr>
+                </thead>
+                <tbody id="desc-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class="atlas-inspector card" id="desc-inspector" aria-live="polite"></aside>
+        </div>
+
+        <!-- Phonology Tone Verification (375/376) + Exact 128-D Twin Groups -->
+        <div class="two-col-grid mt-24">
+          <div class="card" id="tone-crosstab-card"></div>
+          <div class="card" id="twins-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. HOW LAYERS WORK TOGETHER (5 LABS) ==================== -->
+    <section id="mechanisms" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 03 · Causal Circuits &amp; Controls</div>
+          <h2 class="section-title">How Layers Work Together: 5 Mechanism Labs</h2>
+          <p class="section-lead">
+            Every circuit claim below is anchored in direct causal interventions—ablations, clamping, counterfactual feature swaps, synthetic optimizer controls, and zero-OOV meter surgery—interactive across corpora and reference baselines.
+          </p>
+        </div>
+
+        <!-- Quick-Jump Lab Nav Strip -->
+        <nav class="lab-jump-bar" aria-label="Mechanism Labs quick navigation">
+          <a href="#lab-1" class="lab-jump-pill"><span>Lab 1</span> Provenance &amp; Learning</a>
+          <a href="#lab-2" class="lab-jump-pill"><span>Lab 2</span> 128-Coalition Shapley</a>
+          <a href="#lab-3" class="lab-jump-pill"><span>Lab 3</span> Split-Key &amp; L1H1</a>
+          <a href="#lab-4" class="lab-jump-pill"><span>Lab 4</span> Punct Coupling, Cadence &amp; dim 48</a>
+          <a href="#lab-5" class="lab-jump-pill"><span>Lab 5</span> Culture, Forensics &amp; Capacity</a>
+        </nav>
+
+        <!-- ---------- LAB 1 ---------- -->
+        <article id="lab-1" class="lab-panel">
+          <div class="lab-header">
+            <div>
+              <span class="lab-tag">Mechanism Lab 01</span>
+              <h3 class="lab-title">Provenance &amp; Blueprint vs. Learning</h3>
+              <p class="lab-desc">
+                100% of Daughter's 147,456 frozen floats invert algebraically and round-trip in <strong>4.06 KB</strong> of serialized rules (145.2× upper-bound compression). After training, frozen descriptors still supply <strong>78.2%</strong> of input variance and <strong>74.7%</strong> of output variance, while learned <code>word</code> overrides separate identical-descriptor punctuation twins (<code>，</code> vs space) and high-frequency boundary marks.
+              </p>
+            </div>
+            <div class="lab-sources" id="lab1-sources"></div>
+          </div>
+
+          <div class="viz-card">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">Storage Footprint &amp; Provenance Competence Ablations</h4>
+                <p class="viz-sub">Switch evaluation corpus to see how frozen descriptors, static bias, learned word overrides, and the Pointer contribute.</p>
+              </div>
+              <div class="segmented-control" id="prov-corpus-toggle" role="group" aria-label="Provenance ablation corpus">
+                <button type="button" class="seg-btn is-active" data-corpus="generated_200">Generated-200</button>
+                <button type="button" class="seg-btn" data-corpus="archival_eim1_AB">Archival EIM-1 A+B</button>
+                <button type="button" class="seg-btn" data-corpus="classical_high_cov_120">Classical-120</button>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-provenance-storage"></div>
+          </div>
+
+          <div class="viz-card mt-20">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">Inherited Priors vs. Acquired Lexical Overrides</h4>
+                <p class="viz-sub">Variance decomposition, frequency-stratified ablation ratios (2.25×–7.44× on Han vs 0.31× on punctuation), and twin repulsion.</p>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-inherited-vs-acquired"></div>
+          </div>
+
+          <div class="card mt-20" id="conflict-table-wrap"></div>
+
+          <div class="two-col-grid mt-20" id="zero-shot-cards"></div>
+        </article>
+
+        <!-- ---------- LAB 2 ---------- -->
+        <article id="lab-2" class="lab-panel">
+          <div class="lab-header">
+            <div>
+              <span class="lab-tag">Mechanism Lab 02</span>
+              <h3 class="lab-title">Exact 128-Coalition Shapley &amp; Baseline Sensitivity</h3>
+              <p class="lab-desc">
+                Enumerating all 2⁷ = 128 component subsets exactly (efficiency error ≤ 1.78×10⁻¹⁵) removes sampling noise and exposes how starkly ablation baselines reshape circuit credit: on generated punctuation, <code>L1H1</code> flips from <strong>+0.176 (Zero)</strong> to <strong>−0.053 (Mean)</strong>, while <code>L1H0</code> surges from <strong>−0.026</strong> to <strong>+0.275</strong>.
+              </p>
+            </div>
+            <div class="lab-sources" id="lab2-sources"></div>
+          </div>
+
+          <div class="viz-card">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">Exact Shapley Attribution Across Zero, Asymmetric Mean &amp; Symmetric All-7 Mean Baselines</h4>
+                <p class="viz-sub">Toggle between Generated-250/1000 punctuation and External Classical-400 punctuation.</p>
+              </div>
+              <div class="segmented-control" id="shapley-dataset-toggle" role="group" aria-label="Shapley dataset">
+                <button type="button" class="seg-btn is-active" data-dataset="generated_punct">Generated Punctuation</button>
+                <button type="button" class="seg-btn" data-dataset="external_punct">External Punctuation</button>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-shapley-sensitivity"></div>
+          </div>
+
+          <div class="card mt-20" id="shapley-coalition-panel"></div>
+        </article>
+
+        <!-- ---------- LAB 3 ---------- -->
+        <article id="lab-3" class="lab-panel">
+          <div class="lab-header">
+            <div>
+              <span class="lab-tag">Mechanism Lab 03</span>
+              <h3 class="lab-title">Split-Key Hardware Induction &amp; Solving L1H1</h3>
+              <p class="lab-desc">
+                Every attention head and the Pointer splits its 128-d key into <code>:64</code> shifted previous-token coordinates and <code>64:</code> current-token coordinates. That single architectural trick creates two complementary circuits: a verbatim output-level copy engine (<strong>Pointer, 96.9%</strong> of motif shift loss) and an internal parallel clause-opening head (<strong>L1H1, 68.3%</strong> previous-key bilinear energy).
+              </p>
+            </div>
+            <div class="lab-sources" id="lab3-sources"></div>
+          </div>
+
+          <div class="viz-card">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">Split-Key Bilinear Allocation &amp; L1H1 Stratified Clause-Opening Ablations</h4>
+                <p class="viz-sub">Compare L1H1's half-key (`:64` vs `64:`) and no-shift effects across Generated-200 and Classical-200 token classes.</p>
+              </div>
+              <div class="segmented-control" id="splitkey-corpus-toggle" role="group" aria-label="Split-key L1H1 corpus">
+                <button type="button" class="seg-btn is-active" data-corpus="generated_200">Generated-200</button>
+                <button type="button" class="seg-btn" data-corpus="classical_200">Classical-200</button>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-splitkey-l1h1"></div>
+          </div>
+
+          <div class="two-col-grid mt-20" id="splitkey-insights"></div>
+        </article>
+
+        <!-- ---------- LAB 4 ---------- -->
+        <article id="lab-4" class="lab-panel">
+          <div class="lab-header">
+            <div>
+              <span class="lab-tag">Mechanism Lab 04</span>
+              <h3 class="lab-title">L0H0 → L1H0 Punctuation Coupling, Cadence Limits &amp; dim 48</h3>
+              <p class="lab-desc">
+                At Step 400 on generated poems, mean-ablating <code>L0H0</code> shifts <code>L1H0</code>'s Query, contracting QK score variance (pure rowwise contraction reproduces <strong>64%–69%</strong> of <code>C_A_p</code> alongside directional rotation) and recovering punctuation AUROC (<strong>+0.022 / +0.024</strong> on Gen-200 / Fresh-200; <code>H1</code> random <code>L1H0</code> recovers <strong>0.2%</strong> vs <strong>40.9%</strong>). Zero-OOV phase-jittered cadence surgery shows this coupling holds only on short regular 2–3 char clauses and breaks on 4–7 char Tang meter and irregular spacing, while <code>dim 48</code> acts as an orthogonal input-side trigger.
+              </p>
+            </div>
+            <div class="lab-sources" id="lab4-sources"></div>
+          </div>
+
+          <div class="viz-card">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">Zero-OOV Clause Cadence Surgery &amp; Reference-Baseline Dynamics</h4>
+                <p class="viz-sub">Toggle between Generated reference (<code>gen_ref</code>) and Phase-Jittered reference (<code>phase_jittered_ref</code>, avoiding fixed-index collinearity) across 2-, 3-, 4-, 5-, and 7-char clauses.</p>
+              </div>
+              <div class="segmented-control" id="selfrepair-ref-toggle" role="group" aria-label="Punctuation coupling reference mode">
+                <button type="button" class="seg-btn is-active" data-refmode="gen_ref">Generated Ref (gen_ref)</button>
+                <button type="button" class="seg-btn" data-refmode="matched_ref">Phase-Jittered Ref</button>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-self-repair-meter"></div>
+          </div>
+
+          <div class="three-col-grid mt-20" id="selfrepair-proof-grid"></div>
+        </article>
+
+        <!-- ---------- LAB 5 ---------- -->
+        <article id="lab-5" class="lab-panel">
+          <div class="lab-header">
+            <div>
+              <span class="lab-tag">Mechanism Lab 05</span>
+              <h3 class="lab-title">Cultural Controls, Weight Forensics &amp; Compression Floor</h3>
+              <p class="lab-desc">
+                Controlling for unigram frequency dissolves the "cultural cipher" hypothesis (EIM-1 excess lift <strong>+3.62</strong> vs Classical <strong>+3.55</strong>, <em>p</em>=0.897). Passive IEEE-754 forensics + a synthetic float32 weight-decay control clear LSB steganography and explain the <code>貓–幸</code> fossil, while quantization sweeps quantify the <strong>~250 KB int4 payload</strong> (Gen-200 +0.013 vs Archival A+B +0.051 nats).
+              </p>
+            </div>
+            <div class="lab-sources" id="lab5-sources"></div>
+          </div>
+
+          <!-- 5A: Cultural Controls -->
+          <div class="viz-card">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">44-Bigram Frequency-Controlled Cultural Audit (24 EIM-1 vs. 20 Classical)</h4>
+                <p class="viz-sub">Click any bigram point on the chart or quick-select pills below to inspect its 5-condition mechanistic breakdown.</p>
+              </div>
+              <div class="segmented-control" id="cultural-suite-toggle" role="group" aria-label="Cultural bigram suite">
+                <button type="button" class="seg-btn is-active" data-suite="all">All (44)</button>
+                <button type="button" class="seg-btn" data-suite="eim1">EIM-1 (24)</button>
+                <button type="button" class="seg-btn" data-suite="classical">Classical (20)</button>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-cultural-controls"></div>
+            <div class="bigram-inspector-shell">
+              <div class="bigram-pills" id="bigram-quick-pills" aria-label="Featured bigrams"></div>
+              <div class="bigram-inspector" id="bigram-inspector" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- 5B: Forensics -->
+          <div class="viz-card mt-20">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">IEEE-754 Mantissa Bit-Planes, Float32 Decay Control &amp; Marchenko-Pastur Spectra</h4>
+                <p class="viz-sub">23 mantissa planes across 26 trainable tensors vs 20-step float32 iterative decay/updates, plus spectral spike concentration.</p>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-forensics"></div>
+            <div class="callout-strip" id="forensics-callouts"></div>
+          </div>
+
+          <!-- 5C: Capacity Curves -->
+          <div class="viz-card mt-20">
+            <div class="viz-card-head">
+              <div>
+                <h4 class="viz-title">Quantization, Pruning, Low-Rank SVD &amp; Residual Dimensionality</h4>
+                <p class="viz-sub">True manifold DOF for SVD, out-of-sample Pareto curves (ranked on poems[200:600]), and int4 payload (~250 KB: +0.013 Gen / +0.051 Archival).</p>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-capacity-curves"></div>
+            <div class="callout-strip" id="capacity-callouts"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 5. INVESTIGATION CHRONOLOGY ==================== -->
+    <section id="chronology" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 04 · Research Arc</div>
+          <h2 class="section-title">Investigation Chronology (Phases 0 – 6)</h2>
+          <p class="section-lead">
+            How seven sequential phases of verification, adversarial auditing, cross-implementation replication, computational archaeology, and targeted causal probes turned initial puzzles and false alarms into a unified mechanistic account.
+          </p>
+        </div>
+
+        <div class="phase-stepper" id="chronology-stepper" aria-label="Jump to phase"></div>
+        <div class="timeline" id="chronology-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. FALSIFIED & OPEN QUESTIONS ==================== -->
+    <section id="epistemics" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 05 · Intellectual Rigor</div>
+          <h2 class="section-title">What Held Up, What Failed &amp; Open Questions</h2>
+          <p class="section-lead">
+            Interpretability earns trust when hypotheses and bugs die cleanly against controls. Below are the <strong>11 claims we explicitly falsified, corrected, or retired</strong> alongside the <strong>5 genuine open questions</strong> bounded by single-checkpoint scope and missing archival artifacts.
+          </p>
+        </div>
+
+        <div class="epistemics-grid">
+          <div class="epistemics-col">
+            <div class="col-banner col-banner-rose">
+              <span class="col-banner-count">11</span>
+              <div>
+                <h3>Falsified, Corrected &amp; Retired Claims</h3>
+                <p>False alarms, fixed pipeline bugs, invalid controls, and superseded explanations refuted by direct audits.</p>
+              </div>
+            </div>
+            <div class="stack-cards" id="falsified-list"></div>
+          </div>
+
+          <div class="epistemics-col">
+            <div class="col-banner col-banner-amber">
+              <span class="col-banner-count">5</span>
+              <div>
+                <h3>Open Questions &amp; Verification Roadmap</h3>
+                <p>What remains genuinely unresolved without external archival access, blind linguists, or new training runs.</p>
+              </div>
+            </div>
+            <div class="stack-cards" id="open-questions-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ARCHITECTURAL ANALYSIS & DESIGN NOTES ==================== -->
+    <section id="analysis" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 06 · Engineering Synthesis</div>
+          <h2 class="section-title">Architectural Choices &amp; Lessons for Small Models</h2>
+          <p class="section-lead">
+            Daughter was built for a narrow 163 KB corpus, not as a general-purpose architecture. Even so, several of its design bets—factored embeddings, split-key attention, a joint-softmax copy head, and frozen multi-scale priors—have clean, testable consequences for small language models (SLMs) designed with sample efficiency, plasticity, and continual learning in mind. Below is a plain-language breakdown of what worked, what broke out of distribution, and what to keep or change.
+          </p>
+        </div>
+
+        <div class="analysis-note-banner">
+          <strong>Scope caveat:</strong> Everything under <em>What we measured</em> is directly verified on Step-400 Daughter; everything under <em>How to apply</em> is a design hypothesis extrapolated from a 639K-parameter, 400-step model and should be validated with from-scratch controls at target scale.
+        </div>
+
+        <div class="analysis-grid" id="analysis-cards"></div>
+
+        <div class="viz-card analysis-table-card">
+          <div class="viz-card-head">
+            <div>
+              <h3 class="viz-title">Summary Matrix: What to Keep, Modify, or Guard Against</h3>
+              <p class="viz-sub">Condensed reference for translating Daughter's mechanisms to general small-model and continual-learning architectures.</p>
+            </div>
+          </div>
+          <div class="table-wrap" id="analysis-summary-table"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. EVIDENCE & SOURCES LEDGER ==================== -->
+    <section id="sources" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Chapter 07 · Reproducibility &amp; Citations</div>
+          <h2 class="section-title">Evidence &amp; Sources Ledger</h2>
+          <p class="section-lead">
+            Every claim and citation pill on this page links directly to its verified entry below, complete with artifact paths, method summaries, verification basis, and SHA-256 or sample checksums.
+          </p>
+        </div>
+
+        <div class="sources-toolbar">
+          <div class="filter-pills" id="source-filter-pills" role="group" aria-label="Filter sources by category"></div>
+          <div class="search-box search-box-compact">
+            <label for="source-search" class="sr-only">Filter sources by keyword</label>
+            <input type="search" id="source-search" class="text-input" placeholder="Filter citations, paths, or methods…" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="sources-grid" id="sources-ledger"></div>
+      </div>
+    </section>
+  </main>
+
+    <!-- Sticky Right-Side Margin Companion Rail (Plain Chapter Summaries + Dwell Jargon Explainer) -->
+    <aside class="margin-rail" id="margin-rail" aria-label="Plain-language companion and jargon glossary">
+      <div class="margin-rail-sticky">
+        <div class="margin-rail-card" id="margin-rail-card" aria-live="polite"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Separate Plain-Language Walkthrough Tab (Not in main technical flow) -->
+  <section class="walkthrough-workspace" id="walkthrough-workspace" aria-label="Plain-language walkthrough" hidden>
+    <div class="wt-container">
+      <header class="wt-hero">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Plain-Language Walkthrough · Daughter (EIM-1)</span>
+        </div>
+        <h1 class="wt-hero-title">Inside Daughter: What Was Supplied, What Was Learned, and What Held Up</h1>
+        <p class="wt-hero-lead">
+          A straightforward walkthrough of the full investigation without the notation-heavy tables. Each section covers the same results as the Technical Atlas, with simpler figures and explicit notes on what was falsified or left unresolved. Use <strong>See Technical Evidence →</strong> on any section to jump to the underlying charts and numbers.
+        </p>
+        <nav class="wt-chapter-pills" id="wt-chapter-pills" aria-label="Walkthrough chapters"></nav>
+      </header>
+      <div class="wt-chapters-body" id="wt-chapters-body"></div>
+      <div class="wt-end-cta">
+        <button type="button" class="wt-end-btn" data-jump-tech="architecture">Open the Technical Atlas →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile / Narrow-Screen Floating Toggle for Margin Companion -->
+  <button type="button" class="margin-mobile-toggle" id="margin-mobile-toggle" aria-expanded="false" aria-controls="margin-rail">
+    <span class="mmt-dot" aria-hidden="true"></span> Plain Summary &amp; Glossary
+  </button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Inside Daughter (EIM-1) · Interpretability &amp; Computational Archaeology Atlas</strong>
+        <p class="muted-small">
+          Standalone static research portfolio compiled directly from verified JSON/CSV experimental artifacts. Zero network calls · Zero build step · Compatible with <code>file://</code> and HTTP.
+        </p>
+      </div>
+      <div class="footer-meta" id="footer-meta"></div>
+    </div>
+  </footer>
+
+  <!-- Floating "Back to where I was" Toast after jumping to a Source -->
+  <div class="return-toast" id="return-toast" role="status" aria-live="polite" hidden>
+    <button type="button" class="return-toast-btn" id="return-toast-btn">
+      <span aria-hidden="true">←</span> Back to where I was
+    </button>
+    <button type="button" class="return-toast-close" id="return-toast-close" aria-label="Dismiss">×</button>
+  </div>
+
+  <!-- Standard classic scripts — works over file:// and HTTP without bundlers or network calls -->
+  <script src="./data.js"></script>
+  <script src="./companion_data.js"></script>
+  <script src="./charts.js"></script>
+  <script src="./app.js"></script>
+  <script src="./companion.js"></script>
+</body>
+</html>

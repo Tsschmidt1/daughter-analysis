@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 415" width="920" height="415" role="img" style="background:#f9f8f5;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <rect x="0.5" y="0.5" width="919" height="414" rx="12" fill="#f9f8f5" stroke="#e5e2da"/>
+<text x="26" y="34" font-size="16" font-weight="700" fill="#1c222b">Model Footprint and Where Learned Structure Concentrates</text>
+<text x="26" y="54" font-size="11.5" fill="#6e7785">Left: Raw float32 size vs. lossless frozen rules and int4 quantization. Right: Marchenko–Pastur spike energy fraction across matrices.</text>
+<rect x="22" y="68" width="376" height="326" rx="9" fill="#ffffff" stroke="#e5e2da"/>
+<text x="38" y="92" font-size="12.5" font-weight="700" fill="#1c222b">Storage vs. Functional Precision</text>
+<text x="38" y="108" font-size="10.2" fill="#6e7785">Symmetric int4 keeps 42.48% vs. 42.51% accuracy (+0.013 nats)</text>
+<text x="38" y="138" font-size="10.8" font-weight="600" fill="#1c222b">Raw float32 checkpoint</text>
+<text x="382" y="138" font-size="10" font-weight="700" text-anchor="end" fill="#8a94a2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">2.56 MB (638,976 floats)</text>
+<rect x="38" y="145" width="344" height="14" rx="3.5" fill="#f3f1ec"/>
+<rect x="38" y="145" width="344.0" height="14" rx="3.5" fill="#8a94a2"/>
+<text x="38" y="188" font-size="10.8" font-weight="600" fill="#1c222b">Trainable weights (f32)</text>
+<text x="382" y="188" font-size="10" font-weight="700" text-anchor="end" fill="#46638c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">1.97 MB (491,520 floats)</text>
+<rect x="38" y="195" width="344" height="14" rx="3.5" fill="#f3f1ec"/>
+<rect x="38" y="195" width="264.6" height="14" rx="3.5" fill="#46638c"/>
+<text x="38" y="238" font-size="10.8" font-weight="600" fill="#1c222b">Frozen buffers (raw f32)</text>
+<text x="382" y="238" font-size="10" font-weight="700" text-anchor="end" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">590 KB (147,456 floats)</text>
+<rect x="38" y="245" width="344" height="14" rx="3.5" fill="#f3f1ec"/>
+<rect x="38" y="245" width="79.4" height="14" rx="3.5" fill="#b5743b"/>
+<text x="38" y="288" font-size="10.8" font-weight="600" fill="#1c222b">int4 trainable + rules</text>
+<text x="382" y="288" font-size="10" font-weight="700" text-anchor="end" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">~250 KB (&lt;10% raw)</text>
+<rect x="38" y="295" width="344" height="14" rx="3.5" fill="#f3f1ec"/>
+<rect x="38" y="295" width="33.6" height="14" rx="3.5" fill="#3e7b76"/>
+<text x="38" y="338" font-size="10.8" font-weight="600" fill="#1c222b">Frozen rules (lossless)</text>
+<text x="382" y="338" font-size="10" font-weight="700" text-anchor="end" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">3.99 KB (147.9× smaller)</text>
+<rect x="38" y="345" width="344" height="14" rx="3.5" fill="#f3f1ec"/>
+<rect x="38" y="345" width="4.0" height="14" rx="3.5" fill="#3e7b76"/>
+<rect x="414" y="68" width="484" height="326" rx="9" fill="#ffffff" stroke="#e5e2da"/>
+<text x="430" y="92" font-size="12.5" font-weight="700" fill="#1c222b">Marchenko–Pastur Spike Energy by Matrix Role</text>
+<rect x="430" y="101" width="11" height="11" rx="2" fill="#3e7b76"/>
+<text x="446" y="111" font-size="10.2" fill="#424c5c">Residual writers / readouts (82%–93%)</text>
+<rect x="660" y="101" width="11" height="11" rx="2" fill="#b5743b"/>
+<text x="676" y="111" font-size="10.2" fill="#424c5c">Input readers (20%–37%)</text>
+<text x="552" y="136.5" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.0.heads.1.o</text>
+<rect x="560" y="126.0" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="126.0" width="255.9" height="14" rx="3" fill="#3e7b76"/>
+<text x="821.9" y="136.5" font-size="9.8" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">92.7%</text>
+<text x="552" y="160.0" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.0.heads.0.o</text>
+<rect x="560" y="149.5" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="149.5" width="252.3" height="14" rx="3" fill="#3e7b76"/>
+<text x="818.3" y="160.0" font-size="9.8" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">91.4%</text>
+<text x="552" y="183.5" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.1.heads.0.o</text>
+<rect x="560" y="173.0" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="173.0" width="243.2" height="14" rx="3" fill="#3e7b76"/>
+<text x="809.2" y="183.5" font-size="9.8" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">88.1%</text>
+<text x="552" y="207.0" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.0.second</text>
+<rect x="560" y="196.5" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="196.5" width="240.1" height="14" rx="3" fill="#3e7b76"/>
+<text x="806.1" y="207.0" font-size="9.8" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">87.0%</text>
+<text x="552" y="230.5" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">output.word</text>
+<rect x="560" y="220.0" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="220.0" width="229.7" height="14" rx="3" fill="#3e7b76"/>
+<text x="795.7" y="230.5" font-size="9.8" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">83.2%</text>
+<text x="552" y="254.0" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">output.meaning</text>
+<rect x="560" y="243.5" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="243.5" width="227.3" height="14" rx="3" fill="#3e7b76"/>
+<text x="793.3" y="254.0" font-size="9.8" font-weight="700" fill="#3e7b76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">82.3%</text>
+<text x="552" y="277.5" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.0.heads.1.v</text>
+<rect x="560" y="267.0" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="267.0" width="102.5" height="14" rx="3" fill="#b5743b"/>
+<text x="668.5" y="277.5" font-size="9.8" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">37.1%</text>
+<text x="552" y="301.0" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.1.first</text>
+<rect x="560" y="290.5" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="290.5" width="73.7" height="14" rx="3" fill="#b5743b"/>
+<text x="639.7" y="301.0" font-size="9.8" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">26.7%</text>
+<text x="552" y="324.5" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.0.heads.0.v</text>
+<rect x="560" y="314.0" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="314.0" width="74.1" height="14" rx="3" fill="#b5743b"/>
+<text x="640.1" y="324.5" font-size="9.8" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">26.9%</text>
+<text x="552" y="348.0" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">input.meaning</text>
+<rect x="560" y="337.5" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="337.5" width="62.2" height="14" rx="3" fill="#b5743b"/>
+<text x="628.2" y="348.0" font-size="9.8" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">22.5%</text>
+<text x="552" y="371.5" font-size="10" text-anchor="end" fill="#1c222b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">layers.0.first</text>
+<rect x="560" y="361.0" width="276" height="14" rx="3" fill="#f3f1ec"/>
+<rect x="560" y="361.0" width="56.4" height="14" rx="3" fill="#b5743b"/>
+<text x="622.4" y="371.5" font-size="9.8" font-weight="700" fill="#b5743b" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">20.4%</text>
+</svg>

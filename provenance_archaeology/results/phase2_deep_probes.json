@@ -1,0 +1,2295 @@
+{
+  "probe1_dim48": {
+    "factorial_path_ablation_gen200": {
+      "intact": {
+        "all_nll": 2.49978169115808,
+        "punct_nll": 1.2760376727614107,
+        "punct_after_d48_nll": 1.1707822143846587,
+        "punct_after_other_nll": 1.3059753844519606,
+        "tgt_is_d48_nll": 3.0842577963255833,
+        "mean_p_punct_after_d48": 0.34969698787733056,
+        "mean_p_punct_after_other": 0.14752941722590282
+      },
+      "input_only": {
+        "all_nll": 0.00998,
+        "punct_nll": 0.04051,
+        "punct_after_d48_nll": 0.23661,
+        "punct_after_other_nll": -0.01527,
+        "tgt_is_d48_nll": -0.00144,
+        "mean_p_punct_after_d48": -0.06358,
+        "mean_p_punct_after_other": 0.00236
+      },
+      "output_only": {
+        "all_nll": 0.00504,
+        "punct_nll": -0.00757,
+        "punct_after_d48_nll": -0.01179,
+        "punct_after_other_nll": -0.00638,
+        "tgt_is_d48_nll": 0.12609,
+        "mean_p_punct_after_d48": 0.00386,
+        "mean_p_punct_after_other": 0.00113
+      },
+      "both": {
+        "all_nll": 0.01487,
+        "punct_nll": 0.03304,
+        "punct_after_d48_nll": 0.22414,
+        "punct_after_other_nll": -0.02131,
+        "tgt_is_d48_nll": 0.1198,
+        "mean_p_punct_after_d48": -0.0608,
+        "mean_p_punct_after_other": 0.00349
+      }
+    },
+    "w_out_meaning_48_cos_with_punct_unembed": 0.1207,
+    "w_out_meaning_48_rank_of_96": 16,
+    "counterfactual_local_injection": {
+      "n_prompts": 160,
+      "n_chars": 40,
+      "clean_mean_p_punct": 0.1715,
+      "inject_dim48_mean_pp_shift": 6.541,
+      "inject_dim48_median_pp_shift": 6.004,
+      "inject_dim48_frac_positive": 0.994,
+      "inject_dim48_wilcoxon_p_prompts": 5.757012262085116e-28,
+      "inject_dim48_char_clustered_frac_positive": 1.0,
+      "inject_dim48_char_clustered_wilcoxon_p": 1.8189894035458565e-12,
+      "remove_dim48_from_members_mean_pp_shift": -10.126,
+      "remove_dim48_wilcoxon_p_prompts": 3.8625757262364915e-16,
+      "remove_dim48_char_clustered_wilcoxon_p": 4.76837158203125e-07,
+      "ctrl_30_dims_mean_pp_shift": 0.495,
+      "ctrl_30_dims_max_pp_shift": {
+        "dim": 9,
+        "n_prompts": 160,
+        "n_chars": 40,
+        "mean_pp_shift": 3.782,
+        "char_clustered_mean_pp_shift": 3.782
+      },
+      "ctrl_30_dims_top5": [
+        {
+          "dim": 9,
+          "n_prompts": 160,
+          "n_chars": 40,
+          "mean_pp_shift": 3.782,
+          "char_clustered_mean_pp_shift": 3.782
+        },
+        {
+          "dim": 46,
+          "n_prompts": 156,
+          "n_chars": 39,
+          "mean_pp_shift": 3.056,
+          "char_clustered_mean_pp_shift": 3.056
+        },
+        {
+          "dim": 40,
+          "n_prompts": 156,
+          "n_chars": 39,
+          "mean_pp_shift": 2.554,
+          "char_clustered_mean_pp_shift": 2.554
+        },
+        {
+          "dim": 18,
+          "n_prompts": 152,
+          "n_chars": 38,
+          "mean_pp_shift": 2.226,
+          "char_clustered_mean_pp_shift": 2.226
+        },
+        {
+          "dim": 44,
+          "n_prompts": 160,
+          "n_chars": 40,
+          "mean_pp_shift": 2.187,
+          "char_clustered_mean_pp_shift": 2.187
+        }
+      ],
+      "dim48_rank_vs_30_ctrl_dims": 1
+    },
+    "distributional_pre_punct_comparison": {
+      "daughter_gen1000": {
+        "d48_mean_pre_punct": 0.4559,
+        "other_han_mean_pre_punct": 0.2712,
+        "ratio": 1.681,
+        "mw_p": 0.0002673118908973853,
+        "n_d48_eligible": 20
+      },
+      "classical_clean_s2t": {
+        "d48_mean_pre_punct": 0.2173,
+        "other_han_mean_pre_punct": 0.1718,
+        "ratio": 1.265,
+        "mw_p": 0.033002681191397876,
+        "n_d48_eligible": 22,
+        "n_poems": 5301,
+        "genre_counts": {
+          "song_ci": 1273,
+          "yuanqu": 1418,
+          "tang": 2362,
+          "huajianji": 248
+        }
+      }
+    },
+    "self_repair_interaction_gen200": {
+      "intact": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.044,
+        "C_AV_punct": 0.2248,
+        "C_AV_nonpunct": -0.0016,
+        "C_A_punct": 0.244,
+        "C_A_all": 0.0481,
+        "auroc_clean": 0.9319,
+        "auroc_free": 0.907,
+        "auroc_clamped": 0.8847,
+        "auroc_lift": 0.0223,
+        "tp_punct_mass_shift_pp": 4.65,
+        "fp_punct_mass_shift_pp": 0.61,
+        "d1_clean_pct": 44.35,
+        "d1_free_pct": 53.74,
+        "d1_shift_pp": 9.39
+      },
+      "remove_dim48_only": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.043,
+        "C_AV_punct": 0.22,
+        "C_AV_nonpunct": -0.0018,
+        "C_A_punct": 0.2419,
+        "C_A_all": 0.0477,
+        "auroc_clean": 0.9295,
+        "auroc_free": 0.9058,
+        "auroc_clamped": 0.8832,
+        "auroc_lift": 0.0226,
+        "tp_punct_mass_shift_pp": 4.43,
+        "fp_punct_mass_shift_pp": 0.6,
+        "d1_clean_pct": 44.69,
+        "d1_free_pct": 54.12,
+        "d1_shift_pp": 9.43
+      },
+      "remove_0_1_127": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.0156,
+        "C_AV_punct": 0.0506,
+        "C_AV_nonpunct": 0.0067,
+        "C_A_punct": 0.0175,
+        "C_A_all": 0.0054,
+        "auroc_clean": 0.8953,
+        "auroc_free": 0.8487,
+        "auroc_clamped": 0.8319,
+        "auroc_lift": 0.0168,
+        "tp_punct_mass_shift_pp": 1.07,
+        "fp_punct_mass_shift_pp": -0.04,
+        "d1_clean_pct": 57.36,
+        "d1_free_pct": 61.22,
+        "d1_shift_pp": 3.86
+      },
+      "remove_0_1_127_48": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.016,
+        "C_AV_punct": 0.0497,
+        "C_AV_nonpunct": 0.0075,
+        "C_A_punct": 0.0178,
+        "C_A_all": 0.0058,
+        "auroc_clean": 0.8935,
+        "auroc_free": 0.8446,
+        "auroc_clamped": 0.8276,
+        "auroc_lift": 0.0171,
+        "tp_punct_mass_shift_pp": 1.07,
+        "fp_punct_mass_shift_pp": -0.05,
+        "d1_clean_pct": 57.69,
+        "d1_free_pct": 61.67,
+        "d1_shift_pp": 3.98
+      }
+    },
+    "per_char_breakdown": [
+      {
+        "char": "來",
+        "count": 1464,
+        "other_dims": [
+          13,
+          52,
+          53,
+          54,
+          75,
+          80,
+          86
+        ],
+        "gen_pre_punct_rate": 0.468,
+        "gen_total": 1384,
+        "ext_pre_punct_rate": 0.255,
+        "ext_total": 1890
+      },
+      {
+        "char": "月",
+        "count": 736,
+        "other_dims": [
+          15,
+          17,
+          20,
+          38,
+          39,
+          59,
+          83,
+          90,
+          92,
+          94
+        ],
+        "gen_pre_punct_rate": 0.337,
+        "gen_total": 789,
+        "ext_pre_punct_rate": 0.205,
+        "ext_total": 1251
+      },
+      {
+        "char": "花",
+        "count": 567,
+        "other_dims": [
+          32,
+          91,
+          92,
+          94
+        ],
+        "gen_pre_punct_rate": 0.186,
+        "gen_total": 376,
+        "ext_pre_punct_rate": 0.106,
+        "ext_total": 1736
+      },
+      {
+        "char": "聲",
+        "count": 344,
+        "other_dims": [
+          23,
+          24,
+          26,
+          59,
+          90
+        ],
+        "gen_pre_punct_rate": 0.517,
+        "gen_total": 385,
+        "ext_pre_punct_rate": 0.274,
+        "ext_total": 745
+      },
+      {
+        "char": "歌",
+        "count": 308,
+        "other_dims": [
+          26,
+          27,
+          46,
+          90,
+          94
+        ],
+        "gen_pre_punct_rate": 0.61,
+        "gen_total": 249,
+        "ext_pre_punct_rate": 0.146,
+        "ext_total": 622
+      },
+      {
+        "char": "忘",
+        "count": 291,
+        "other_dims": [
+          14,
+          71,
+          79,
+          80,
+          81,
+          83
+        ],
+        "gen_pre_punct_rate": 0.361,
+        "gen_total": 108,
+        "ext_pre_punct_rate": 0.231,
+        "ext_total": 121
+      },
+      {
+        "char": "名",
+        "count": 270,
+        "other_dims": [
+          28,
+          90
+        ],
+        "gen_pre_punct_rate": 0.051,
+        "gen_total": 434,
+        "ext_pre_punct_rate": 0.291,
+        "ext_total": 368
+      },
+      {
+        "char": "候",
+        "count": 176,
+        "other_dims": [
+          18,
+          50,
+          53,
+          79
+        ],
+        "gen_pre_punct_rate": 0.693,
+        "gen_total": 202,
+        "ext_pre_punct_rate": 0.425,
+        "ext_total": 80
+      },
+      {
+        "char": "白",
+        "count": 69,
+        "other_dims": [
+          34,
+          39,
+          40,
+          93
+        ],
+        "gen_pre_punct_rate": 0.683,
+        "gen_total": 60,
+        "ext_pre_punct_rate": 0.091,
+        "ext_total": 661
+      },
+      {
+        "char": "衣",
+        "count": 128,
+        "other_dims": [
+          30,
+          46,
+          89,
+          91
+        ],
+        "gen_pre_punct_rate": 0.562,
+        "gen_total": 144,
+        "ext_pre_punct_rate": 0.296,
+        "ext_total": 466
+      },
+      {
+        "char": "音",
+        "count": 110,
+        "other_dims": [
+          23,
+          26,
+          90
+        ],
+        "gen_pre_punct_rate": 0.811,
+        "gen_total": 222,
+        "ext_pre_punct_rate": 0.206,
+        "ext_total": 180
+      },
+      {
+        "char": "答",
+        "count": 120,
+        "other_dims": [
+          24,
+          25,
+          79,
+          81
+        ],
+        "gen_pre_punct_rate": 0.542,
+        "gen_total": 59,
+        "ext_pre_punct_rate": 0.086,
+        "ext_total": 35
+      },
+      {
+        "char": "點",
+        "count": 102,
+        "other_dims": [
+          59,
+          60
+        ],
+        "gen_pre_punct_rate": 0.603,
+        "gen_total": 63,
+        "ext_pre_punct_rate": 0.069,
+        "ext_total": 188
+      },
+      {
+        "char": "枝",
+        "count": 104,
+        "other_dims": [
+          32,
+          33,
+          91
+        ],
+        "gen_pre_punct_rate": 0.205,
+        "gen_total": 83,
+        "ext_pre_punct_rate": 0.316,
+        "ext_total": 313
+      },
+      {
+        "char": "雨",
+        "count": 88,
+        "other_dims": [
+          36,
+          37,
+          83,
+          92
+        ],
+        "gen_pre_punct_rate": 0.422,
+        "gen_total": 90,
+        "ext_pre_punct_rate": 0.285,
+        "ext_total": 709
+      },
+      {
+        "char": "盈",
+        "count": 97,
+        "other_dims": [
+          61
+        ],
+        "gen_pre_punct_rate": 0.527,
+        "gen_total": 91,
+        "ext_pre_punct_rate": 0.213,
+        "ext_total": 164
+      },
+      {
+        "char": "暖",
+        "count": 78,
+        "other_dims": [
+          44,
+          47,
+          93
+        ],
+        "gen_pre_punct_rate": 0.456,
+        "gen_total": 68,
+        "ext_pre_punct_rate": 0.418,
+        "ext_total": 182
+      },
+      {
+        "char": "梨",
+        "count": 73,
+        "other_dims": [
+          32,
+          33,
+          40,
+          93
+        ],
+        "gen_pre_punct_rate": 0.122,
+        "gen_total": 49,
+        "ext_pre_punct_rate": 0.043,
+        "ext_total": 69
+      },
+      {
+        "char": "星",
+        "count": 29,
+        "other_dims": [
+          38,
+          39,
+          92
+        ],
+        "gen_pre_punct_rate": 0.438,
+        "gen_total": 16,
+        "ext_pre_punct_rate": 0.209,
+        "ext_total": 235
+      },
+      {
+        "char": "返",
+        "count": 21,
+        "other_dims": [
+          53,
+          54,
+          80
+        ],
+        "gen_pre_punct_rate": 0.522,
+        "gen_total": 23,
+        "ext_pre_punct_rate": 0.333,
+        "ext_total": 33
+      },
+      {
+        "char": "藍",
+        "count": 15,
+        "other_dims": [
+          40,
+          93
+        ],
+        "gen_pre_punct_rate": 1.0,
+        "gen_total": 3,
+        "ext_pre_punct_rate": 0.038,
+        "ext_total": 26
+      },
+      {
+        "char": "橋",
+        "count": 12,
+        "other_dims": [
+          35,
+          46,
+          89
+        ],
+        "gen_pre_punct_rate": 0.0,
+        "gen_total": 1,
+        "ext_pre_punct_rate": 0.243,
+        "ext_total": 169
+      }
+    ]
+  },
+  "probe2_quirky_tags": {
+    "dim94_ablation_breakdown": {
+      "intact": {
+        "all_nll": 2.49978169115808,
+        "tgt_in_d94_nll": 2.187826793016996,
+        "tgt_not_in_d94_nll": 2.5822814664802993,
+        "prev_in_d94_tgt_other_nll": 2.4108322750721047
+      },
+      "input_only": {
+        "all_nll": 0.01272,
+        "tgt_in_d94_nll": 0.019,
+        "tgt_not_in_d94_nll": 0.01106,
+        "prev_in_d94_tgt_other_nll": 0.05694
+      },
+      "output_only": {
+        "all_nll": 0.00384,
+        "tgt_in_d94_nll": 0.00789,
+        "tgt_not_in_d94_nll": 0.00276,
+        "prev_in_d94_tgt_other_nll": 0.01409
+      },
+      "both": {
+        "all_nll": 0.017,
+        "tgt_in_d94_nll": 0.01904,
+        "tgt_not_in_d94_nll": 0.01647,
+        "prev_in_d94_tgt_other_nll": 0.07529
+      }
+    },
+    "debt_in_dim44_counterfactual": {
+      "p_debt_after_warm_contexts": [
+        {
+          "prompt": "~酒",
+          "p_debt_intact": 0.000181,
+          "p_debt_no_dim44": 6.6e-05,
+          "ratio_no44_over_intact": 0.366
+        },
+        {
+          "prompt": "~醉",
+          "p_debt_intact": 3.1e-05,
+          "p_debt_no_dim44": 1.5e-05,
+          "ratio_no44_over_intact": 0.488
+        },
+        {
+          "prompt": "~暖",
+          "p_debt_intact": 0.00013,
+          "p_debt_no_dim44": 5.9e-05,
+          "ratio_no44_over_intact": 0.455
+        },
+        {
+          "prompt": "~笑",
+          "p_debt_intact": 6.3e-05,
+          "p_debt_no_dim44": 2e-05,
+          "ratio_no44_over_intact": 0.313
+        },
+        {
+          "prompt": "~歡",
+          "p_debt_intact": 0.000212,
+          "p_debt_no_dim44": 3.7e-05,
+          "ratio_no44_over_intact": 0.176
+        },
+        {
+          "prompt": "~火",
+          "p_debt_intact": 6.2e-05,
+          "p_debt_no_dim44": 2e-05,
+          "ratio_no44_over_intact": 0.326
+        },
+        {
+          "prompt": "~杯",
+          "p_debt_intact": 7.1e-05,
+          "p_debt_no_dim44": 3e-05,
+          "ratio_no44_over_intact": 0.422
+        },
+        {
+          "prompt": "~情",
+          "p_debt_intact": 6.4e-05,
+          "p_debt_no_dim44": 5.3e-05,
+          "ratio_no44_over_intact": 0.821
+        }
+      ],
+      "p_debt_after_commerce_contexts": [
+        {
+          "prompt": "~還",
+          "p_debt_intact": 9e-06,
+          "p_debt_no_dim44": 1.7e-05,
+          "ratio_no44_over_intact": 1.821
+        },
+        {
+          "prompt": "~價",
+          "p_debt_intact": 0.000138,
+          "p_debt_no_dim44": 0.000145,
+          "ratio_no44_over_intact": 1.051
+        },
+        {
+          "prompt": "~買",
+          "p_debt_intact": 9e-06,
+          "p_debt_no_dim44": 1.1e-05,
+          "ratio_no44_over_intact": 1.188
+        },
+        {
+          "prompt": "~賣",
+          "p_debt_intact": 6e-06,
+          "p_debt_no_dim44": 8e-06,
+          "ratio_no44_over_intact": 1.304
+        },
+        {
+          "prompt": "~金",
+          "p_debt_intact": 3.2e-05,
+          "p_debt_no_dim44": 2.4e-05,
+          "ratio_no44_over_intact": 0.765
+        },
+        {
+          "prompt": "~換",
+          "p_debt_intact": 4.7e-05,
+          "p_debt_no_dim44": 4.1e-05,
+          "ratio_no44_over_intact": 0.87
+        },
+        {
+          "prompt": "~餘",
+          "p_debt_intact": 3.8e-05,
+          "p_debt_no_dim44": 4.2e-05,
+          "ratio_no44_over_intact": 1.099
+        },
+        {
+          "prompt": "~夠",
+          "p_debt_intact": 2.7e-05,
+          "p_debt_no_dim44": 2.5e-05,
+          "ratio_no44_over_intact": 0.951
+        }
+      ],
+      "continuations_after_debt": [
+        {
+          "prompt": "~債",
+          "kl_intact_vs_no44": 0.1891,
+          "top3_intact": [
+            "。:0.132",
+            "＊:0.091",
+            "，:0.046"
+          ],
+          "top3_no_dim44": [
+            "。:0.205",
+            "＊:0.061",
+            "如:0.053"
+          ]
+        },
+        {
+          "prompt": "~價債",
+          "kl_intact_vs_no44": 0.0208,
+          "top3_intact": [
+            "。:0.484",
+            "，:0.152",
+            "？:0.055"
+          ],
+          "top3_no_dim44": [
+            "。:0.460",
+            "，:0.121",
+            "？:0.059"
+          ]
+        },
+        {
+          "prompt": "~還債",
+          "kl_intact_vs_no44": 0.0559,
+          "top3_intact": [
+            "。:0.229",
+            "我:0.102",
+            "嗎:0.102"
+          ],
+          "top3_no_dim44": [
+            "。:0.299",
+            "嗎:0.069",
+            "我:0.060"
+          ]
+        },
+        {
+          "prompt": "~情債",
+          "kl_intact_vs_no44": 0.0243,
+          "top3_intact": [
+            "。:0.363",
+            "如:0.105",
+            "，:0.045"
+          ],
+          "top3_no_dim44": [
+            "。:0.308",
+            "如:0.113",
+            "債:0.056"
+          ]
+        },
+        {
+          "prompt": "~酒債",
+          "kl_intact_vs_no44": 0.0664,
+          "top3_intact": [
+            "。:0.251",
+            "，:0.089",
+            "了:0.069"
+          ],
+          "top3_no_dim44": [
+            "。:0.192",
+            "了:0.089",
+            "你:0.070"
+          ]
+        }
+      ]
+    },
+    "zero_shot_cat": {
+      "char": "貓",
+      "aligned_ctrls": [
+        "窗",
+        "門",
+        "家",
+        "女",
+        "姐"
+      ],
+      "unrelated_ctrls": [
+        "風",
+        "雨",
+        "年",
+        "雪",
+        "星"
+      ],
+      "intact_mean_js_to_aligned": 0.1434,
+      "intact_mean_js_to_unrelated": 0.0958,
+      "intact_semantic_advantage_js": -0.0476,
+      "nodesc_mean_js_to_aligned": 0.1624,
+      "nodesc_mean_js_to_unrelated": 0.1012,
+      "nodesc_semantic_advantage_js": -0.0612,
+      "examples": [
+        {
+          "prompt": "~貓",
+          "top5_intact": [
+            "＊:0.177",
+            "上:0.059",
+            "。:0.051",
+            "中:0.044",
+            "裡:0.036"
+          ],
+          "top5_no_desc": [
+            "＊:0.141",
+            "。:0.080",
+            " :0.037",
+            "貓:0.032",
+            "字:0.031"
+          ]
+        },
+        {
+          "prompt": "~我的貓",
+          "top5_intact": [
+            "。:0.342",
+            "，:0.099",
+            "＊:0.054",
+            "的:0.044",
+            "裏:0.042"
+          ],
+          "top5_no_desc": [
+            "。:0.365",
+            "，:0.098",
+            "＊:0.067",
+            "的:0.030",
+            "月:0.018"
+          ]
+        },
+        {
+          "prompt": "~家裡的貓",
+          "top5_intact": [
+            "。:0.335",
+            "，:0.088",
+            "＊:0.057",
+            "兒:0.054",
+            "裏:0.034"
+          ],
+          "top5_no_desc": [
+            "。:0.336",
+            "，:0.092",
+            "＊:0.057",
+            "亮:0.040",
+            "月:0.025"
+          ]
+        },
+        {
+          "prompt": "~窗邊的貓",
+          "top5_intact": [
+            "。:0.408",
+            "，:0.108",
+            "＊:0.065",
+            "亮:0.026",
+            "的:0.022"
+          ],
+          "top5_no_desc": [
+            "。:0.400",
+            "，:0.105",
+            "＊:0.070",
+            "亮:0.050",
+            "月:0.022"
+          ]
+        },
+        {
+          "prompt": "~愛貓",
+          "top5_intact": [
+            "。:0.134",
+            "＊:0.088",
+            "如:0.054",
+            "你:0.037",
+            "上:0.034"
+          ],
+          "top5_no_desc": [
+            "你:0.086",
+            "。:0.071",
+            "＊:0.060",
+            "貓:0.058",
+            "如:0.051"
+          ]
+        }
+      ]
+    },
+    "zero_shot_luck": {
+      "char": "幸",
+      "aligned_ctrls": [
+        "暖",
+        "歡",
+        "笑",
+        "樂",
+        "喜"
+      ],
+      "unrelated_ctrls": [
+        "窗",
+        "門",
+        "舟",
+        "橋",
+        "樹"
+      ],
+      "intact_mean_js_to_aligned": 0.1087,
+      "intact_mean_js_to_unrelated": 0.1033,
+      "intact_semantic_advantage_js": -0.0054,
+      "nodesc_mean_js_to_aligned": 0.1329,
+      "nodesc_mean_js_to_unrelated": 0.0932,
+      "nodesc_semantic_advantage_js": -0.0397,
+      "examples": [
+        {
+          "prompt": "~幸",
+          "top5_intact": [
+            "＊:0.118",
+            "。:0.099",
+            "的:0.069",
+            "中:0.038",
+            "來:0.029"
+          ],
+          "top5_no_desc": [
+            "＊:0.158",
+            "。:0.057",
+            "來:0.035",
+            "的:0.034",
+            "幸:0.026"
+          ]
+        },
+        {
+          "prompt": "~很幸",
+          "top5_intact": [
+            "。:0.297",
+            "的:0.122",
+            "，:0.091",
+            "＊:0.057",
+            "來:0.025"
+          ],
+          "top5_no_desc": [
+            "。:0.256",
+            "的:0.110",
+            "＊:0.073",
+            "，:0.047",
+            "時:0.039"
+          ]
+        },
+        {
+          "prompt": "~好幸",
+          "top5_intact": [
+            "。:0.260",
+            "的:0.162",
+            "，:0.072",
+            "＊:0.052",
+            "中:0.040"
+          ],
+          "top5_no_desc": [
+            "。:0.286",
+            "的:0.150",
+            "＊:0.067",
+            "，:0.042",
+            "時:0.026"
+          ]
+        },
+        {
+          "prompt": "~今夜的幸",
+          "top5_intact": [
+            "。:0.501",
+            "，:0.192",
+            "的:0.040",
+            "＊:0.026",
+            "裏:0.013"
+          ],
+          "top5_no_desc": [
+            "。:0.458",
+            "，:0.127",
+            "＊:0.067",
+            "亮:0.024",
+            "月:0.016"
+          ]
+        },
+        {
+          "prompt": "~我幸",
+          "top5_intact": [
+            "的:0.116",
+            "來:0.070",
+            "。:0.068",
+            "在:0.051",
+            "起:0.043"
+          ],
+          "top5_no_desc": [
+            "來:0.132",
+            "＊:0.061",
+            "在:0.056",
+            "去:0.044",
+            "上:0.036"
+          ]
+        }
+      ]
+    }
+  },
+  "probe3_l1h1_circuit": {
+    "generated_200": {
+      "stratified_ablations": {
+        "0_ALL_VALID": {
+          "n": 9400,
+          "delta_pos_mean": 0.0154,
+          "delta_zero": 0.0142,
+          "delta_no_shift": 0.0282,
+          "delta_zero_prev_half": 0.0033,
+          "delta_zero_curr_half": 0.0031,
+          "mean_direct_logit_contrib": 0.0107
+        },
+        "1_punctuation": {
+          "n": 1856,
+          "delta_pos_mean": -0.0076,
+          "delta_zero": 0.0039,
+          "delta_no_shift": -0.0269,
+          "delta_zero_prev_half": -0.0132,
+          "delta_zero_curr_half": 0.0054,
+          "mean_direct_logit_contrib": 0.0018
+        },
+        "2_newline_start_space": {
+          "n": 680,
+          "delta_pos_mean": 0.0216,
+          "delta_zero": 0.0615,
+          "delta_no_shift": -0.3456,
+          "delta_zero_prev_half": -0.0542,
+          "delta_zero_curr_half": 0.0183,
+          "mean_direct_logit_contrib": 0.0255
+        },
+        "3_adjacent_repeat_d1": {
+          "n": 320,
+          "delta_pos_mean": 0.0259,
+          "delta_zero": -0.0195,
+          "delta_no_shift": 0.0132,
+          "delta_zero_prev_half": 0.0024,
+          "delta_zero_curr_half": -0.0111,
+          "mean_direct_logit_contrib": 0.0441
+        },
+        "4_bigram_induction_repeat": {
+          "n": 1211,
+          "delta_pos_mean": 0.0434,
+          "delta_zero": 0.008,
+          "delta_no_shift": 0.1145,
+          "delta_zero_prev_half": 0.0244,
+          "delta_zero_curr_half": 0.0024,
+          "mean_direct_logit_contrib": 0.0267
+        },
+        "5_other_content_repeat_d>=2": {
+          "n": 1507,
+          "delta_pos_mean": 0.0308,
+          "delta_zero": 0.0121,
+          "delta_no_shift": 0.0933,
+          "delta_zero_prev_half": 0.0081,
+          "delta_zero_curr_half": 0.0032,
+          "mean_direct_logit_contrib": 0.0157
+        },
+        "6_clause_opening_nonrep": {
+          "n": 1066,
+          "delta_pos_mean": 0.0285,
+          "delta_zero": 0.044,
+          "delta_no_shift": 0.2115,
+          "delta_zero_prev_half": 0.0361,
+          "delta_zero_curr_half": -0.0015,
+          "mean_direct_logit_contrib": -0.0021
+        },
+        "7_clause_ending_nonrep": {
+          "n": 1013,
+          "delta_pos_mean": 0.0019,
+          "delta_zero": -0.0138,
+          "delta_no_shift": 0.0149,
+          "delta_zero_prev_half": 0.0015,
+          "delta_zero_curr_half": 0.0041,
+          "mean_direct_logit_contrib": 0.0017
+        },
+        "8_mid_clause_nonrep": {
+          "n": 1747,
+          "delta_pos_mean": 0.0026,
+          "delta_zero": 0.0171,
+          "delta_no_shift": 0.015,
+          "delta_zero_prev_half": 0.0055,
+          "delta_zero_curr_half": -0.0002,
+          "mean_direct_logit_contrib": 0.006
+        }
+      },
+      "top_vocab_boosted_by_l1h1": [
+        {
+          "char": "出",
+          "mean_dla": 0.0333
+        },
+        {
+          "char": "中",
+          "mean_dla": 0.0322
+        },
+        {
+          "char": "所",
+          "mean_dla": 0.0317
+        },
+        {
+          "char": "起",
+          "mean_dla": 0.03
+        },
+        {
+          "char": "處",
+          "mean_dla": 0.0277
+        },
+        {
+          "char": "邊",
+          "mean_dla": 0.0263
+        },
+        {
+          "char": "時",
+          "mean_dla": 0.0258
+        },
+        {
+          "char": "至",
+          "mean_dla": 0.0249
+        },
+        {
+          "char": "色",
+          "mean_dla": 0.0241
+        },
+        {
+          "char": "上",
+          "mean_dla": 0.0229
+        },
+        {
+          "char": "住",
+          "mean_dla": 0.0228
+        },
+        {
+          "char": "山",
+          "mean_dla": 0.0226
+        }
+      ],
+      "top_vocab_suppressed_by_l1h1": [
+        {
+          "char": "童",
+          "mean_dla": -0.0576
+        },
+        {
+          "char": "妹",
+          "mean_dla": -0.0553
+        },
+        {
+          "char": "兒",
+          "mean_dla": -0.0536
+        },
+        {
+          "char": "娘",
+          "mean_dla": -0.0498
+        },
+        {
+          "char": "姊",
+          "mean_dla": -0.0444
+        },
+        {
+          "char": "女",
+          "mean_dla": -0.0435
+        },
+        {
+          "char": "姐",
+          "mean_dla": -0.0355
+        },
+        {
+          "char": "誰",
+          "mean_dla": -0.0335
+        },
+        {
+          "char": "唱",
+          "mean_dla": -0.0325
+        },
+        {
+          "char": "夢",
+          "mean_dla": -0.0323
+        },
+        {
+          "char": "疼",
+          "mean_dla": -0.0294
+        },
+        {
+          "char": "戲",
+          "mean_dla": -0.0292
+        }
+      ],
+      "top15_most_helped_positions": [
+        {
+          "delta_mean": 1.192,
+          "cls": "1_punctuation",
+          "ctx": "\n月。\n月。\n也",
+          "tgt": "。",
+          "top_att_dist": 2,
+          "att_tok": "。",
+          "att_prev_tok": "月",
+          "att_w": 0.301,
+          "delta_no_shift": 0.723,
+          "dla_tgt": 0.303
+        },
+        {
+          "delta_mean": 0.969,
+          "cls": "2_newline_start_space",
+          "ctx": "~知音。\n尋你。",
+          "tgt": "\n",
+          "top_att_dist": 3,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.599,
+          "delta_no_shift": 0.084,
+          "dla_tgt": 0.182
+        },
+        {
+          "delta_mean": 0.929,
+          "cls": "2_newline_start_space",
+          "ctx": "。愛~梨。\n心。",
+          "tgt": "\n",
+          "top_att_dist": 2,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.612,
+          "delta_no_shift": 0.292,
+          "dla_tgt": 0.164
+        },
+        {
+          "delta_mean": 0.916,
+          "cls": "1_punctuation",
+          "ctx": "的。~聲。花。我",
+          "tgt": "。",
+          "top_att_dist": 1,
+          "att_tok": "。",
+          "att_prev_tok": "花",
+          "att_w": 0.292,
+          "delta_no_shift": 0.039,
+          "dla_tgt": 0.162
+        },
+        {
+          "delta_mean": 0.888,
+          "cls": "2_newline_start_space",
+          "ctx": "\n。昨日去。\n。",
+          "tgt": "\n",
+          "top_att_dist": 1,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.402,
+          "delta_no_shift": 0.293,
+          "dla_tgt": 0.147
+        },
+        {
+          "delta_mean": 0.849,
+          "cls": "8_mid_clause_nonrep",
+          "ctx": "在。 我在你同時",
+          "tgt": "所",
+          "top_att_dist": 4,
+          "att_tok": "我",
+          "att_prev_tok": " ",
+          "att_w": 0.12,
+          "delta_no_shift": 0.386,
+          "dla_tgt": 0.084
+        },
+        {
+          "delta_mean": 0.833,
+          "cls": "2_newline_start_space",
+          "ctx": "月。~明年。\n。",
+          "tgt": "\n",
+          "top_att_dist": 1,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.463,
+          "delta_no_shift": 0.167,
+          "dla_tgt": 0.218
+        },
+        {
+          "delta_mean": 0.802,
+          "cls": "2_newline_start_space",
+          "ctx": "。\n我給妳聽了。",
+          "tgt": "\n",
+          "top_att_dist": 6,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.45,
+          "delta_no_shift": 0.091,
+          "dla_tgt": 0.126
+        },
+        {
+          "delta_mean": 0.771,
+          "cls": "2_newline_start_space",
+          "ctx": "。~月兒。\n來，",
+          "tgt": "\n",
+          "top_att_dist": 2,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.327,
+          "delta_no_shift": -0.434,
+          "dla_tgt": 0.043
+        },
+        {
+          "delta_mean": 0.754,
+          "cls": "2_newline_start_space",
+          "ctx": "你嗎？\n你說嘛。",
+          "tgt": "\n",
+          "top_att_dist": 4,
+          "att_tok": "\n",
+          "att_prev_tok": "？",
+          "att_w": 0.334,
+          "delta_no_shift": -0.061,
+          "dla_tgt": 0.111
+        },
+        {
+          "delta_mean": 0.753,
+          "cls": "1_punctuation",
+          "ctx": "。你。我也。我的",
+          "tgt": "。",
+          "top_att_dist": 1,
+          "att_tok": "我",
+          "att_prev_tok": "。",
+          "att_w": 0.177,
+          "delta_no_shift": 0.079,
+          "dla_tgt": 0.14
+        },
+        {
+          "delta_mean": 0.749,
+          "cls": "8_mid_clause_nonrep",
+          "ctx": "來了。愛你。來年",
+          "tgt": "夢",
+          "top_att_dist": 1,
+          "att_tok": "來",
+          "att_prev_tok": "。",
+          "att_w": 0.298,
+          "delta_no_shift": 1.264,
+          "dla_tgt": 0.084
+        },
+        {
+          "delta_mean": 0.731,
+          "cls": "2_newline_start_space",
+          "ctx": "聽了。\n微盈盈。",
+          "tgt": "\n",
+          "top_att_dist": 4,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.269,
+          "delta_no_shift": 0.131,
+          "dla_tgt": 0.13
+        },
+        {
+          "delta_mean": 0.706,
+          "cls": "1_punctuation",
+          "ctx": "聽我。聽我。~我",
+          "tgt": "。",
+          "top_att_dist": 2,
+          "att_tok": "。",
+          "att_prev_tok": "我",
+          "att_w": 0.145,
+          "delta_no_shift": 0.238,
+          "dla_tgt": 0.198
+        },
+        {
+          "delta_mean": 0.694,
+          "cls": "2_newline_start_space",
+          "ctx": "日歌。\n還唱我，",
+          "tgt": "\n",
+          "top_att_dist": 4,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.139,
+          "delta_no_shift": -0.245,
+          "dla_tgt": 0.117
+        }
+      ],
+      "top15_most_hurt_positions": [
+        {
+          "delta_mean": -1.301,
+          "cls": "6_clause_opening_nonrep",
+          "ctx": "。\n聲。\n月影。",
+          "tgt": "愛",
+          "top_att_dist": 3,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.23,
+          "delta_no_shift": -0.42,
+          "dla_tgt": -0.1
+        },
+        {
+          "delta_mean": -1.138,
+          "cls": "7_clause_ending_nonrep",
+          "ctx": "清。又清。又清夢",
+          "tgt": "見",
+          "top_att_dist": 1,
+          "att_tok": "清",
+          "att_prev_tok": "又",
+          "att_w": 0.179,
+          "delta_no_shift": -0.05,
+          "dla_tgt": -0.111
+        },
+        {
+          "delta_mean": -1.136,
+          "cls": "6_clause_opening_nonrep",
+          "ctx": "月。\n每月不會。",
+          "tgt": "還",
+          "top_att_dist": 5,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.212,
+          "delta_no_shift": -0.12,
+          "dla_tgt": -0.071
+        },
+        {
+          "delta_mean": -1.066,
+          "cls": "4_bigram_induction_repeat",
+          "ctx": "人忘。\n還給我。",
+          "tgt": "我",
+          "top_att_dist": 4,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.244,
+          "delta_no_shift": -0.04,
+          "dla_tgt": -0.056
+        },
+        {
+          "delta_mean": -1.046,
+          "cls": "6_clause_opening_nonrep",
+          "ctx": "\n來月兒。\n歌。",
+          "tgt": "人",
+          "top_att_dist": 2,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.352,
+          "delta_no_shift": -0.471,
+          "dla_tgt": -0.04
+        },
+        {
+          "delta_mean": -0.956,
+          "cls": "1_punctuation",
+          "ctx": "二二二二二二二二",
+          "tgt": "。",
+          "top_att_dist": 1,
+          "att_tok": "二",
+          "att_prev_tok": "二",
+          "att_w": 0.144,
+          "delta_no_shift": 0.06,
+          "dla_tgt": -0.23
+        },
+        {
+          "delta_mean": -0.931,
+          "cls": "7_clause_ending_nonrep",
+          "ctx": "愛我嗎？愛我。我",
+          "tgt": "至",
+          "top_att_dist": 3,
+          "att_tok": "愛",
+          "att_prev_tok": "？",
+          "att_w": 0.188,
+          "delta_no_shift": 0.19,
+          "dla_tgt": -0.08
+        },
+        {
+          "delta_mean": -0.866,
+          "cls": "6_clause_opening_nonrep",
+          "ctx": "~七月。 盈盈。",
+          "tgt": "愛",
+          "top_att_dist": 3,
+          "att_tok": " ",
+          "att_prev_tok": "。",
+          "att_w": 0.511,
+          "delta_no_shift": -0.156,
+          "dla_tgt": -0.124
+        },
+        {
+          "delta_mean": -0.846,
+          "cls": "6_clause_opening_nonrep",
+          "ctx": "來時。\n你也來。",
+          "tgt": "還",
+          "top_att_dist": 9,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.2,
+          "delta_no_shift": 0.186,
+          "dla_tgt": -0.066
+        },
+        {
+          "delta_mean": -0.808,
+          "cls": "5_other_content_repeat_d>=2",
+          "ctx": "愛也。\n讓我來。",
+          "tgt": "我",
+          "top_att_dist": 15,
+          "att_tok": "\n",
+          "att_prev_tok": "。",
+          "att_w": 0.331,
+          "delta_no_shift": 0.023,
+          "dla_tgt": -0.088
+        },
+        {
+          "delta_mean": -0.79,
+          "cls": "2_newline_start_space",
+          "ctx": "愛你。今年明月。",
+          "tgt": " ",
+          "top_att_dist": 21,
+          "att_tok": "還",
+          "att_prev_tok": "~",
+          "att_w": 0.237,
+          "delta_no_shift": -1.418,
+          "dla_tgt": -0.1
+        },
+        {
+          "delta_mean": -0.767,
+          "cls": "1_punctuation",
+          "ctx": "。~你也喜歡也喜",
+          "tgt": "。",
+          "top_att_dist": 1,
+          "att_tok": "也",
+          "att_prev_tok": "歡",
+          "att_w": 0.186,
+          "delta_no_shift": 0.081,
+          "dla_tgt": -0.157
+        },
+        {
+          "delta_mean": -0.756,
+          "cls": "1_punctuation",
+          "ctx": "一年一年一年一年",
+          "tgt": "。",
+          "top_att_dist": 1,
+          "att_tok": "一",
+          "att_prev_tok": "年",
+          "att_w": 0.128,
+          "delta_no_shift": -0.581,
+          "dla_tgt": -0.133
+        },
+        {
+          "delta_mean": -0.73,
+          "cls": "5_other_content_repeat_d>=2",
+          "ctx": "聲聲。 是愛你。",
+          "tgt": "我",
+          "top_att_dist": 4,
+          "att_tok": " ",
+          "att_prev_tok": "。",
+          "att_w": 0.508,
+          "delta_no_shift": 0.111,
+          "dla_tgt": -0.064
+        },
+        {
+          "delta_mean": -0.727,
+          "cls": "7_clause_ending_nonrep",
+          "ctx": "的。~很多年。月",
+          "tgt": "兒",
+          "top_att_dist": 1,
+          "att_tok": "。",
+          "att_prev_tok": "年",
+          "att_w": 0.166,
+          "delta_no_shift": 0.229,
+          "dla_tgt": -0.125
+        }
+      ]
+    },
+    "classical_200": {
+      "stratified_ablations": {
+        "0_ALL_VALID": {
+          "n": 5832,
+          "delta_pos_mean": 0.0004,
+          "delta_zero": 0.0469,
+          "delta_no_shift": 0.0431,
+          "delta_zero_prev_half": 0.0068,
+          "delta_zero_curr_half": -0.0001,
+          "mean_direct_logit_contrib": -0.0162
+        },
+        "1_punctuation": {
+          "n": 1248,
+          "delta_pos_mean": -0.0636,
+          "delta_zero": -0.2455,
+          "delta_no_shift": -0.0482,
+          "delta_zero_prev_half": -0.0039,
+          "delta_zero_curr_half": 0.025,
+          "mean_direct_logit_contrib": -0.0893
+        },
+        "3_adjacent_repeat_d1": {
+          "n": 37,
+          "delta_pos_mean": 0.0239,
+          "delta_zero": -0.162,
+          "delta_no_shift": 0.0435,
+          "delta_zero_prev_half": -0.0088,
+          "delta_zero_curr_half": -0.0098,
+          "mean_direct_logit_contrib": 0.0079
+        },
+        "4_bigram_induction_repeat": {
+          "n": 85,
+          "delta_pos_mean": 0.0612,
+          "delta_zero": -0.1467,
+          "delta_no_shift": -0.0094,
+          "delta_zero_prev_half": -0.0,
+          "delta_zero_curr_half": 0.0144,
+          "mean_direct_logit_contrib": -0.0138
+        },
+        "5_other_content_repeat_d>=2": {
+          "n": 266,
+          "delta_pos_mean": 0.0569,
+          "delta_zero": -0.0273,
+          "delta_no_shift": 0.0445,
+          "delta_zero_prev_half": 0.0126,
+          "delta_zero_curr_half": 0.0066,
+          "mean_direct_logit_contrib": -0.0032
+        },
+        "6_clause_opening_nonrep": {
+          "n": 751,
+          "delta_pos_mean": 0.0242,
+          "delta_zero": 0.1009,
+          "delta_no_shift": 0.2615,
+          "delta_zero_prev_half": 0.0463,
+          "delta_zero_curr_half": -0.0011,
+          "mean_direct_logit_contrib": 0.0064
+        },
+        "7_clause_ending_nonrep": {
+          "n": 577,
+          "delta_pos_mean": 0.0342,
+          "delta_zero": 0.2258,
+          "delta_no_shift": 0.0375,
+          "delta_zero_prev_half": -0.0001,
+          "delta_zero_curr_half": -0.0151,
+          "mean_direct_logit_contrib": 0.0037
+        },
+        "8_mid_clause_nonrep": {
+          "n": 2868,
+          "delta_pos_mean": 0.0079,
+          "delta_zero": 0.1393,
+          "delta_no_shift": 0.0282,
+          "delta_zero_prev_half": 0.0025,
+          "delta_zero_curr_half": -0.0086,
+          "mean_direct_logit_contrib": 0.004
+        }
+      },
+      "top_vocab_boosted_by_l1h1": [
+        {
+          "char": "至",
+          "mean_dla": 0.1108
+        },
+        {
+          "char": "水",
+          "mean_dla": 0.1086
+        },
+        {
+          "char": "雪",
+          "mean_dla": 0.1049
+        },
+        {
+          "char": "與",
+          "mean_dla": 0.0884
+        },
+        {
+          "char": "把",
+          "mean_dla": 0.088
+        },
+        {
+          "char": "於",
+          "mean_dla": 0.0856
+        },
+        {
+          "char": "共",
+          "mean_dla": 0.0785
+        },
+        {
+          "char": "將",
+          "mean_dla": 0.0771
+        },
+        {
+          "char": "從",
+          "mean_dla": 0.0768
+        },
+        {
+          "char": "懷",
+          "mean_dla": 0.0765
+        },
+        {
+          "char": "黃",
+          "mean_dla": 0.0757
+        },
+        {
+          "char": "所",
+          "mean_dla": 0.0741
+        }
+      ],
+      "top_vocab_suppressed_by_l1h1": [
+        {
+          "char": "兒",
+          "mean_dla": -0.1193
+        },
+        {
+          "char": "啦",
+          "mean_dla": -0.1167
+        },
+        {
+          "char": "妹",
+          "mean_dla": -0.115
+        },
+        {
+          "char": "嗎",
+          "mean_dla": -0.1123
+        },
+        {
+          "char": "童",
+          "mean_dla": -0.1121
+        },
+        {
+          "char": "呢",
+          "mean_dla": -0.1091
+        },
+        {
+          "char": "喚",
+          "mean_dla": -0.1064
+        },
+        {
+          "char": "娘",
+          "mean_dla": -0.1047
+        },
+        {
+          "char": "了",
+          "mean_dla": -0.1028
+        },
+        {
+          "char": "唱",
+          "mean_dla": -0.1017
+        },
+        {
+          "char": "呀",
+          "mean_dla": -0.0939
+        },
+        {
+          "char": "嘛",
+          "mean_dla": -0.0878
+        }
+      ]
+    }
+  },
+  "probe4_ood_self_repair": {
+    "classical_unk_geometry": {
+      "unk_rate_overall_han": 0.4656,
+      "unk_rate_at_d1_before_punct": 0.5441,
+      "unk_rate_mid_clause": 0.451,
+      "ext_eval_genres": {
+        "song_ci": 65,
+        "yuanqu": 66,
+        "tang": 56,
+        "huajianji": 13
+      },
+      "ext_ref_genres": {
+        "yuanqu": 57,
+        "song_ci": 84,
+        "tang": 53,
+        "huajianji": 6
+      }
+    },
+    "exp4A_ref_cross_check": {
+      "gen_eval_with_gen_ref": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.044,
+        "C_AV_punct": 0.2248,
+        "C_AV_nonpunct": -0.0016,
+        "C_A_punct": 0.244,
+        "C_A_all": 0.0481,
+        "auroc_clean": 0.9319,
+        "auroc_free": 0.907,
+        "auroc_clamped": 0.8847,
+        "auroc_lift": 0.0223,
+        "tp_punct_mass_shift_pp": 4.65,
+        "fp_punct_mass_shift_pp": 0.61,
+        "d1_clean_pct": 44.35,
+        "d1_free_pct": 53.74,
+        "d1_shift_pp": 9.39
+      },
+      "gen_eval_with_ext_ref": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.0159,
+        "C_AV_punct": 0.0145,
+        "C_AV_nonpunct": 0.0163,
+        "C_A_punct": 0.0369,
+        "C_A_all": 0.0271,
+        "auroc_clean": 0.9319,
+        "auroc_free": 0.9104,
+        "auroc_clamped": 0.8864,
+        "auroc_lift": 0.0241,
+        "tp_punct_mass_shift_pp": 0.24,
+        "fp_punct_mass_shift_pp": -1.72,
+        "d1_clean_pct": 44.35,
+        "d1_free_pct": 50.25,
+        "d1_shift_pp": 5.9
+      },
+      "ext_eval_with_ext_ref": {
+        "n_valid": 5475,
+        "n_punct": 1248,
+        "C_AV_all": -0.0029,
+        "C_AV_punct": 0.0351,
+        "C_AV_nonpunct": -0.0141,
+        "C_A_punct": 0.0619,
+        "C_A_all": 0.0084,
+        "auroc_clean": 0.8442,
+        "auroc_free": 0.8243,
+        "auroc_clamped": 0.8185,
+        "auroc_lift": 0.0058,
+        "tp_punct_mass_shift_pp": 0.61,
+        "fp_punct_mass_shift_pp": 0.1,
+        "d1_clean_pct": 49.56,
+        "d1_free_pct": 54.94,
+        "d1_shift_pp": 5.38
+      },
+      "ext_eval_with_gen_ref": {
+        "n_valid": 5475,
+        "n_punct": 1248,
+        "C_AV_all": 0.0183,
+        "C_AV_punct": 0.1558,
+        "C_AV_nonpunct": -0.0223,
+        "C_A_punct": 0.221,
+        "C_A_all": 0.0224,
+        "auroc_clean": 0.8442,
+        "auroc_free": 0.7773,
+        "auroc_clamped": 0.8105,
+        "auroc_lift": -0.0332,
+        "tp_punct_mass_shift_pp": 2.83,
+        "fp_punct_mass_shift_pp": 2.7,
+        "d1_clean_pct": 49.56,
+        "d1_free_pct": 60.1,
+        "d1_shift_pp": 10.53
+      }
+    },
+    "exp4B_zero_oov_real_human_poetry": {
+      "n_zero_oov_24char": 6,
+      "n_zero_oov_16char": 91,
+      "n_unique_parents_16char": 83,
+      "parent_disjoint_split": {
+        "n_ref_spans": 46,
+        "n_eval_spans": 45,
+        "shared_parents": 0
+      },
+      "zero_oov_16char_with_gen_ref": {
+        "n_valid": 1365,
+        "n_punct": 229,
+        "C_AV_all": 0.0161,
+        "C_AV_punct": 0.1475,
+        "C_AV_nonpunct": -0.0104,
+        "C_A_punct": 0.1917,
+        "C_A_all": 0.0084,
+        "auroc_clean": 0.8206,
+        "auroc_free": 0.7816,
+        "auroc_clamped": 0.7824,
+        "auroc_lift": -0.0009,
+        "tp_punct_mass_shift_pp": 3.03,
+        "fp_punct_mass_shift_pp": 1.49,
+        "d1_clean_pct": 52.11,
+        "d1_free_pct": 60.47,
+        "d1_shift_pp": 8.36
+      },
+      "zero_oov_16char_with_own_ref": {
+        "n_valid": 675,
+        "n_punct": 113,
+        "C_AV_all": 0.0208,
+        "C_AV_punct": 0.0834,
+        "C_AV_nonpunct": 0.0082,
+        "C_A_punct": 0.1005,
+        "C_A_all": 0.0139,
+        "auroc_clean": 0.8246,
+        "auroc_free": 0.8091,
+        "auroc_clamped": 0.795,
+        "auroc_lift": 0.0141,
+        "tp_punct_mass_shift_pp": 2.28,
+        "fp_punct_mass_shift_pp": 0.15,
+        "d1_clean_pct": 52.25,
+        "d1_free_pct": 58.62,
+        "d1_shift_pp": 6.37
+      },
+      "gen_16char_matched_control": {
+        "n_valid": 3000,
+        "n_punct": 606,
+        "C_AV_all": 0.0336,
+        "C_AV_punct": 0.1768,
+        "C_AV_nonpunct": -0.0027,
+        "C_A_punct": 0.1964,
+        "C_A_all": 0.035,
+        "auroc_clean": 0.9187,
+        "auroc_free": 0.8936,
+        "auroc_clamped": 0.8753,
+        "auroc_lift": 0.0184,
+        "tp_punct_mass_shift_pp": 3.51,
+        "fp_punct_mass_shift_pp": 0.57,
+        "d1_clean_pct": 46.95,
+        "d1_free_pct": 55.1,
+        "d1_shift_pp": 8.15
+      }
+    },
+    "exp4C_unk_placement_geometry": {
+      "uniform_40pct": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.0677,
+        "C_AV_punct": 0.2985,
+        "C_AV_nonpunct": 0.0094,
+        "C_A_punct": 0.291,
+        "C_A_all": 0.0624,
+        "auroc_clean": 0.8813,
+        "auroc_free": 0.8567,
+        "auroc_clamped": 0.8241,
+        "auroc_lift": 0.0326,
+        "tp_punct_mass_shift_pp": 5.25,
+        "fp_punct_mass_shift_pp": 1.38,
+        "d1_clean_pct": 42.18,
+        "d1_free_pct": 52.88,
+        "d1_shift_pp": 10.71
+      },
+      "pre_punct_only_40pct": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.0439,
+        "C_AV_punct": 0.2282,
+        "C_AV_nonpunct": -0.0026,
+        "C_A_punct": 0.2445,
+        "C_A_all": 0.0479,
+        "auroc_clean": 0.9103,
+        "auroc_free": 0.8975,
+        "auroc_clamped": 0.8789,
+        "auroc_lift": 0.0185,
+        "tp_punct_mass_shift_pp": 4.19,
+        "fp_punct_mass_shift_pp": 0.8,
+        "d1_clean_pct": 44.73,
+        "d1_free_pct": 54.03,
+        "d1_shift_pp": 9.3
+      },
+      "pre_punct_only_100pct": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.036,
+        "C_AV_punct": 0.1884,
+        "C_AV_nonpunct": -0.0026,
+        "C_A_punct": 0.173,
+        "C_A_all": 0.0332,
+        "auroc_clean": 0.8937,
+        "auroc_free": 0.9138,
+        "auroc_clamped": 0.9082,
+        "auroc_lift": 0.0055,
+        "tp_punct_mass_shift_pp": 3.97,
+        "fp_punct_mass_shift_pp": 1.04,
+        "d1_clean_pct": 45.56,
+        "d1_free_pct": 54.56,
+        "d1_shift_pp": 9.0
+      },
+      "mid_clause_only_40pct": {
+        "n_valid": 9200,
+        "n_punct": 1856,
+        "C_AV_all": 0.064,
+        "C_AV_punct": 0.2989,
+        "C_AV_nonpunct": 0.0046,
+        "C_A_punct": 0.2922,
+        "C_A_all": 0.0597,
+        "auroc_clean": 0.9076,
+        "auroc_free": 0.8983,
+        "auroc_clamped": 0.8662,
+        "auroc_lift": 0.032,
+        "tp_punct_mass_shift_pp": 5.97,
+        "fp_punct_mass_shift_pp": 1.19,
+        "d1_clean_pct": 41.5,
+        "d1_free_pct": 52.53,
+        "d1_shift_pp": 11.02
+      }
+    },
+    "exp4D_clause_meter_surgery_zero_oov": {
+      "n_eval_streams": 150,
+      "n_ref_streams": 300,
+      "eval_ref_overlap": 0,
+      "meter_2char_with_gen_ref": {
+        "n_valid": 6900,
+        "n_punct": 2250,
+        "C_AV_all": 0.1506,
+        "C_AV_punct": 0.3995,
+        "C_AV_nonpunct": 0.0301,
+        "C_A_punct": 0.2716,
+        "C_A_all": 0.1172,
+        "auroc_clean": 0.874,
+        "auroc_free": 0.8398,
+        "auroc_clamped": 0.7457,
+        "auroc_lift": 0.0941,
+        "tp_punct_mass_shift_pp": 7.04,
+        "fp_punct_mass_shift_pp": -2.07,
+        "d1_clean_pct": 42.84,
+        "d1_free_pct": 49.5,
+        "d1_shift_pp": 6.66
+      },
+      "meter_2char_with_phase_jittered_ref": {
+        "n_valid": 6900,
+        "n_punct": 2250,
+        "C_AV_all": 0.0806,
+        "C_AV_punct": 0.1872,
+        "C_AV_nonpunct": 0.029,
+        "C_A_punct": 0.1281,
+        "C_A_all": 0.0618,
+        "auroc_clean": 0.874,
+        "auroc_free": 0.857,
+        "auroc_clamped": 0.7974,
+        "auroc_lift": 0.0596,
+        "tp_punct_mass_shift_pp": 3.54,
+        "fp_punct_mass_shift_pp": -1.79,
+        "d1_clean_pct": 42.84,
+        "d1_free_pct": 46.69,
+        "d1_shift_pp": 3.85
+      },
+      "meter_2char_with_global_mean_ref": {
+        "n_valid": 6900,
+        "n_punct": 2250,
+        "C_AV_all": 0.1559,
+        "C_AV_punct": 0.4029,
+        "C_AV_nonpunct": 0.0363,
+        "C_A_punct": 0.3353,
+        "C_A_all": 0.135,
+        "auroc_clean": 0.874,
+        "auroc_free": 0.8414,
+        "auroc_clamped": 0.7399,
+        "auroc_lift": 0.1016,
+        "tp_punct_mass_shift_pp": 7.36,
+        "fp_punct_mass_shift_pp": -2.27,
+        "d1_clean_pct": 42.84,
+        "d1_free_pct": 50.34,
+        "d1_shift_pp": 7.51
+      },
+      "meter_2char_with_periodic_pos_mean_CONFOUNDED": {
+        "n_valid": 6900,
+        "n_punct": 2250,
+        "C_AV_all": 0.0221,
+        "C_AV_punct": 0.0632,
+        "C_AV_nonpunct": 0.0023,
+        "C_A_punct": 0.0613,
+        "C_A_all": 0.0208,
+        "auroc_clean": 0.874,
+        "auroc_free": 0.8768,
+        "auroc_clamped": 0.867,
+        "auroc_lift": 0.0098,
+        "tp_punct_mass_shift_pp": 1.09,
+        "fp_punct_mass_shift_pp": -0.11,
+        "d1_clean_pct": 42.84,
+        "d1_free_pct": 42.03,
+        "d1_shift_pp": -0.81
+      },
+      "meter_3char_with_gen_ref": {
+        "n_valid": 6900,
+        "n_punct": 1650,
+        "C_AV_all": 0.076,
+        "C_AV_punct": 0.3685,
+        "C_AV_nonpunct": -0.0159,
+        "C_A_punct": 0.3576,
+        "C_A_all": 0.081,
+        "auroc_clean": 0.7911,
+        "auroc_free": 0.7297,
+        "auroc_clamped": 0.6833,
+        "auroc_lift": 0.0464,
+        "tp_punct_mass_shift_pp": 6.12,
+        "fp_punct_mass_shift_pp": 1.17,
+        "d1_clean_pct": 44.31,
+        "d1_free_pct": 56.57,
+        "d1_shift_pp": 12.26
+      },
+      "meter_3char_with_phase_jittered_ref": {
+        "n_valid": 6900,
+        "n_punct": 1650,
+        "C_AV_all": 0.0977,
+        "C_AV_punct": 0.4249,
+        "C_AV_nonpunct": -0.0051,
+        "C_A_punct": 0.3837,
+        "C_A_all": 0.0981,
+        "auroc_clean": 0.7911,
+        "auroc_free": 0.7336,
+        "auroc_clamped": 0.6506,
+        "auroc_lift": 0.083,
+        "tp_punct_mass_shift_pp": 7.39,
+        "fp_punct_mass_shift_pp": 0.02,
+        "d1_clean_pct": 44.31,
+        "d1_free_pct": 53.8,
+        "d1_shift_pp": 9.49
+      },
+      "meter_3char_with_global_mean_ref": {
+        "n_valid": 6900,
+        "n_punct": 1650,
+        "C_AV_all": 0.0633,
+        "C_AV_punct": 0.3298,
+        "C_AV_nonpunct": -0.0205,
+        "C_A_punct": 0.335,
+        "C_A_all": 0.0766,
+        "auroc_clean": 0.7911,
+        "auroc_free": 0.7324,
+        "auroc_clamped": 0.6852,
+        "auroc_lift": 0.0472,
+        "tp_punct_mass_shift_pp": 5.95,
+        "fp_punct_mass_shift_pp": 0.96,
+        "d1_clean_pct": 44.31,
+        "d1_free_pct": 56.82,
+        "d1_shift_pp": 12.51
+      },
+      "meter_3char_with_periodic_pos_mean_CONFOUNDED": {
+        "n_valid": 6900,
+        "n_punct": 1650,
+        "C_AV_all": 0.0237,
+        "C_AV_punct": 0.0927,
+        "C_AV_nonpunct": 0.002,
+        "C_A_punct": 0.0483,
+        "C_A_all": 0.0092,
+        "auroc_clean": 0.7911,
+        "auroc_free": 0.7947,
+        "auroc_clamped": 0.7832,
+        "auroc_lift": 0.0115,
+        "tp_punct_mass_shift_pp": 1.49,
+        "fp_punct_mass_shift_pp": 0.21,
+        "d1_clean_pct": 44.31,
+        "d1_free_pct": 44.29,
+        "d1_shift_pp": -0.02
+      },
+      "meter_4char_with_gen_ref": {
+        "n_valid": 6900,
+        "n_punct": 1350,
+        "C_AV_all": 0.005,
+        "C_AV_punct": 0.0972,
+        "C_AV_nonpunct": -0.0174,
+        "C_A_punct": 0.1877,
+        "C_A_all": 0.0181,
+        "auroc_clean": 0.7645,
+        "auroc_free": 0.6847,
+        "auroc_clamped": 0.6996,
+        "auroc_lift": -0.0149,
+        "tp_punct_mass_shift_pp": 1.54,
+        "fp_punct_mass_shift_pp": 2.0,
+        "d1_clean_pct": 48.83,
+        "d1_free_pct": 60.68,
+        "d1_shift_pp": 11.86
+      },
+      "meter_4char_with_phase_jittered_ref": {
+        "n_valid": 6900,
+        "n_punct": 1350,
+        "C_AV_all": 0.0051,
+        "C_AV_punct": 0.1319,
+        "C_AV_nonpunct": -0.0258,
+        "C_A_punct": 0.1879,
+        "C_A_all": 0.0288,
+        "auroc_clean": 0.7645,
+        "auroc_free": 0.68,
+        "auroc_clamped": 0.6737,
+        "auroc_lift": 0.0064,
+        "tp_punct_mass_shift_pp": 2.48,
+        "fp_punct_mass_shift_pp": 1.54,
+        "d1_clean_pct": 48.83,
+        "d1_free_pct": 59.7,
+        "d1_shift_pp": 10.88
+      },
+      "meter_4char_with_global_mean_ref": {
+        "n_valid": 6900,
+        "n_punct": 1350,
+        "C_AV_all": -0.0023,
+        "C_AV_punct": 0.1055,
+        "C_AV_nonpunct": -0.0285,
+        "C_A_punct": 0.1562,
+        "C_A_all": 0.0175,
+        "auroc_clean": 0.7645,
+        "auroc_free": 0.6975,
+        "auroc_clamped": 0.7037,
+        "auroc_lift": -0.0062,
+        "tp_punct_mass_shift_pp": 1.99,
+        "fp_punct_mass_shift_pp": 1.81,
+        "d1_clean_pct": 48.83,
+        "d1_free_pct": 60.33,
+        "d1_shift_pp": 11.51
+      },
+      "meter_4char_with_periodic_pos_mean_CONFOUNDED": {
+        "n_valid": 6900,
+        "n_punct": 1350,
+        "C_AV_all": 0.0138,
+        "C_AV_punct": 0.0781,
+        "C_AV_nonpunct": -0.0019,
+        "C_A_punct": 0.0208,
+        "C_A_all": -0.0003,
+        "auroc_clean": 0.7645,
+        "auroc_free": 0.7699,
+        "auroc_clamped": 0.7637,
+        "auroc_lift": 0.0062,
+        "tp_punct_mass_shift_pp": 1.49,
+        "fp_punct_mass_shift_pp": 0.42,
+        "d1_clean_pct": 48.83,
+        "d1_free_pct": 49.29,
+        "d1_shift_pp": 0.46
+      },
+      "meter_5char_with_gen_ref": {
+        "n_valid": 6900,
+        "n_punct": 1050,
+        "C_AV_all": -0.0141,
+        "C_AV_punct": -0.0255,
+        "C_AV_nonpunct": -0.012,
+        "C_A_punct": 0.1111,
+        "C_A_all": -0.0123,
+        "auroc_clean": 0.7131,
+        "auroc_free": 0.6234,
+        "auroc_clamped": 0.662,
+        "auroc_lift": -0.0386,
+        "tp_punct_mass_shift_pp": -0.76,
+        "fp_punct_mass_shift_pp": 1.98,
+        "d1_clean_pct": 52.15,
+        "d1_free_pct": 62.73,
+        "d1_shift_pp": 10.58
+      },
+      "meter_5char_with_phase_jittered_ref": {
+        "n_valid": 6900,
+        "n_punct": 1050,
+        "C_AV_all": -0.0213,
+        "C_AV_punct": 0.0193,
+        "C_AV_nonpunct": -0.0286,
+        "C_A_punct": 0.0971,
+        "C_A_all": -0.0037,
+        "auroc_clean": 0.7131,
+        "auroc_free": 0.6319,
+        "auroc_clamped": 0.6499,
+        "auroc_lift": -0.018,
+        "tp_punct_mass_shift_pp": 0.16,
+        "fp_punct_mass_shift_pp": 1.81,
+        "d1_clean_pct": 52.15,
+        "d1_free_pct": 61.47,
+        "d1_shift_pp": 9.32
+      },
+      "meter_5char_with_global_mean_ref": {
+        "n_valid": 6900,
+        "n_punct": 1050,
+        "C_AV_all": -0.0184,
+        "C_AV_punct": 0.0428,
+        "C_AV_nonpunct": -0.0294,
+        "C_A_punct": 0.0843,
+        "C_A_all": -0.0067,
+        "auroc_clean": 0.7131,
+        "auroc_free": 0.6455,
+        "auroc_clamped": 0.6628,
+        "auroc_lift": -0.0173,
+        "tp_punct_mass_shift_pp": 0.52,
+        "fp_punct_mass_shift_pp": 1.91,
+        "d1_clean_pct": 52.15,
+        "d1_free_pct": 61.93,
+        "d1_shift_pp": 9.79
+      },
+      "meter_5char_with_periodic_pos_mean_CONFOUNDED": {
+        "n_valid": 6900,
+        "n_punct": 1050,
+        "C_AV_all": 0.01,
+        "C_AV_punct": 0.0857,
+        "C_AV_nonpunct": -0.0036,
+        "C_A_punct": 0.0121,
+        "C_A_all": 0.0,
+        "auroc_clean": 0.7131,
+        "auroc_free": 0.7139,
+        "auroc_clamped": 0.7057,
+        "auroc_lift": 0.0082,
+        "tp_punct_mass_shift_pp": 1.42,
+        "fp_punct_mass_shift_pp": 0.49,
+        "d1_clean_pct": 52.15,
+        "d1_free_pct": 52.82,
+        "d1_shift_pp": 0.67
+      },
+      "meter_7char_with_gen_ref": {
+        "n_valid": 6900,
+        "n_punct": 750,
+        "C_AV_all": 0.0001,
+        "C_AV_punct": -0.1167,
+        "C_AV_nonpunct": 0.0143,
+        "C_A_punct": 0.0492,
+        "C_A_all": -0.0211,
+        "auroc_clean": 0.6414,
+        "auroc_free": 0.564,
+        "auroc_clamped": 0.6079,
+        "auroc_lift": -0.0439,
+        "tp_punct_mass_shift_pp": -2.06,
+        "fp_punct_mass_shift_pp": 0.88,
+        "d1_clean_pct": 55.8,
+        "d1_free_pct": 64.28,
+        "d1_shift_pp": 8.48
+      },
+      "meter_7char_with_phase_jittered_ref": {
+        "n_valid": 6900,
+        "n_punct": 750,
+        "C_AV_all": -0.0152,
+        "C_AV_punct": -0.0071,
+        "C_AV_nonpunct": -0.0161,
+        "C_A_punct": 0.0363,
+        "C_A_all": -0.0118,
+        "auroc_clean": 0.6414,
+        "auroc_free": 0.592,
+        "auroc_clamped": 0.6098,
+        "auroc_lift": -0.0179,
+        "tp_punct_mass_shift_pp": -0.32,
+        "fp_punct_mass_shift_pp": 1.26,
+        "d1_clean_pct": 55.8,
+        "d1_free_pct": 62.65,
+        "d1_shift_pp": 6.85
+      },
+      "meter_7char_with_global_mean_ref": {
+        "n_valid": 6900,
+        "n_punct": 750,
+        "C_AV_all": -0.0161,
+        "C_AV_punct": 0.0114,
+        "C_AV_nonpunct": -0.0195,
+        "C_A_punct": 0.0348,
+        "C_A_all": -0.0111,
+        "auroc_clean": 0.6414,
+        "auroc_free": 0.5926,
+        "auroc_clamped": 0.6103,
+        "auroc_lift": -0.0177,
+        "tp_punct_mass_shift_pp": -0.05,
+        "fp_punct_mass_shift_pp": 1.43,
+        "d1_clean_pct": 55.8,
+        "d1_free_pct": 63.26,
+        "d1_shift_pp": 7.46
+      },
+      "meter_7char_with_periodic_pos_mean_CONFOUNDED": {
+        "n_valid": 6900,
+        "n_punct": 750,
+        "C_AV_all": 0.0026,
+        "C_AV_punct": 0.0895,
+        "C_AV_nonpunct": -0.008,
+        "C_A_punct": 0.011,
+        "C_A_all": -0.0005,
+        "auroc_clean": 0.6414,
+        "auroc_free": 0.6416,
+        "auroc_clamped": 0.637,
+        "auroc_lift": 0.0045,
+        "tp_punct_mass_shift_pp": 1.48,
+        "fp_punct_mass_shift_pp": 0.83,
+        "d1_clean_pct": 55.8,
+        "d1_free_pct": 57.19,
+        "d1_shift_pp": 1.39
+      }
+    },
+    "exp4E_repetition_stratification": {
+      "n_high_rep": 319,
+      "n_low_rep": 60,
+      "eval_ref_overlap": 0,
+      "high_rep_gen": {
+        "n_valid": 6900,
+        "n_punct": 1435,
+        "C_AV_all": 0.0468,
+        "C_AV_punct": 0.219,
+        "C_AV_nonpunct": 0.0015,
+        "C_A_punct": 0.2356,
+        "C_A_all": 0.0499,
+        "auroc_clean": 0.9319,
+        "auroc_free": 0.9072,
+        "auroc_clamped": 0.8806,
+        "auroc_lift": 0.0266,
+        "tp_punct_mass_shift_pp": 4.5,
+        "fp_punct_mass_shift_pp": 0.36,
+        "d1_clean_pct": 44.53,
+        "d1_free_pct": 53.85,
+        "d1_shift_pp": 9.33
+      },
+      "low_rep_gen": {
+        "n_valid": 2760,
+        "n_punct": 540,
+        "C_AV_all": 0.0382,
+        "C_AV_punct": 0.2459,
+        "C_AV_nonpunct": -0.0124,
+        "C_A_punct": 0.2745,
+        "C_A_all": 0.0434,
+        "auroc_clean": 0.9283,
+        "auroc_free": 0.9025,
+        "auroc_clamped": 0.8831,
+        "auroc_lift": 0.0194,
+        "tp_punct_mass_shift_pp": 4.46,
+        "fp_punct_mass_shift_pp": 1.05,
+        "d1_clean_pct": 42.86,
+        "d1_free_pct": 51.98,
+        "d1_shift_pp": 9.13
+      }
+    }
+  }
+}

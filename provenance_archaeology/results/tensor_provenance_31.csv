@@ -1,0 +1,32 @@
+name,shape,numel,bytes_f32,trainable,provenance_category,std,frobenius_norm,spectral_norm,stable_rank,effective_rank_entropy,rank_95_energy,origin_summary
+bias,128x384,49152,196608,False,frozen_corpus_statistic,1.336817,412.2911,412.2911,1.0,1.0,1,"Log smoothed integer corpus unigram counts (N_smooth=57,714, Laplace+1 -> 1,689 excerpts / 162.9 KB), tiled 128x."
+descriptors,128x384,49152,196608,False,frozen_constructed_linguistics,0.178336,39.5375,8.3541,22.4,76.42,84,"Exact 96-dim binary semantic ontology (L2=2.0) + 32-dim 2-decimal Mandarin phonology/tone/non-Han table (377-centered, L2=0.5), row-centered."
+input.meaning,128x128,16384,65536,True,learned_descriptor_projection,0.028822,3.6892,0.7465,24.42,70.56,74,Gradient-trained 128x128 linear map projecting frozen descriptors into/out of residual stream.
+input.word,128x384,49152,196608,True,learned_lexical_override,0.03299,7.3141,1.5474,22.34,82.91,96,Gradient-trained per-character 128x384 residual embedding/unembedding override.
+layers.0.first,128x128,16384,65536,True,learned_mlp,0.026521,3.3956,1.0079,11.35,67.09,74,Gradient-trained 128-neuron ReLU MLP weight matrix.
+layers.0.heads.0.k,128x128,16384,65536,True,learned_attention,0.029472,3.7724,0.9938,14.41,55.8,69,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.0.o,128x128,16384,65536,True,learned_attention,0.01331,1.7037,0.424,16.14,41.62,46,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.0.q,128x128,16384,65536,True,learned_attention,0.029424,3.7663,1.0347,13.25,54.61,70,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.0.v,128x128,16384,65536,True,learned_attention,0.021706,2.7784,0.525,28.01,70.8,74,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.1.k,128x128,16384,65536,True,learned_attention,0.027793,3.5575,1.033,11.86,56.31,70,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.1.o,128x128,16384,65536,True,learned_attention,0.013295,1.7018,0.5116,11.06,35.22,42,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.1.q,128x128,16384,65536,True,learned_attention,0.0279,3.5717,1.0917,10.7,55.15,70,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.heads.1.v,128x128,16384,65536,True,learned_attention,0.021589,2.7635,0.6006,21.17,65.57,72,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.0.second,128x128,16384,65536,True,learned_mlp,0.016742,2.143,0.6284,11.63,42.52,50,Gradient-trained 128-neuron ReLU MLP weight matrix.
+layers.1.first,128x128,16384,65536,True,learned_mlp,0.026057,3.337,1.3049,6.54,58.16,74,Gradient-trained 128-neuron ReLU MLP weight matrix.
+layers.1.heads.0.k,128x128,16384,65536,True,learned_attention,0.027184,3.4798,0.9734,12.78,58.04,72,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.0.o,128x128,16384,65536,True,learned_attention,0.011126,1.4242,0.4116,11.98,39.57,47,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.0.q,128x128,16384,65536,True,learned_attention,0.027235,3.4861,1.0736,10.54,53.87,70,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.0.v,128x128,16384,65536,True,learned_attention,0.019328,2.474,0.4838,26.15,70.21,73,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.1.k,128x128,16384,65536,True,learned_attention,0.024495,3.1353,0.9022,12.08,61.88,74,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.1.o,128x128,16384,65536,True,learned_attention,0.010526,1.3474,0.4163,10.47,36.02,47,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.1.q,128x128,16384,65536,True,learned_attention,0.024151,3.0914,0.9241,11.19,58.84,73,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.heads.1.v,128x128,16384,65536,True,learned_attention,0.018991,2.4309,0.5113,22.6,70.11,74,Gradient-trained split-key attention projection (Q/K/V/O).
+layers.1.second,128x128,16384,65536,True,learned_mlp,0.016104,2.0614,0.6053,11.6,41.63,51,Gradient-trained 128-neuron ReLU MLP weight matrix.
+output.meaning,128x128,16384,65536,True,learned_descriptor_projection,0.022179,2.8394,0.7126,15.88,50.13,54,Gradient-trained 128x128 linear map projecting frozen descriptors into/out of residual stream.
+output.word,128x384,49152,196608,True,learned_lexical_override,0.030348,6.7282,1.7554,14.69,56.25,68,Gradient-trained per-character 128x384 residual embedding/unembedding override.
+pointer.k,128x128,16384,65536,True,learned_copy_mechanism,0.040737,5.2144,1.2825,16.53,45.56,59,Gradient-trained split-key Q/K projection for joint-softmax context copying.
+pointer.q,128x128,16384,65536,True,learned_copy_mechanism,0.037356,4.782,1.2135,15.53,41.46,53,Gradient-trained split-key Q/K projection for joint-softmax context copying.
+position.0,128x128,16384,65536,False,frozen_architectural_constraint,49994.285549,9015542.1711,8117110.3009,1.23,2.41,5,Exact Toeplitz causal mask (-100000) + logarithmic distance decay with d=0->2 notch.
+position.1,128x128,16384,65536,False,frozen_architectural_constraint,49997.301297,9015542.1384,8116997.3506,1.23,2.41,5,Exact Toeplitz causal mask (-100000) + logarithmic distance decay with d=0->2 notch.
+position.2,128x128,16384,65536,False,frozen_architectural_constraint,49998.070143,9015542.1361,8116966.1414,1.23,2.41,5,Exact Toeplitz causal mask (-100000) + logarithmic distance decay with d=0->2 notch.

@@ -1,0 +1,58 @@
+{
+  "all_passed": true,
+  "n_tests": 9,
+  "elapsed_sec": 1.34,
+  "tests": {
+    "padding_invariance": {
+      "pass": true,
+      "max_err": 5.551115123125783e-16
+    },
+    "no_future_leakage": {
+      "pass": true,
+      "max_err": 0.0
+    },
+    "fresh_clean_caches_and_nonmutation": {
+      "pass": true,
+      "fresh_replay_err": 0.0,
+      "output_only_invariance_err": 0.0
+    },
+    "zero_vs_mean_tensor_placement": {
+      "pass": true
+    },
+    "clean_clamps_noop": {
+      "pass": true,
+      "max_err": 0.0,
+      "details": {
+        "clamp_L1H0_output": 0.0,
+        "clamp_L1H0_A": 0.0,
+        "clamp_L1H0_V": 0.0,
+        "clamp_L1H0_Q": 0.0,
+        "clamp_L1H0_K_raw": 0.0,
+        "clamp_L1H0_K_shifted": 0.0,
+        "freeze_all_rms": 0.0
+      }
+    },
+    "probability_mass_and_dcap": {
+      "pass": true,
+      "prob_mass_err": 2.220446049250313e-16,
+      "dcap_row_err": 1.1102230246251565e-16,
+      "dcap_cond_tv": 5.898059818321144e-17
+    },
+    "factorial_and_shapley_identity": {
+      "pass": true,
+      "max_shapley_eff_err": 3.552713678800501e-15,
+      "b4_did_diff": 6.0000000000060005e-05
+    },
+    "start_indexing_and_fixtures": {
+      "pass": true,
+      "n_probes": 42,
+      "n_han": 376,
+      "len_A": 51,
+      "len_B": 53
+    },
+    "unchanged_model_hashes": {
+      "pass": true,
+      "canonical_weights_f32_sha256": "f464f2c03915f512449d9179af74137cda1e453f8be42fa3fa276cd4dda1e699"
+    }
+  }
+}

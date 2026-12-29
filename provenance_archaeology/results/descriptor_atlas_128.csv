@@ -1,0 +1,132 @@
+dim,block,label,needs_linguist_review,n_primary_or_members,d_row_rms,w_in_col_norm,w_out_col_norm,in_eff_energy,out_eff_energy,delta_all_nll,delta_punct_nll,delta_line_final_nll,delta_other_content_nll,members_or_primary
+0,semantic_binary,"Punctuation, space & exclamative particles",False,9,0.22936,0.3499,0.2051,0.0803,0.047,0.08473,0.05922,0.03292,0.11001,"。~，
+？ 呀！啊"
+1,semantic_binary,Major clause/poem boundaries (~ 。 \n ？ ！),False,5,0.16032,0.352,0.1787,0.0564,0.0286,0.03647,0.01765,0.02594,0.04606,"。~
+？！"
+2,semantic_binary,1st-person pronouns (我 吾 自),False,3,0.08506,0.3824,0.1654,0.0325,0.0141,0.01139,0.00029,0.00518,0.01705,我吾自
+3,semantic_binary,2nd-person pronouns & honorifics (你 妳 君 汝),False,4,0.09633,0.3663,0.2392,0.0353,0.023,0.0129,-0.00432,0.03829,0.01021,你妳君汝
+4,semantic_binary,3rd-person / indefinite human pronouns (誰 人 她 他),False,4,0.0851,0.377,0.2478,0.0321,0.0211,0.0002,-6e-05,0.00098,3e-05,誰人她他
+5,semantic_binary,All personal pronouns & plural marker,False,11,0.15617,0.301,0.1664,0.047,0.026,0.01651,-0.00896,0.02624,0.02164,我你誰妳君們她汝吾自他
+6,semantic_binary,"Human roles, kinship & person nouns",False,10,0.14814,0.2821,0.22,0.0418,0.0326,0.00061,-0.0005,0.00307,0.00017,兒誰君人娘女姊童妹姐
+7,semantic_binary,Feminine & child/diminutive persons,False,9,0.143,0.3628,0.2945,0.0519,0.0421,0.00039,-0.00142,0.00546,-0.00068,兒妳她娘女姊童妹姐
+8,semantic_binary,"Youth, early stage & spring",False,9,0.13349,0.3236,0.283,0.0432,0.0378,0.00712,-0.00036,0.01354,0.00747,年兒春初青少小童妹
+9,semantic_binary,"Family, kinship, home & affection",False,10,0.14292,0.3162,0.2213,0.0452,0.0316,0.00238,0.00252,0.00443,0.00166,愛兒人同娘家親姊妹姐
+10,semantic_binary,"Love, beauty, warmth & emotional attachment",False,14,0.19011,0.32,0.2251,0.0608,0.0428,0.00229,0.00027,0.00114,0.00332,愛春心好思喜歡疼念親戀美情吻
+11,semantic_binary,"Active desire, fondness & loving verbs",False,9,0.1349,0.3244,0.2561,0.0438,0.0345,0.00286,0.00055,0.00462,0.00305,愛想要好喜歡疼親戀
+12,semantic_binary,"Past time, anteriority & old/former",False,11,0.17497,0.3323,0.2544,0.0581,0.0445,0.00183,-0.00273,0.00147,0.00343,還又昨過前已故曾舊先昔
+13,semantic_binary,"Future, anticipation, return & persistence",False,10,0.12803,0.3224,0.1702,0.0413,0.0218,0.00451,0.00218,0.00502,0.00511,來也還明等再願未後將
+14,semantic_binary,"Memory, longing, recognition & forgetting",False,11,0.1783,0.3412,0.2297,0.0608,0.0409,0.0033,0.00069,0.00443,0.00378,知見忘記想思念識尋憶懷
+15,semantic_binary,Macro time units (year/month/age/season),False,6,0.11106,0.2804,0.2083,0.0311,0.0231,0.00627,0.00084,0.01456,0.00533,年月歲昨世季
+16,semantic_binary,Four seasons & season noun,False,5,0.10098,0.3922,0.2545,0.0396,0.0257,-0.00023,-0.00152,6e-05,9e-05,春冬秋夏季
+17,semantic_binary,"General temporal nouns (seasons, days, eras)",False,19,0.21172,0.3151,0.251,0.0667,0.0532,0.00848,-0.00862,0.02463,0.00878,年月時歲春今日昨天夜冬前秋世朝夏夕宵季
+18,semantic_binary,Temporal reference points & time adverbs,False,16,0.20352,0.3533,0.2866,0.0719,0.0583,0.00356,-0.00527,0.00916,0.0046,明今候日昨初早晚前間後當才方終昔
+19,semantic_binary,"Daytime, morning, sun & today",False,8,0.1593,0.3507,0.263,0.0559,0.0419,0.00103,-0.00122,0.00267,0.00122,明今日昨早天朝午
+20,semantic_binary,"Night, evening, moon & shadow",False,6,0.1356,0.3141,0.2867,0.0426,0.0389,0.00366,0.00101,0.01145,0.00198,月晚影夜夕宵
+21,semantic_binary,"Duration, lateness, aging & eternity",False,9,0.1996,0.3492,0.2629,0.0697,0.0525,0.00193,-0.00269,0.00214,0.00336,昨晚長久後遲老永慢
+22,semantic_binary,"Cognition, knowledge, learning & belief",False,11,0.14944,0.2996,0.3008,0.0448,0.0449,0.00725,0.00031,0.01614,0.00661,得知見記想道識信能學覺
+23,semantic_binary,"Audition, sound, calling & perception",False,11,0.16061,0.3188,0.2085,0.0512,0.0335,0.00208,-0.00247,0.01001,0.00097,聽聲見問音喚聞耳叫響覺
+24,semantic_binary,"Dialogue, inquiry, response & knowing",False,10,0.13102,0.3513,0.1896,0.046,0.0248,0.00381,0.00535,0.00946,0.00145,聲知問說想道答喚聞信
+25,semantic_binary,"Speech acts, telling, calling & singing",False,14,0.20763,0.3059,0.2578,0.0635,0.0535,0.00294,0.00123,0.00465,0.00294,唱問說道答喚念叫言告訴話呼喊
+26,semantic_binary,"Music, song, poetry & musical instruments",False,13,0.20668,0.3397,0.2323,0.0702,0.048,0.00403,-0.00482,0.01749,0.00252,唱聲歌音喚樂聞曲詩戲響弦琴
+27,semantic_binary,Vocalization & calling out,False,8,0.14224,0.3357,0.2552,0.0478,0.0363,0.00329,-0.00152,0.01156,0.00215,唱歌說喚聞叫呼喊
+28,semantic_binary,"Writing, names, characters, letters & poetry",False,13,0.19427,0.3646,0.3046,0.0708,0.0592,0.00907,-0.00553,0.02738,0.00784,記名字寫念句信詩頁言話紙漢
+29,semantic_binary,"Vision, gazing, illumination & meeting",False,7,0.14454,0.3094,0.2899,0.0447,0.0419,0.00205,0.00197,0.00247,0.00195,見看識望照逢眼
+30,semantic_binary,"Garments, silk, embroidery & wearing",False,7,0.18103,0.2828,0.2933,0.0512,0.0531,0.00092,-0.0026,0.00302,0.00137,青衣絲穿戴袖繡
+31,semantic_binary,"Body parts, tears, soul & physical sensation",False,11,0.19355,0.3055,0.2999,0.0591,0.058,0.00095,-0.00265,0.0025,0.00162,心疼手身耳頭髮淚眼魂面
+32,semantic_binary,"Blossoms, petals, flora & springtime imagery",False,13,0.2222,0.2992,0.2475,0.0665,0.055,0.00337,-0.00792,0.00889,0.00525,花春枝落梨葉紅朵依荷桃香蝶
+33,semantic_binary,"Trees, branches, leaves, grass & wood",False,7,0.16876,0.3121,0.2244,0.0527,0.0379,0.00193,-0.00416,0.00556,0.00272,枝梨葉桃樹木草
+34,semantic_binary,"Winter, cold, snow, frost & white",False,7,0.13944,0.3367,0.2743,0.0469,0.0383,0.00086,-0.00229,0.00523,0.00046,白冬秋雪霜冷寒
+35,semantic_binary,"Water, river, tide, boat & bridge",False,7,0.17035,0.3586,0.2943,0.0611,0.0501,0.00057,-0.00088,0.00038,0.0011,夜水流舟潮橋江
+36,semantic_binary,"Precipitation, falling drops, dust & tears",False,7,0.14365,0.3572,0.3046,0.0513,0.0438,0.00194,-0.00085,0.00379,0.00224,落雨水雪滴塵淚
+37,semantic_binary,"Wind, air, clouds, smoke & light motion",False,8,0.18772,0.3083,0.2791,0.0579,0.0524,0.00254,-0.00218,0.00707,0.00259,風輕雨雪雲吹飛煙
+38,semantic_binary,"Sky, stars, moon, Milky Way (漢) & celestial light",False,8,0.13834,0.3157,0.2236,0.0437,0.0309,0.00093,-0.00175,0.00539,0.00034,月青天光雲星空漢
+39,semantic_binary,"Light sources, fire, lamps, stars & fireflies",False,13,0.22886,0.2877,0.3383,0.0658,0.0774,0.00313,-0.00507,0.01648,0.00144,月明日白光星亮螢燈照珠盞火
+40,semantic_binary,"Colors, metals, jade & chromatic qualities",False,10,0.18909,0.3175,0.2888,0.06,0.0546,0.00125,-0.00456,0.00533,0.00182,青玉梨白紅金色華藍黃
+41,semantic_binary,"Earth, world, mountains, roads & wide space",False,10,0.17627,0.2962,0.3029,0.0522,0.0534,0.00148,-0.00142,0.00386,0.00164,人天間世山塵方路江地
+42,semantic_binary,"Dream, sleep, waking, spirit & night thought",False,9,0.15068,0.3214,0.2591,0.0484,0.039,0.00095,-0.00238,0.00241,0.00156,夢見想夜願思醒睡魂
+43,semantic_binary,"Home, threshold, window, door & returning inside",False,10,0.18244,0.3325,0.278,0.0607,0.0507,0.00254,-0.00122,0.00454,0.00311,還裏歸裡家窗樹路門住
+44,semantic_binary,"Warmth, joy, wine, laughter, fire + 債/幸 [REVIEW]",True,11,0.19997,0.3423,0.3523,0.0685,0.0704,0.00104,-0.00188,0.0012,0.00194,暖樂喜歡酒杯醉笑火債幸
+45,semantic_binary,"Sorrow, parting, falling, tears & shattering",False,8,0.1408,0.3108,0.2945,0.0438,0.0415,0.00082,-0.00034,0.00086,0.00119,落秋疼離別淚碎逢
+46,semantic_binary,"Artifacts, crafted objects & poetic possessions",True,19,0.24007,0.2985,0.2853,0.0717,0.0685,0.00561,0.00208,0.02187,0.00144,歌字衣影酒金絲舟杯髮曲燈詩鈴珠價橋琴紙
+47,semantic_binary,Core descriptive adjectives & qualities,False,20,0.27118,0.2682,0.291,0.0727,0.0789,0.00074,-0.00536,0.00312,0.00196,輕好多真暖長遠新小深冷寒美老清華直慢重幸
+48,semantic_binary,High-cadence / pre-punctuation poetic motif cluster [REVIEW],True,22,0.22383,0.3356,0.2242,0.0751,0.0502,0.01487,0.03304,0.0297,0.00409,來月花聲歌忘名候衣答音枝點盈雨暖梨白星返藍橋
+49,semantic_binary,"Transfer, giving, exchange & transitive actions",False,16,0.25031,0.3279,0.2558,0.0821,0.064,-0.00018,0.00215,-0.00188,-0.00039,還給喚買寫謝賣穿教寄告搬帶把換吻
+50,semantic_binary,"Waiting, longing, wishing, hoping & fearing",False,13,0.21161,0.3292,0.2606,0.0697,0.0551,0.00237,-0.00084,0.00582,0.0023,得候想要等願念望待欲許期怕
+51,semantic_binary,"Togetherness, pairing, mutuality & separation",False,12,0.19023,0.351,0.1775,0.0668,0.0338,0.00043,-0.00496,0.0004,0.00219,也相與同兩親別共依和皆雙
+52,semantic_binary,"Arrival, departure, waiting & reunion",False,10,0.12847,0.3369,0.2093,0.0433,0.0269,0.0042,-0.00221,0.01495,0.00277,來見去等歸到再後別逢
+53,semantic_binary,Directed interpersonal & motion actions,False,22,0.21925,0.3096,0.2012,0.0679,0.0441,0.00475,-0.00627,0.01092,0.00633,來聽問給候去等回到喚聞留看望走尋隨待叫返依行
+54,semantic_binary,Spatial trajectory & movement verbs,False,20,0.26753,0.2909,0.2236,0.0778,0.0598,0.00713,-0.0061,0.02257,0.00639,來還去過歸回到上落起留離走返飛出入至行搬
+55,semantic_binary,"Remaining, enduring, keeping & residing",False,9,0.13519,0.3354,0.2629,0.0453,0.0355,0.00352,-0.00173,0.00907,0.00342,還在有記等願留餘住
+56,semantic_binary,"Change-of-state, growth, opening & completion",False,7,0.15671,0.3227,0.2338,0.0506,0.0366,0.00359,-0.01339,0.02467,0.00223,了生開長起成學
+57,semantic_binary,"Value, commerce, repayment, surplus & debt (買賣價債)",False,9,0.18036,0.2932,0.2226,0.0529,0.0401,-0.00036,0.00038,-0.00075,-0.00048,還買金餘賣夠價換債
+58,semantic_binary,Numerals & quantitative determiners,False,17,0.33754,0.3549,0.2648,0.1198,0.0894,0.03806,0.00141,0.04962,0.04625,一千多每十幾兩萬少三次二百七四半雙
+59,semantic_binary,"Classifiers, measure words & countable units",False,23,0.33924,0.2668,0.2908,0.0905,0.0986,0.01612,-0.00181,0.0378,0.01489,年月聲時歲日人天點夜個朵句次里片寸滴分刻輪遍盞
+60,semantic_binary,"Smallness, lightness, partiality & emptiness",False,8,0.16079,0.3133,0.2562,0.0504,0.0412,0.00098,-0.00334,0.0023,0.00196,早輕點空少小微半
+61,semantic_binary,"Fullness, excess, exhaustion & sufficiency",False,9,0.18283,0.2913,0.2866,0.0533,0.0524,0.0009,-0.00394,0.0035,0.00162,多盈盡空餘太滿完夠
+62,semantic_binary,Universal quantifiers & totality,False,10,0.20186,0.3234,0.2417,0.0653,0.0488,0.00268,-0.00031,0.00241,0.00375,都每亦同萬盡總所共皆
+63,semantic_binary,Nominal/adverbial suffixes & expressive particles,False,14,0.24244,0.3539,0.252,0.0858,0.0611,0.01539,-0.00076,0.02453,0.01768,的也兒呀麼們啊樣啦然者子地兮
+64,semantic_binary,"Core structural, copula & grammatical function words",False,11,0.18236,0.3448,0.1999,0.0629,0.0365,0.00796,-0.02811,0.01533,0.01733,的是在得有可之為以而地
+65,semantic_binary,Conjunctions & additive coordinators,False,7,0.16389,0.3278,0.2501,0.0537,0.041,0.00328,0.00022,0.00355,0.00418,也亦與同及而和
+66,semantic_binary,Human/pronominal subjects & collective plurals,False,9,0.14419,0.3252,0.1355,0.0469,0.0195,0.01348,-0.02765,0.02809,0.02212,我你妳人都們她他皆
+67,semantic_binary,"Aspectual, temporal & modal adverbs",False,23,0.25476,0.3301,0.188,0.0841,0.0479,0.00792,-0.00262,0.00348,0.01281,也還不又都再就真未已曾久更後只猶別依甚才將復先
+68,semantic_binary,"Repetition, recurrence & continuation (也還又再重)",False,11,0.15932,0.364,0.2052,0.058,0.0327,0.00364,-0.00471,0.00603,0.00559,也還又回亦再更猶依復重
+69,semantic_binary,Sentence-final & aspectual discourse particles,False,14,0.2547,0.3639,0.2615,0.0927,0.0666,0.0205,0.00431,0.08343,0.00519,的了嗎呀麼道呢啊著吧啦者嘛兮
+70,semantic_binary,Modal & causative auxiliaries,False,8,0.18897,0.3409,0.2711,0.0644,0.0512,0.00432,0.00177,0.00381,0.00531,得要會可願能讓敢
+71,semantic_binary,"Negation, absence & prohibition",False,7,0.15744,0.3506,0.2611,0.0552,0.0411,0.00123,-0.00117,-0.00122,0.00281,不忘沒未無空別
+72,semantic_binary,Degree & intensifier adverbs,False,11,0.23394,0.3595,0.2355,0.0841,0.0551,0.00182,0.00721,0.00098,0.00033,好多真更很最總深太越甚
+73,semantic_binary,Interrogatives & question particles,False,12,0.24308,0.3457,0.2418,0.084,0.0588,0.00642,0.00609,0.02011,0.00204,嗎誰麼何呢可為幾哪怎甚什
+74,semantic_binary,"Demonstratives, deictics & ordinals",False,7,0.18725,0.3901,0.2732,0.073,0.0512,0.00154,0.00257,0.00146,0.00123,今昨這那此第哪
+75,semantic_binary,Resultative & directional verb complements,False,16,0.20166,0.3231,0.2347,0.0652,0.0473,0.0095,-0.01121,0.04022,0.00622,來了還在得去好過到著起下後成完住
+76,semantic_binary,Spatial locatives & positional nouns,False,16,0.2519,0.3344,0.3228,0.0842,0.0813,0.01035,-0.00356,0.01254,0.01417,時裏這那上前間中裡下後處頭里邊面
+77,semantic_binary,"Similatives, comparison & copula (是如像似若猶)",False,8,0.20953,0.3821,0.2252,0.0801,0.0472,0.00535,-0.00047,0.00697,0.00671,是如為同像若似猶
+78,semantic_binary,"Prepositions, coverbs & relational markers",False,17,0.25331,0.3232,0.2782,0.0819,0.0705,0.0055,0.00533,0.00915,0.00436,在給去為與同以從隨當自於依將至和把
+79,semantic_binary,Broad transitive & mental/affective verbs (n=48),False,48,0.32601,0.3173,0.1912,0.1035,0.0623,0.00836,-0.00291,0.01338,0.0104,愛聽唱夢在得知見忘問記給候想等答喚為聞思寫喜留疼念看識親望尋隨別戀信待叫讓醉原謝憶許教戴告怕帶吻
+80,semantic_binary,"Broad intransitive, motion & event verbs (n=29)",False,29,0.27068,0.3039,0.2114,0.0823,0.0572,0.00604,-0.00597,0.02614,0.00338,愛來還唱忘生去開過歸回到落喚長寫走盡學醉返謝老笑醒完睡行逢
+81,semantic_binary,Clause-taking cognitive & communicative verbs (n=28),False,28,0.23325,0.3128,0.2117,0.073,0.0494,0.01729,-0.00074,0.02284,0.02136,愛聽唱夢是知見忘問記說給想要道答願聞寫念信學意叫讓教怕覺
+82,semantic_binary,"Expressive, creative & learning verbs (n=9)",False,9,0.15473,0.3397,0.2439,0.0526,0.0377,0.00167,0.00135,-0.00021,0.00238,唱想要寫喜念學做教
+83,semantic_binary,High-salience poetic/temporal frame tokens [REVIEW],True,25,0.2171,0.3176,0.2051,0.069,0.0445,0.00796,0.00343,0.01094,0.00847,愛年一月還夢是不春忘記明今昨初這那多雨再願冬秋夏昔
+84,semantic_binary,High-frequency colloquial/deictic frame words [REVIEW],True,20,0.23091,0.2734,0.1861,0.0631,0.043,0.00957,0.00997,0.01733,0.0069,我你的也在時有裏妳初好們她著間中裡原邊他
+85,semantic_binary,Classical / literary register words (之乎者也-style: 之兮汝吾侯),False,15,0.22104,0.301,0.2637,0.0665,0.0583,0.00396,-0.00472,0.00821,0.0054,也誰君今何亦之未無猶汝吾侯昔兮
+86,semantic_binary,Broad adverbial & clausal modifiers (n=35),False,35,0.30871,0.3131,0.1803,0.0967,0.0557,0.00683,-0.01205,0.00944,0.01215,愛來也還如不誰又去相晚亦再就願未已曾同更以只猶總別能待共自教才經重先終
+87,semantic_binary,"Acute melancholy: cold, old, lonely, painful tears (疼冷舊淚寂)",False,5,0.12213,0.2731,0.3139,0.0334,0.0383,-0.00023,-0.00123,0.00026,-7e-05,疼冷舊淚寂
+88,semantic_binary,Animate beings / persons + 貓 (cat) [REVIEW],True,14,0.18967,0.2953,0.2103,0.056,0.0399,0.00103,-0.00218,0.00406,0.00109,兒誰君人她娘女吾姊子童妹姐貓
+89,semantic_binary,Domestic / household objects & spaces + 貓 (cat) [REVIEW],True,11,0.19076,0.2946,0.3111,0.0562,0.0594,0.00174,-0.00061,0.00318,0.00203,衣家信燈窗路橋話門紙貓
+90,semantic_binary,Abstract & poetic nouns (n=31),False,31,0.28514,0.3243,0.2013,0.0925,0.0574,0.0175,0.0045,0.02201,0.02027,愛年月夢聲時歌歲名字生日心影音夜樂思句信意曲詩頁言價話情季魂債
+91,semantic_binary,"Concrete, tangible & natural-object nouns (n=34)",False,34,0.33558,0.2433,0.2722,0.0816,0.0913,0.00387,-0.01047,0.01668,0.00436,花衣枝玉光手酒雲身空耳金絲舟頭杯髮燈蝶淚潮鈴樹弦珠煙木袖江地眼草琴面
+92,semantic_binary,"Natural phenomena, weather & seasons (n=21)",False,21,0.23038,0.3458,0.2263,0.0797,0.0521,0.00423,-0.0035,0.00885,0.00524,月花春日風青天雨冬秋水光雪紅雲星霜山夏塵江
+93,semantic_binary,Broad attributive adjectives & modifiers (n=37),False,37,0.32758,0.2652,0.2517,0.0869,0.0825,0.00299,-0.01548,0.01391,0.00544,明今昨初早輕青好晚多玉暖梨長白遠故紅新少金小深餘冷微寒滿老清舊香華藍寂碎黃
+94,semantic_binary,Core EIM-1 lyric/identity constellation (我你愛月花夢兒歌春妳) [REVIEW],True,10,0.12578,0.3069,0.1736,0.0386,0.0218,0.017,-0.00753,0.03782,0.0182,我你愛月花夢兒歌春妳
+95,semantic_binary,Parting vs. staying (去歸留離別),False,5,0.10057,0.2956,0.2525,0.0297,0.0254,0.00056,-0.0016,0.00115,0.00107,去歸留離別
+96,rhyme_final,Rhyme final: -a / -ia / -ua,False,21,0.0997,0.4143,0.3154,0.0413,0.0314,-0.00197,-0.00764,0.00314,-0.00179,花嗎呀答那她啊吧下家啦哪髮夏華他價嘛怕話把
+97,rhyme_final,Rhyme final: -e / -o / -uo (with 0.60 coupling to -er),False,28,0.12086,0.3241,0.1929,0.0392,0.0233,0.00245,-0.00524,0.0073,0.00338,我的了得歌說昨麼這何多過呢落可著個樂朵若所色做者荷和刻火
+98,rhyme_final,Rhyme final: -ie / -üe,False,15,0.09079,0.3151,0.1939,0.0286,0.0176,0.00233,-0.00437,0.00567,0.00342,也月夜葉寫雪別學越謝頁蝶覺皆姐
+99,rhyme_final,Rhyme final: -i (palatal/high front),False,32,0.12303,0.3007,0.2217,0.037,0.0273,0.00211,-0.00029,0.00714,0.00125,你一記裏妳衣亦梨起已裡幾喜以及離第意里憶依戲七滴寂寄期夕地季昔兮
+100,rhyme_final,Rhyme final: -i (apical/retroflex zi/ci/si/zhi/chi/shi/ri),False,25,0.12314,0.3472,0.2518,0.0428,0.031,0.00207,-0.00092,0.00606,0.00174,是知時字日枝之十思此只識似世絲次遲姊自詩子四至直紙
+101,rhyme_final,Rhyme final: -ü (yu/ju/qu/xu/nü/lü),False,11,0.09787,0.2906,0.2205,0.0284,0.0216,0.00045,-0.00114,0.00052,0.00094,去雨玉與女句餘於欲曲許
+102,rhyme_final,Rhyme final: -u,False,19,0.10016,0.3666,0.2752,0.0367,0.0276,0.00036,-0.00265,0.00099,0.00114,如不初故無汝吾處出入樹珠復路訴木住午呼
+103,rhyme_final,Rhyme final: -ai / -uai,False,17,0.09187,0.3326,0.2141,0.0306,0.0197,0.00152,-0.00489,0.01031,0.00073,愛來還在開再白買待百太賣才戴懷帶債
+104,rhyme_final,Rhyme final: -ei / -ui,False,23,0.11183,0.3236,0.2612,0.0362,0.0292,0.00027,-0.00205,0.00042,0.00098,歲誰給會歸回每沒未為水吹最隨杯醉飛微美淚碎睡妹
+105,rhyme_final,Rhyme final: -an / -uan,False,23,0.12068,0.3014,0.2513,0.0364,0.0303,0.00148,0.00403,0.00165,0.00059,晚喚暖歡看萬三山返然寒滿穿藍完慢搬半敢換喊盞漢
+106,rhyme_final,Rhyme final: -ian / -üan,False,21,0.10443,0.3335,0.2467,0.0348,0.0258,0.0027,0.00046,0.00563,0.00247,年見千天點願前間遠念戀原邊片言弦煙先遍眼面
+107,rhyme_final,Rhyme final: -en / -un,False,19,0.10356,0.3563,0.2291,0.0369,0.0237,0.00106,0.00141,0.00049,0.00113,春問人們真聞很身深怎寸甚塵什分門輪魂吻
+108,rhyme_final,Rhyme final: -in / -ün,False,12,0.09437,0.3283,0.2504,0.031,0.0236,0.001,0.00031,0.00317,0.00051,君今心音新親雲尋盡金信琴
+109,rhyme_final,Rhyme final: -ang / -iang / -uang,False,24,0.10845,0.3373,0.2585,0.0366,0.028,0.00098,0.00458,0.00037,1e-05,唱忘想相上長樣像光娘兩望亮當霜讓將香響窗方黃江雙
+110,rhyme_final,"Rhyme final: -eng (coupled 0.62 to -ing, 0.50 to -ong)",False,13,0.08826,0.3207,0.2372,0.0283,0.0209,7e-05,-0.00384,0.00198,0.00072,夢聲生風等曾更疼成能冷燈逢
+111,rhyme_final,Rhyme final: -ing (coupled 0.62 to -eng),False,16,0.08682,0.4036,0.2461,0.035,0.0214,0.00142,-0.00374,0.00309,0.00256,聽名明輕青影盈星螢清醒鈴經行情幸
+112,rhyme_final,Rhyme final: -ong / -iong (coupled 0.50 to -eng),False,12,0.07928,0.2894,0.2723,0.0229,0.0216,-0.00021,-0.0015,0.00115,-0.00023,冬中同紅從空總共永童重終
+113,rhyme_final,Rhyme final: -ao / -iao,False,20,0.10043,0.3123,0.2945,0.0314,0.0296,0.00163,0.00163,0.00326,0.0011,早要道好到少小叫朝老桃教笑照潮告宵橋草貓
+114,rhyme_final,Rhyme final: -ou / -iu,False,21,0.10637,0.325,0.2977,0.0346,0.0317,0.00026,-0.00216,0.00074,0.0009,有又候都就秋久留流後手猶酒走舟頭舊侯夠袖繡
+115,initial_medial,Initial place: Labial (+0.36 b/p/m/f) vs. Velar (-0.26 g/k/h),False,0,0.06214,0.3476,0.2716,0.0216,0.0169,0.00011,-0.00108,-0.00027,0.00062,
+116,initial_medial,Initial place: Coronal/Alveolar (+0.30),False,0,0.06672,0.293,0.3074,0.0195,0.0205,0.00133,-0.0015,0.00365,0.00149,
+117,initial_medial,Initial manner: Fricative / Affricate / Sibilant (+0.24),False,0,0.05291,0.2737,0.3076,0.0145,0.0163,0.00084,0.00012,0.00064,0.00115,
+118,initial_medial,Initial place: Retroflex (+0.24 zh/ch/sh/r),False,0,0.04034,0.3334,0.2561,0.0134,0.0103,0.00024,-0.00246,0.0008,0.00094,
+119,initial_medial,Initial manner: Nasal (+0.41 m/n) & Liquid (+0.26 l),False,0,0.05258,0.3649,0.2382,0.0192,0.0125,0.00028,-0.00302,0.0018,0.00087,
+120,initial_medial,Initial manner: Aspirated (+0.28 p/t/k/c/ch/q),False,0,0.0419,0.3499,0.2697,0.0147,0.0113,0.00019,-0.0007,0.00028,0.00044,
+121,initial_medial,Medial / Glide: Palatal -i- (+0.36),False,0,0.07704,0.2618,0.2048,0.0202,0.0158,0.00118,0.00162,0.00224,0.00068,
+122,initial_medial,Medial / Glide: Labiovelar -u- (+0.36),False,0,0.07185,0.3321,0.2339,0.0239,0.0168,0.00233,-0.00292,0.00216,0.00411,
+123,tone,"Tone feature: Píngshēng / Level tones (Tones 1 & 2, +0.32)",False,0,0.07061,0.3233,0.2709,0.0228,0.0191,0.00039,-0.00849,0.00427,0.00202,
+124,tone,"Tone feature: High-start pitch (Tones 1 & 4, +0.26)",False,0,0.05757,0.2625,0.2492,0.0151,0.0143,0.00165,0.00253,0.00057,0.00172,
+125,tone,Tone feature: Tone 1 & Tone 3 marker (+0.20; separates T1 from T2/T4),False,0,0.04394,0.3077,0.2512,0.0135,0.011,0.00124,0.00119,0.00048,0.00151,
+126,tone,"Tone feature: Neutral tone / qīngshēng (exact 12 particles, +1.00)",False,12,0.06009,0.3263,0.2741,0.0196,0.0165,0.0027,-0.01184,0.02088,0.00149,的了嗎呀麼們呢啊著吧啦嘛
+127,non_han,"Non-Han / punctuation / control token indicator (exact 8 tokens, +1.00)",False,8,0.06407,0.3077,0.1282,0.0197,0.0082,-0.00054,0.01292,-0.01094,-0.00152,"。＊~，
+？ ！"

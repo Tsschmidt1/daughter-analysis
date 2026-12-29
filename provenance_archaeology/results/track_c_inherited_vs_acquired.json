@@ -1,0 +1,3857 @@
+{
+  "rsa_all_384_spearman": {
+    "D_full": {
+      "D_full": 1.0,
+      "D_sem_0_95": 0.9073,
+      "D_phon_96_126": 0.3113,
+      "E_meaning": 0.4921,
+      "E_word": -0.0433,
+      "E_total": 0.3932,
+      "U_meaning": 0.4503,
+      "U_word": -0.0415,
+      "U_total": 0.3687
+    },
+    "D_sem_0_95": {
+      "D_full": 0.9073,
+      "D_sem_0_95": 1.0,
+      "D_phon_96_126": 0.0156,
+      "E_meaning": 0.4506,
+      "E_word": -0.0358,
+      "E_total": 0.3555,
+      "U_meaning": 0.4146,
+      "U_word": -0.034,
+      "U_total": 0.34
+    },
+    "D_phon_96_126": {
+      "D_full": 0.3113,
+      "D_sem_0_95": 0.0156,
+      "D_phon_96_126": 1.0,
+      "E_meaning": 0.1278,
+      "E_word": -0.0234,
+      "E_total": 0.0987,
+      "U_meaning": 0.1281,
+      "U_word": -0.0173,
+      "U_total": 0.096
+    },
+    "E_meaning": {
+      "D_full": 0.4921,
+      "D_sem_0_95": 0.4506,
+      "D_phon_96_126": 0.1278,
+      "E_meaning": 1.0,
+      "E_word": -0.0096,
+      "E_total": 0.8108,
+      "U_meaning": 0.4605,
+      "U_word": -0.022,
+      "U_total": 0.3792
+    },
+    "E_word": {
+      "D_full": -0.0433,
+      "D_sem_0_95": -0.0358,
+      "D_phon_96_126": -0.0234,
+      "E_meaning": -0.0096,
+      "E_word": 1.0,
+      "E_total": 0.2546,
+      "U_meaning": -0.0214,
+      "U_word": 0.0751,
+      "U_total": 0.0054
+    },
+    "E_total": {
+      "D_full": 0.3932,
+      "D_sem_0_95": 0.3555,
+      "D_phon_96_126": 0.0987,
+      "E_meaning": 0.8108,
+      "E_word": 0.2546,
+      "E_total": 1.0,
+      "U_meaning": 0.3839,
+      "U_word": -0.004,
+      "U_total": 0.358
+    },
+    "U_meaning": {
+      "D_full": 0.4503,
+      "D_sem_0_95": 0.4146,
+      "D_phon_96_126": 0.1281,
+      "E_meaning": 0.4605,
+      "E_word": -0.0214,
+      "E_total": 0.3839,
+      "U_meaning": 1.0,
+      "U_word": 0.0079,
+      "U_total": 0.8256
+    },
+    "U_word": {
+      "D_full": -0.0415,
+      "D_sem_0_95": -0.034,
+      "D_phon_96_126": -0.0173,
+      "E_meaning": -0.022,
+      "E_word": 0.0751,
+      "E_total": -0.004,
+      "U_meaning": 0.0079,
+      "U_word": 1.0,
+      "U_total": 0.2919
+    },
+    "U_total": {
+      "D_full": 0.3687,
+      "D_sem_0_95": 0.34,
+      "D_phon_96_126": 0.096,
+      "E_meaning": 0.3792,
+      "E_word": 0.0054,
+      "E_total": 0.358,
+      "U_meaning": 0.8256,
+      "U_word": 0.2919,
+      "U_total": 1.0
+    }
+  },
+  "rsa_han_376_spearman": {
+    "D_sem_0_95": {
+      "D_sem_0_95": 1.0,
+      "D_phon_96_126": 0.0043,
+      "E_meaning": 0.4547,
+      "E_word": -0.0322,
+      "E_total": 0.3676,
+      "U_meaning": 0.4203,
+      "U_word": -0.0364,
+      "U_total": 0.3462
+    },
+    "D_phon_96_126": {
+      "D_sem_0_95": 0.0043,
+      "D_phon_96_126": 1.0,
+      "E_meaning": 0.1223,
+      "E_word": -0.0214,
+      "E_total": 0.0983,
+      "U_meaning": 0.1227,
+      "U_word": -0.0182,
+      "U_total": 0.0943
+    },
+    "E_meaning": {
+      "D_sem_0_95": 0.4547,
+      "D_phon_96_126": 0.1223,
+      "E_meaning": 1.0,
+      "E_word": -0.0101,
+      "E_total": 0.8146,
+      "U_meaning": 0.4742,
+      "U_word": -0.0219,
+      "U_total": 0.3938
+    },
+    "E_word": {
+      "D_sem_0_95": -0.0322,
+      "D_phon_96_126": -0.0214,
+      "E_meaning": -0.0101,
+      "E_word": 1.0,
+      "E_total": 0.2502,
+      "U_meaning": -0.0221,
+      "U_word": 0.0758,
+      "U_total": 0.0049
+    },
+    "E_total": {
+      "D_sem_0_95": 0.3676,
+      "D_phon_96_126": 0.0983,
+      "E_meaning": 0.8146,
+      "E_word": 0.2502,
+      "E_total": 1.0,
+      "U_meaning": 0.3973,
+      "U_word": -0.0036,
+      "U_total": 0.3719
+    },
+    "U_meaning": {
+      "D_sem_0_95": 0.4203,
+      "D_phon_96_126": 0.1227,
+      "E_meaning": 0.4742,
+      "E_word": -0.0221,
+      "E_total": 0.3973,
+      "U_meaning": 1.0,
+      "U_word": 0.0073,
+      "U_total": 0.8321
+    },
+    "U_word": {
+      "D_sem_0_95": -0.0364,
+      "D_phon_96_126": -0.0182,
+      "E_meaning": -0.0219,
+      "E_word": 0.0758,
+      "E_total": -0.0036,
+      "U_meaning": 0.0073,
+      "U_word": 1.0,
+      "U_total": 0.2832
+    },
+    "U_total": {
+      "D_sem_0_95": 0.3462,
+      "D_phon_96_126": 0.0943,
+      "E_meaning": 0.3938,
+      "E_word": 0.0049,
+      "E_total": 0.3719,
+      "U_meaning": 0.8321,
+      "U_word": 0.2832,
+      "U_total": 1.0
+    }
+  },
+  "norm_and_alignment_summary": {
+    "mean_in_meaning_norm": 0.7014,
+    "mean_in_word_norm": 0.3689,
+    "mean_out_meaning_norm": 0.5846,
+    "mean_out_word_norm": 0.3327,
+    "in_meaning_variance_share": 0.7821,
+    "out_meaning_variance_share": 0.7468,
+    "mean_cos_in_meaning_vs_word": 0.1524,
+    "std_cos_in_meaning_vs_word": 0.1559,
+    "mean_cos_out_meaning_vs_word": 0.2404,
+    "std_cos_out_meaning_vs_word": 0.2057,
+    "mean_cos_in_word_vs_out_word": 0.03,
+    "mean_cos_in_meaning_vs_out_meaning": 0.1194,
+    "freq_correlations": {
+      "log_count_vs_in_word_norm": {
+        "rho": 0.6464,
+        "p": 8.260150833272619e-47
+      },
+      "log_count_vs_out_word_norm": {
+        "rho": 0.2395,
+        "p": 2.056224877645687e-06
+      },
+      "log_count_vs_in_meaning_norm": {
+        "rho": 0.4824,
+        "p": 8.936649429936946e-24
+      },
+      "log_count_vs_out_meaning_norm": {
+        "rho": 0.0834,
+        "p": 0.10287440461435496
+      },
+      "log_count_vs_in_word_to_meaning_ratio": {
+        "rho": 0.2373,
+        "p": 2.5845807641826435e-06
+      },
+      "log_count_vs_out_word_to_meaning_ratio": {
+        "rho": 0.1703,
+        "p": 0.0008056082576944296
+      }
+    },
+    "top_in_reinforce": [
+      {
+        "char": "愛",
+        "id": 5,
+        "count": 1559,
+        "cos": 0.586,
+        "word_norm": 0.3988,
+        "meaning_norm": 0.7415
+      },
+      {
+        "char": "我",
+        "id": 3,
+        "count": 3568,
+        "cos": 0.5764,
+        "word_norm": 0.3791,
+        "meaning_norm": 0.9655
+      },
+      {
+        "char": "你",
+        "id": 4,
+        "count": 2696,
+        "cos": 0.5619,
+        "word_norm": 0.3556,
+        "meaning_norm": 0.9807
+      },
+      {
+        "char": "了",
+        "id": 13,
+        "count": 824,
+        "cos": 0.5514,
+        "word_norm": 0.3942,
+        "meaning_norm": 0.8312
+      },
+      {
+        "char": "唱",
+        "id": 14,
+        "count": 574,
+        "cos": 0.5345,
+        "word_norm": 0.3575,
+        "meaning_norm": 0.8679
+      },
+      {
+        "char": "來",
+        "id": 7,
+        "count": 1464,
+        "cos": 0.4955,
+        "word_norm": 0.4069,
+        "meaning_norm": 0.7372
+      },
+      {
+        "char": "嗎",
+        "id": 24,
+        "count": 430,
+        "cos": 0.4903,
+        "word_norm": 0.421,
+        "meaning_norm": 0.8236
+      },
+      {
+        "char": "還",
+        "id": 16,
+        "count": 638,
+        "cos": 0.4898,
+        "word_norm": 0.4569,
+        "meaning_norm": 0.8304
+      },
+      {
+        "char": "如",
+        "id": 32,
+        "count": 339,
+        "cos": 0.4889,
+        "word_norm": 0.4953,
+        "meaning_norm": 0.7564
+      },
+      {
+        "char": "月",
+        "id": 15,
+        "count": 736,
+        "cos": 0.4888,
+        "word_norm": 0.3776,
+        "meaning_norm": 0.7939
+      },
+      {
+        "char": "知",
+        "id": 27,
+        "count": 329,
+        "cos": 0.4852,
+        "word_norm": 0.4369,
+        "meaning_norm": 0.7517
+      },
+      {
+        "char": "風",
+        "id": 59,
+        "count": 143,
+        "cos": 0.4755,
+        "word_norm": 0.4153,
+        "meaning_norm": 0.7759
+      },
+      {
+        "char": "一",
+        "id": 12,
+        "count": 938,
+        "cos": 0.4735,
+        "word_norm": 0.4176,
+        "meaning_norm": 0.7688
+      },
+      {
+        "char": "相",
+        "id": 64,
+        "count": 137,
+        "cos": 0.4631,
+        "word_norm": 0.5134,
+        "meaning_norm": 0.7206
+      },
+      {
+        "char": "明",
+        "id": 49,
+        "count": 201,
+        "cos": 0.4488,
+        "word_norm": 0.4233,
+        "meaning_norm": 0.7827
+      }
+    ],
+    "top_in_contradict": [
+      {
+        "char": "次",
+        "id": 248,
+        "count": 23,
+        "cos": -0.2939,
+        "word_norm": 0.4756,
+        "meaning_norm": 0.6046
+      },
+      {
+        "char": "債",
+        "id": 383,
+        "count": 5,
+        "cos": -0.1852,
+        "word_norm": 0.2423,
+        "meaning_norm": 0.6336
+      },
+      {
+        "char": "謝",
+        "id": 266,
+        "count": 19,
+        "cos": -0.1726,
+        "word_norm": 0.3553,
+        "meaning_norm": 0.6497
+      },
+      {
+        "char": "深",
+        "id": 225,
+        "count": 23,
+        "cos": -0.1675,
+        "word_norm": 0.3843,
+        "meaning_norm": 0.6419
+      },
+      {
+        "char": "親",
+        "id": 198,
+        "count": 31,
+        "cos": -0.1251,
+        "word_norm": 0.5334,
+        "meaning_norm": 0.7219
+      },
+      {
+        "char": "戀",
+        "id": 223,
+        "count": 24,
+        "cos": -0.1227,
+        "word_norm": 0.4394,
+        "meaning_norm": 0.7214
+      },
+      {
+        "char": "煙",
+        "id": 325,
+        "count": 13,
+        "cos": -0.1175,
+        "word_norm": 0.3317,
+        "meaning_norm": 0.5743
+      },
+      {
+        "char": "怕",
+        "id": 339,
+        "count": 12,
+        "cos": -0.1168,
+        "word_norm": 0.3248,
+        "meaning_norm": 0.6439
+      },
+      {
+        "char": "於",
+        "id": 256,
+        "count": 20,
+        "cos": -0.1161,
+        "word_norm": 0.4162,
+        "meaning_norm": 0.6957
+      },
+      {
+        "char": "復",
+        "id": 338,
+        "count": 13,
+        "cos": -0.1095,
+        "word_norm": 0.3079,
+        "meaning_norm": 0.775
+      },
+      {
+        "char": "行",
+        "id": 340,
+        "count": 12,
+        "cos": -0.1047,
+        "word_norm": 0.3467,
+        "meaning_norm": 0.5996
+      },
+      {
+        "char": "成",
+        "id": 177,
+        "count": 27,
+        "cos": -0.1027,
+        "word_norm": 0.4225,
+        "meaning_norm": 0.7508
+      },
+      {
+        "char": "曲",
+        "id": 281,
+        "count": 18,
+        "cos": -0.1021,
+        "word_norm": 0.3422,
+        "meaning_norm": 0.6726
+      },
+      {
+        "char": "著",
+        "id": 110,
+        "count": 76,
+        "cos": -0.1009,
+        "word_norm": 0.5142,
+        "meaning_norm": 0.7281
+      },
+      {
+        "char": "原",
+        "id": 250,
+        "count": 21,
+        "cos": -0.0978,
+        "word_norm": 0.4933,
+        "meaning_norm": 0.5281
+      }
+    ],
+    "top_out_contradict": [
+      {
+        "char": "貓",
+        "id": 258,
+        "count": 1,
+        "cos": -0.39,
+        "word_norm": 0.0522,
+        "meaning_norm": 0.5433
+      },
+      {
+        "char": "微",
+        "id": 255,
+        "count": 20,
+        "cos": -0.2851,
+        "word_norm": 0.2344,
+        "meaning_norm": 0.5533
+      },
+      {
+        "char": "三",
+        "id": 220,
+        "count": 23,
+        "cos": -0.2497,
+        "word_norm": 0.2806,
+        "meaning_norm": 0.5504
+      },
+      {
+        "char": "吻",
+        "id": 382,
+        "count": 8,
+        "cos": -0.2266,
+        "word_norm": 0.3014,
+        "meaning_norm": 0.4656
+      },
+      {
+        "char": "越",
+        "id": 261,
+        "count": 19,
+        "cos": -0.2222,
+        "word_norm": 0.257,
+        "meaning_norm": 0.4962
+      },
+      {
+        "char": "侯",
+        "id": 295,
+        "count": 16,
+        "cos": -0.2027,
+        "word_norm": 0.2459,
+        "meaning_norm": 0.54
+      },
+      {
+        "char": "燈",
+        "id": 210,
+        "count": 17,
+        "cos": -0.1875,
+        "word_norm": 0.3443,
+        "meaning_norm": 0.703
+      },
+      {
+        "char": "幸",
+        "id": 376,
+        "count": 1,
+        "cos": -0.1799,
+        "word_norm": 0.0414,
+        "meaning_norm": 0.6764
+      },
+      {
+        "char": "蝶",
+        "id": 305,
+        "count": 15,
+        "cos": -0.1646,
+        "word_norm": 0.2901,
+        "meaning_norm": 0.541
+      },
+      {
+        "char": "永",
+        "id": 311,
+        "count": 15,
+        "cos": -0.1523,
+        "word_norm": 0.2712,
+        "meaning_norm": 0.536
+      },
+      {
+        "char": "者",
+        "id": 280,
+        "count": 18,
+        "cos": -0.1252,
+        "word_norm": 0.4055,
+        "meaning_norm": 0.6031
+      },
+      {
+        "char": "哪",
+        "id": 218,
+        "count": 25,
+        "cos": -0.1247,
+        "word_norm": 0.2284,
+        "meaning_norm": 0.5955
+      },
+      {
+        "char": "然",
+        "id": 252,
+        "count": 20,
+        "cos": -0.117,
+        "word_norm": 0.4137,
+        "meaning_norm": 0.5264
+      },
+      {
+        "char": "留",
+        "id": 161,
+        "count": 43,
+        "cos": -0.1108,
+        "word_norm": 0.274,
+        "meaning_norm": 0.5199
+      },
+      {
+        "char": "詩",
+        "id": 286,
+        "count": 17,
+        "cos": -0.1106,
+        "word_norm": 0.3174,
+        "meaning_norm": 0.6678
+      }
+    ],
+    "top_word_override_ratio": [
+      {
+        "char": "＊",
+        "id": 1,
+        "count": 1865,
+        "in_ratio": 1.435,
+        "out_ratio": 2.435,
+        "in_w_norm": 0.4108,
+        "out_w_norm": 0.3487
+      },
+      {
+        "char": "原",
+        "id": 250,
+        "count": 21,
+        "in_ratio": 0.934,
+        "out_ratio": 0.909,
+        "in_w_norm": 0.4933,
+        "out_w_norm": 0.3258
+      },
+      {
+        "char": "女",
+        "id": 148,
+        "count": 34,
+        "in_ratio": 0.814,
+        "out_ratio": 0.459,
+        "in_w_norm": 0.5932,
+        "out_w_norm": 0.3141
+      },
+      {
+        "char": "個",
+        "id": 141,
+        "count": 64,
+        "in_ratio": 0.806,
+        "out_ratio": 0.613,
+        "in_w_norm": 0.4267,
+        "out_w_norm": 0.3657
+      },
+      {
+        "char": "次",
+        "id": 248,
+        "count": 23,
+        "in_ratio": 0.787,
+        "out_ratio": 0.425,
+        "in_w_norm": 0.4756,
+        "out_w_norm": 0.2821
+      },
+      {
+        "char": "蝶",
+        "id": 305,
+        "count": 15,
+        "in_ratio": 0.767,
+        "out_ratio": 0.536,
+        "in_w_norm": 0.4358,
+        "out_w_norm": 0.2901
+      },
+      {
+        "char": "寸",
+        "id": 194,
+        "count": 16,
+        "in_ratio": 0.749,
+        "out_ratio": 0.476,
+        "in_w_norm": 0.3979,
+        "out_w_norm": 0.2731
+      },
+      {
+        "char": "回",
+        "id": 93,
+        "count": 101,
+        "in_ratio": 0.745,
+        "out_ratio": 0.692,
+        "in_w_norm": 0.4388,
+        "out_w_norm": 0.3343
+      },
+      {
+        "char": "親",
+        "id": 198,
+        "count": 31,
+        "in_ratio": 0.739,
+        "out_ratio": 0.567,
+        "in_w_norm": 0.5334,
+        "out_w_norm": 0.3068
+      },
+      {
+        "char": "真",
+        "id": 101,
+        "count": 82,
+        "in_ratio": 0.714,
+        "out_ratio": 0.774,
+        "in_w_norm": 0.5267,
+        "out_w_norm": 0.4148
+      },
+      {
+        "char": "相",
+        "id": 64,
+        "count": 137,
+        "in_ratio": 0.712,
+        "out_ratio": 0.746,
+        "in_w_norm": 0.5134,
+        "out_w_norm": 0.284
+      },
+      {
+        "char": "著",
+        "id": 110,
+        "count": 76,
+        "in_ratio": 0.706,
+        "out_ratio": 0.623,
+        "in_w_norm": 0.5142,
+        "out_w_norm": 0.403
+      },
+      {
+        "char": "歲",
+        "id": 37,
+        "count": 308,
+        "in_ratio": 0.705,
+        "out_ratio": 0.513,
+        "in_w_norm": 0.4732,
+        "out_w_norm": 0.338
+      },
+      {
+        "char": "去",
+        "id": 61,
+        "count": 140,
+        "in_ratio": 0.697,
+        "out_ratio": 0.557,
+        "in_w_norm": 0.4562,
+        "out_w_norm": 0.3459
+      },
+      {
+        "char": "滿",
+        "id": 264,
+        "count": 19,
+        "in_ratio": 0.68,
+        "out_ratio": 0.524,
+        "in_w_norm": 0.3868,
+        "out_w_norm": 0.2994
+      },
+      {
+        "char": "朵",
+        "id": 174,
+        "count": 38,
+        "in_ratio": 0.679,
+        "out_ratio": 0.771,
+        "in_w_norm": 0.3703,
+        "out_w_norm": 0.4757
+      },
+      {
+        "char": "直",
+        "id": 328,
+        "count": 13,
+        "in_ratio": 0.678,
+        "out_ratio": 0.767,
+        "in_w_norm": 0.3634,
+        "out_w_norm": 0.4328
+      },
+      {
+        "char": "告",
+        "id": 322,
+        "count": 13,
+        "in_ratio": 0.678,
+        "out_ratio": 0.479,
+        "in_w_norm": 0.4932,
+        "out_w_norm": 0.2678
+      },
+      {
+        "char": "依",
+        "id": 283,
+        "count": 18,
+        "in_ratio": 0.669,
+        "out_ratio": 0.816,
+        "in_w_norm": 0.4418,
+        "out_w_norm": 0.4112
+      },
+      {
+        "char": "長",
+        "id": 104,
+        "count": 72,
+        "in_ratio": 0.668,
+        "out_ratio": 0.497,
+        "in_w_norm": 0.421,
+        "out_w_norm": 0.3295
+      }
+    ]
+  },
+  "twin_separation": {
+    "n_exact_sem_twin_pairs": 101,
+    "n_han_twin_pairs": 90,
+    "n_nonhan_twin_pairs": 11,
+    "twin_mean_E_word_cos": -0.0284,
+    "nontwin_mean_E_word_cos": 0.0038,
+    "E_word_dyadic_uncorrected_mw_p": 0.02681944561784871,
+    "twin_mean_U_word_cos": -0.0336,
+    "nontwin_mean_U_word_cos": 0.0135,
+    "U_word_dyadic_uncorrected_mw_p": 0.005628502513122618,
+    "han_only_stratification": {
+      "n_han_groups": 38,
+      "han_group_unweighted_mean_E_word_cos": -0.0058,
+      "han_group_frac_negative_E_word": 0.4737,
+      "han_group_unweighted_mean_U_word_cos": -0.0407,
+      "han_group_frac_negative_U_word": 0.5789,
+      "han_pair_mean_E_word_cos": -0.0144,
+      "han_pair_mean_U_word_cos": -0.0206,
+      "nonhan_pair_mean_E_word_cos": -0.1429,
+      "nonhan_pair_mean_U_word_cos": -0.1401
+    },
+    "vertex_permutation_tests": {
+      "all_384_E_word": {
+        "n_vertices": 384,
+        "n_twin_pairs": 101,
+        "twin_mean": -0.0284,
+        "nontwin_mean": 0.0038,
+        "diff_twin_minus_nontwin": -0.0322,
+        "vertex_perm_two_sided_p": 0.006,
+        "vertex_perm_one_sided_less_p": 0.002,
+        "n_perms": 10000
+      },
+      "all_384_U_word": {
+        "n_vertices": 384,
+        "n_twin_pairs": 101,
+        "twin_mean": -0.0336,
+        "nontwin_mean": 0.0135,
+        "diff_twin_minus_nontwin": -0.0471,
+        "vertex_perm_two_sided_p": 0.0035,
+        "vertex_perm_one_sided_less_p": 0.0012,
+        "n_perms": 10000
+      },
+      "han_376_E_word": {
+        "n_vertices": 376,
+        "n_twin_pairs": 90,
+        "twin_mean": -0.0144,
+        "nontwin_mean": 0.0043,
+        "diff_twin_minus_nontwin": -0.0187,
+        "vertex_perm_two_sided_p": 0.13309,
+        "vertex_perm_one_sided_less_p": 0.06329,
+        "n_perms": 10000
+      },
+      "han_376_U_word": {
+        "n_vertices": 376,
+        "n_twin_pairs": 90,
+        "twin_mean": -0.0206,
+        "nontwin_mean": 0.0132,
+        "diff_twin_minus_nontwin": -0.0338,
+        "vertex_perm_two_sided_p": 0.0414,
+        "vertex_perm_one_sided_less_p": 0.0161,
+        "n_perms": 10000
+      }
+    },
+    "group_details": [
+      {
+        "chars": [
+          "千",
+          "十",
+          "百",
+          "三",
+          "二",
+          "四",
+          "七"
+        ],
+        "shared_dims": [
+          58
+        ],
+        "mean_E_word_cos": -0.0381,
+        "mean_U_word_cos": 0.0426,
+        "mean_E_total_cos": 0.7244,
+        "mean_U_total_cos": 0.784,
+        "pairs": [
+          {
+            "pair": "千-十",
+            "counts": [
+              151,
+              49
+            ],
+            "D_full_cos": 0.9273,
+            "E_meaning_cos": 0.9199,
+            "E_word_cos": 0.0733,
+            "E_total_cos": 0.7386,
+            "U_word_cos": 0.1217,
+            "U_total_cos": 0.754
+          },
+          {
+            "pair": "千-百",
+            "counts": [
+              151,
+              20
+            ],
+            "D_full_cos": 0.9297,
+            "E_meaning_cos": 0.9307,
+            "E_word_cos": 0.3533,
+            "E_total_cos": 0.8285,
+            "U_word_cos": 0.1734,
+            "U_total_cos": 0.8292
+          },
+          {
+            "pair": "千-三",
+            "counts": [
+              151,
+              23
+            ],
+            "D_full_cos": 0.9773,
+            "E_meaning_cos": 0.9823,
+            "E_word_cos": -0.1752,
+            "E_total_cos": 0.7052,
+            "U_word_cos": -0.123,
+            "U_total_cos": 0.7656
+          },
+          {
+            "pair": "千-二",
+            "counts": [
+              151,
+              22
+            ],
+            "D_full_cos": 0.9237,
+            "E_meaning_cos": 0.9162,
+            "E_word_cos": -0.027,
+            "E_total_cos": 0.7207,
+            "U_word_cos": -0.2091,
+            "U_total_cos": 0.7272
+          },
+          {
+            "pair": "千-四",
+            "counts": [
+              151,
+              14
+            ],
+            "D_full_cos": 0.9262,
+            "E_meaning_cos": 0.9218,
+            "E_word_cos": -0.1601,
+            "E_total_cos": 0.7114,
+            "U_word_cos": 0.0636,
+            "U_total_cos": 0.7626
+          },
+          {
+            "pair": "千-七",
+            "counts": [
+              151,
+              15
+            ],
+            "D_full_cos": 0.9371,
+            "E_meaning_cos": 0.9348,
+            "E_word_cos": -0.1083,
+            "E_total_cos": 0.6993,
+            "U_word_cos": -0.1483,
+            "U_total_cos": 0.7172
+          },
+          {
+            "pair": "十-百",
+            "counts": [
+              49,
+              20
+            ],
+            "D_full_cos": 0.9339,
+            "E_meaning_cos": 0.9354,
+            "E_word_cos": -0.0277,
+            "E_total_cos": 0.6922,
+            "U_word_cos": 0.2208,
+            "U_total_cos": 0.8108
+          },
+          {
+            "pair": "十-三",
+            "counts": [
+              49,
+              23
+            ],
+            "D_full_cos": 0.9329,
+            "E_meaning_cos": 0.9335,
+            "E_word_cos": 0.0185,
+            "E_total_cos": 0.6655,
+            "U_word_cos": -0.0941,
+            "U_total_cos": 0.7119
+          },
+          {
+            "pair": "十-二",
+            "counts": [
+              49,
+              22
+            ],
+            "D_full_cos": 0.9638,
+            "E_meaning_cos": 0.9619,
+            "E_word_cos": -0.0535,
+            "E_total_cos": 0.7573,
+            "U_word_cos": 0.3204,
+            "U_total_cos": 0.8488
+          },
+          {
+            "pair": "十-四",
+            "counts": [
+              49,
+              14
+            ],
+            "D_full_cos": 0.9939,
+            "E_meaning_cos": 0.9953,
+            "E_word_cos": -0.2888,
+            "E_total_cos": 0.7141,
+            "U_word_cos": 0.2626,
+            "U_total_cos": 0.8723
+          }
+        ]
+      },
+      {
+        "chars": [
+          "個",
+          "寸",
+          "片",
+          "分",
+          "刻",
+          "輪",
+          "遍"
+        ],
+        "shared_dims": [
+          59
+        ],
+        "mean_E_word_cos": -0.0118,
+        "mean_U_word_cos": -0.0239,
+        "mean_E_total_cos": 0.6425,
+        "mean_U_total_cos": 0.7752,
+        "pairs": [
+          {
+            "pair": "個-寸",
+            "counts": [
+              64,
+              16
+            ],
+            "D_full_cos": 0.9357,
+            "E_meaning_cos": 0.8711,
+            "E_word_cos": -0.0083,
+            "E_total_cos": 0.5378,
+            "U_word_cos": 0.2186,
+            "U_total_cos": 0.8151
+          },
+          {
+            "pair": "個-片",
+            "counts": [
+              64,
+              19
+            ],
+            "D_full_cos": 0.9301,
+            "E_meaning_cos": 0.8782,
+            "E_word_cos": 0.2043,
+            "E_total_cos": 0.6623,
+            "U_word_cos": 0.1572,
+            "U_total_cos": 0.8266
+          },
+          {
+            "pair": "個-分",
+            "counts": [
+              64,
+              12
+            ],
+            "D_full_cos": 0.929,
+            "E_meaning_cos": 0.8704,
+            "E_word_cos": -0.1674,
+            "E_total_cos": 0.5552,
+            "U_word_cos": -0.0922,
+            "U_total_cos": 0.7507
+          },
+          {
+            "pair": "個-刻",
+            "counts": [
+              64,
+              12
+            ],
+            "D_full_cos": 0.998,
+            "E_meaning_cos": 0.9963,
+            "E_word_cos": -0.2228,
+            "E_total_cos": 0.6279,
+            "U_word_cos": -0.1127,
+            "U_total_cos": 0.8246
+          },
+          {
+            "pair": "個-輪",
+            "counts": [
+              64,
+              11
+            ],
+            "D_full_cos": 0.9306,
+            "E_meaning_cos": 0.8737,
+            "E_word_cos": 0.0422,
+            "E_total_cos": 0.6339,
+            "U_word_cos": 0.0324,
+            "U_total_cos": 0.7319
+          },
+          {
+            "pair": "個-遍",
+            "counts": [
+              64,
+              10
+            ],
+            "D_full_cos": 0.9305,
+            "E_meaning_cos": 0.8795,
+            "E_word_cos": -0.1496,
+            "E_total_cos": 0.5482,
+            "U_word_cos": 0.0087,
+            "U_total_cos": 0.7765
+          },
+          {
+            "pair": "寸-片",
+            "counts": [
+              16,
+              19
+            ],
+            "D_full_cos": 0.9437,
+            "E_meaning_cos": 0.888,
+            "E_word_cos": -0.0516,
+            "E_total_cos": 0.5595,
+            "U_word_cos": 0.5041,
+            "U_total_cos": 0.9113
+          },
+          {
+            "pair": "寸-分",
+            "counts": [
+              16,
+              12
+            ],
+            "D_full_cos": 0.9852,
+            "E_meaning_cos": 0.9816,
+            "E_word_cos": -0.0827,
+            "E_total_cos": 0.6633,
+            "U_word_cos": 0.0461,
+            "U_total_cos": 0.8193
+          },
+          {
+            "pair": "寸-刻",
+            "counts": [
+              16,
+              12
+            ],
+            "D_full_cos": 0.9391,
+            "E_meaning_cos": 0.8755,
+            "E_word_cos": 0.1623,
+            "E_total_cos": 0.6059,
+            "U_word_cos": -0.0882,
+            "U_total_cos": 0.7873
+          },
+          {
+            "pair": "寸-輪",
+            "counts": [
+              16,
+              11
+            ],
+            "D_full_cos": 0.989,
+            "E_meaning_cos": 0.9824,
+            "E_word_cos": 0.2957,
+            "E_total_cos": 0.7791,
+            "U_word_cos": -0.1483,
+            "U_total_cos": 0.7056
+          }
+        ]
+      },
+      {
+        "chars": [
+          "~",
+          "。",
+          "\n",
+          "？",
+          "！"
+        ],
+        "shared_dims": [
+          0,
+          1
+        ],
+        "mean_E_word_cos": -0.1252,
+        "mean_U_word_cos": -0.105,
+        "mean_E_total_cos": 0.8002,
+        "mean_U_total_cos": 0.5666,
+        "pairs": [
+          {
+            "pair": "~-。",
+            "counts": [
+              1690,
+              8730
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.4288,
+            "E_total_cos": 0.7535,
+            "U_word_cos": -0.654,
+            "U_total_cos": 0.3933
+          },
+          {
+            "pair": "~-\n",
+            "counts": [
+              1690,
+              1431
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": 0.1031,
+            "E_total_cos": 0.8231,
+            "U_word_cos": 0.525,
+            "U_total_cos": 0.7594
+          },
+          {
+            "pair": "~-？",
+            "counts": [
+              1690,
+              619
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.4336,
+            "E_total_cos": 0.7219,
+            "U_word_cos": -0.1591,
+            "U_total_cos": 0.4753
+          },
+          {
+            "pair": "~-！",
+            "counts": [
+              1690,
+              106
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.3361,
+            "E_total_cos": 0.768,
+            "U_word_cos": -0.2639,
+            "U_total_cos": 0.4408
+          },
+          {
+            "pair": "。-\n",
+            "counts": [
+              8730,
+              1431
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.5089,
+            "E_total_cos": 0.7431,
+            "U_word_cos": -0.6724,
+            "U_total_cos": 0.4138
+          },
+          {
+            "pair": "。-？",
+            "counts": [
+              8730,
+              619
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": 0.4655,
+            "E_total_cos": 0.9108,
+            "U_word_cos": 0.0248,
+            "U_total_cos": 0.6933
+          },
+          {
+            "pair": "。-！",
+            "counts": [
+              8730,
+              106
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": 0.2672,
+            "E_total_cos": 0.8943,
+            "U_word_cos": 0.2039,
+            "U_total_cos": 0.7589
+          },
+          {
+            "pair": "\n-？",
+            "counts": [
+              1431,
+              619
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.486,
+            "E_total_cos": 0.7132,
+            "U_word_cos": 0.0109,
+            "U_total_cos": 0.5715
+          },
+          {
+            "pair": "\n-！",
+            "counts": [
+              1431,
+              106
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.2893,
+            "E_total_cos": 0.7767,
+            "U_word_cos": -0.0702,
+            "U_total_cos": 0.5456
+          },
+          {
+            "pair": "？-！",
+            "counts": [
+              619,
+              106
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": 0.3947,
+            "E_total_cos": 0.8969,
+            "U_word_cos": 0.0047,
+            "U_total_cos": 0.614
+          }
+        ]
+      },
+      {
+        "chars": [
+          "姊",
+          "娘",
+          "姐"
+        ],
+        "shared_dims": [
+          6,
+          7,
+          9,
+          88
+        ],
+        "mean_E_word_cos": -0.0347,
+        "mean_U_word_cos": 0.0818,
+        "mean_E_total_cos": 0.7863,
+        "mean_U_total_cos": 0.8799,
+        "pairs": [
+          {
+            "pair": "姊-娘",
+            "counts": [
+              20,
+              43
+            ],
+            "D_full_cos": 0.9308,
+            "E_meaning_cos": 0.9292,
+            "E_word_cos": -0.1419,
+            "E_total_cos": 0.7209,
+            "U_word_cos": 0.5675,
+            "U_total_cos": 0.9018
+          },
+          {
+            "pair": "姊-姐",
+            "counts": [
+              20,
+              5
+            ],
+            "D_full_cos": 0.939,
+            "E_meaning_cos": 0.9406,
+            "E_word_cos": 0.1289,
+            "E_total_cos": 0.848,
+            "U_word_cos": -0.1671,
+            "U_total_cos": 0.8781
+          },
+          {
+            "pair": "娘-姐",
+            "counts": [
+              43,
+              5
+            ],
+            "D_full_cos": 0.939,
+            "E_meaning_cos": 0.9451,
+            "E_word_cos": -0.0911,
+            "E_total_cos": 0.79,
+            "U_word_cos": -0.1549,
+            "U_total_cos": 0.8599
+          }
+        ]
+      },
+      {
+        "chars": [
+          "已",
+          "曾",
+          "先"
+        ],
+        "shared_dims": [
+          12,
+          67,
+          86
+        ],
+        "mean_E_word_cos": 0.024,
+        "mean_U_word_cos": 0.0181,
+        "mean_E_total_cos": 0.7443,
+        "mean_U_total_cos": 0.6176,
+        "pairs": [
+          {
+            "pair": "已-曾",
+            "counts": [
+              54,
+              50
+            ],
+            "D_full_cos": 0.9233,
+            "E_meaning_cos": 0.9207,
+            "E_word_cos": -0.0877,
+            "E_total_cos": 0.7318,
+            "U_word_cos": 0.0147,
+            "U_total_cos": 0.539
+          },
+          {
+            "pair": "已-先",
+            "counts": [
+              54,
+              11
+            ],
+            "D_full_cos": 0.9262,
+            "E_meaning_cos": 0.9324,
+            "E_word_cos": 0.2044,
+            "E_total_cos": 0.7736,
+            "U_word_cos": -0.0412,
+            "U_total_cos": 0.6957
+          },
+          {
+            "pair": "曾-先",
+            "counts": [
+              50,
+              11
+            ],
+            "D_full_cos": 0.927,
+            "E_meaning_cos": 0.9077,
+            "E_word_cos": -0.0446,
+            "E_total_cos": 0.7276,
+            "U_word_cos": 0.0809,
+            "U_total_cos": 0.6182
+          }
+        ]
+      },
+      {
+        "chars": [
+          "遠",
+          "新",
+          "清"
+        ],
+        "shared_dims": [
+          47,
+          93
+        ],
+        "mean_E_word_cos": 0.0111,
+        "mean_U_word_cos": -0.1001,
+        "mean_E_total_cos": 0.6382,
+        "mean_U_total_cos": 0.6563,
+        "pairs": [
+          {
+            "pair": "遠-新",
+            "counts": [
+              60,
+              34
+            ],
+            "D_full_cos": 0.9418,
+            "E_meaning_cos": 0.8869,
+            "E_word_cos": -0.0815,
+            "E_total_cos": 0.58,
+            "U_word_cos": -0.281,
+            "U_total_cos": 0.5537
+          },
+          {
+            "pair": "遠-清",
+            "counts": [
+              60,
+              18
+            ],
+            "D_full_cos": 0.9322,
+            "E_meaning_cos": 0.8165,
+            "E_word_cos": 0.1221,
+            "E_total_cos": 0.6151,
+            "U_word_cos": 0.1066,
+            "U_total_cos": 0.7197
+          },
+          {
+            "pair": "新-清",
+            "counts": [
+              34,
+              18
+            ],
+            "D_full_cos": 0.9585,
+            "E_meaning_cos": 0.9239,
+            "E_word_cos": -0.0074,
+            "E_total_cos": 0.7194,
+            "U_word_cos": -0.1258,
+            "U_total_cos": 0.6956
+          }
+        ]
+      },
+      {
+        "chars": [
+          "買",
+          "賣",
+          "換"
+        ],
+        "shared_dims": [
+          49,
+          57
+        ],
+        "mean_E_word_cos": 0.0025,
+        "mean_U_word_cos": -0.0265,
+        "mean_E_total_cos": 0.7793,
+        "mean_U_total_cos": 0.7194,
+        "pairs": [
+          {
+            "pair": "買-賣",
+            "counts": [
+              51,
+              19
+            ],
+            "D_full_cos": 0.9978,
+            "E_meaning_cos": 0.9986,
+            "E_word_cos": 0.1444,
+            "E_total_cos": 0.8307,
+            "U_word_cos": 0.0934,
+            "U_total_cos": 0.8351
+          },
+          {
+            "pair": "買-換",
+            "counts": [
+              51,
+              8
+            ],
+            "D_full_cos": 0.9279,
+            "E_meaning_cos": 0.9175,
+            "E_word_cos": 0.0238,
+            "E_total_cos": 0.754,
+            "U_word_cos": -0.1106,
+            "U_total_cos": 0.6654
+          },
+          {
+            "pair": "賣-換",
+            "counts": [
+              19,
+              8
+            ],
+            "D_full_cos": 0.9299,
+            "E_meaning_cos": 0.9181,
+            "E_word_cos": -0.1607,
+            "E_total_cos": 0.7533,
+            "U_word_cos": -0.0623,
+            "U_total_cos": 0.6578
+          }
+        ]
+      },
+      {
+        "chars": [
+          "很",
+          "最",
+          "越"
+        ],
+        "shared_dims": [
+          72
+        ],
+        "mean_E_word_cos": 0.0265,
+        "mean_U_word_cos": -0.2084,
+        "mean_E_total_cos": 0.8164,
+        "mean_U_total_cos": 0.7104,
+        "pairs": [
+          {
+            "pair": "很-最",
+            "counts": [
+              29,
+              28
+            ],
+            "D_full_cos": 0.9312,
+            "E_meaning_cos": 0.9418,
+            "E_word_cos": 0.1459,
+            "E_total_cos": 0.8219,
+            "U_word_cos": -0.1336,
+            "U_total_cos": 0.7307
+          },
+          {
+            "pair": "很-越",
+            "counts": [
+              29,
+              19
+            ],
+            "D_full_cos": 0.9358,
+            "E_meaning_cos": 0.9358,
+            "E_word_cos": -0.0872,
+            "E_total_cos": 0.8071,
+            "U_word_cos": -0.1836,
+            "U_total_cos": 0.7421
+          },
+          {
+            "pair": "最-越",
+            "counts": [
+              28,
+              19
+            ],
+            "D_full_cos": 0.9483,
+            "E_meaning_cos": 0.9542,
+            "E_word_cos": 0.0209,
+            "E_total_cos": 0.8203,
+            "U_word_cos": -0.308,
+            "U_total_cos": 0.6584
+          }
+        ]
+      },
+      {
+        "chars": [
+          "像",
+          "似",
+          "若"
+        ],
+        "shared_dims": [
+          77
+        ],
+        "mean_E_word_cos": -0.0692,
+        "mean_U_word_cos": -0.1074,
+        "mean_E_total_cos": 0.7645,
+        "mean_U_total_cos": 0.5561,
+        "pairs": [
+          {
+            "pair": "像-似",
+            "counts": [
+              46,
+              32
+            ],
+            "D_full_cos": 0.9373,
+            "E_meaning_cos": 0.9483,
+            "E_word_cos": -0.079,
+            "E_total_cos": 0.7823,
+            "U_word_cos": -0.0644,
+            "U_total_cos": 0.5265
+          },
+          {
+            "pair": "像-若",
+            "counts": [
+              46,
+              34
+            ],
+            "D_full_cos": 0.9367,
+            "E_meaning_cos": 0.9527,
+            "E_word_cos": -0.1628,
+            "E_total_cos": 0.7408,
+            "U_word_cos": -0.266,
+            "U_total_cos": 0.4918
+          },
+          {
+            "pair": "似-若",
+            "counts": [
+              32,
+              34
+            ],
+            "D_full_cos": 0.937,
+            "E_meaning_cos": 0.9488,
+            "E_word_cos": 0.0342,
+            "E_total_cos": 0.7703,
+            "U_word_cos": 0.0083,
+            "U_total_cos": 0.6499
+          }
+        ]
+      },
+      {
+        "chars": [
+          "，",
+          " "
+        ],
+        "shared_dims": [
+          0
+        ],
+        "mean_E_word_cos": -0.3194,
+        "mean_U_word_cos": -0.4909,
+        "mean_E_total_cos": 0.7608,
+        "mean_U_total_cos": 0.4329,
+        "pairs": [
+          {
+            "pair": "，- ",
+            "counts": [
+              1526,
+              580
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": -0.3194,
+            "E_total_cos": 0.7608,
+            "U_word_cos": -0.4909,
+            "U_total_cos": 0.4329
+          }
+        ]
+      },
+      {
+        "chars": [
+          "呀",
+          "啊"
+        ],
+        "shared_dims": [
+          0,
+          63,
+          69
+        ],
+        "mean_E_word_cos": 0.2952,
+        "mean_U_word_cos": 0.0671,
+        "mean_E_total_cos": 0.8596,
+        "mean_U_total_cos": 0.7206,
+        "pairs": [
+          {
+            "pair": "呀-啊",
+            "counts": [
+              352,
+              81
+            ],
+            "D_full_cos": 0.9981,
+            "E_meaning_cos": 0.9992,
+            "E_word_cos": 0.2952,
+            "E_total_cos": 0.8596,
+            "U_word_cos": 0.0671,
+            "U_total_cos": 0.7206
+          }
+        ]
+      },
+      {
+        "chars": [
+          "夕",
+          "宵"
+        ],
+        "shared_dims": [
+          17,
+          20
+        ],
+        "mean_E_word_cos": 0.0087,
+        "mean_U_word_cos": 0.2253,
+        "mean_E_total_cos": 0.7421,
+        "mean_U_total_cos": 0.8413,
+        "pairs": [
+          {
+            "pair": "夕-宵",
+            "counts": [
+              13,
+              12
+            ],
+            "D_full_cos": 0.941,
+            "E_meaning_cos": 0.9349,
+            "E_word_cos": 0.0087,
+            "E_total_cos": 0.7421,
+            "U_word_cos": 0.2253,
+            "U_total_cos": 0.8413
+          }
+        ]
+      },
+      {
+        "chars": [
+          "遲",
+          "永"
+        ],
+        "shared_dims": [
+          21
+        ],
+        "mean_E_word_cos": -0.188,
+        "mean_U_word_cos": -0.2487,
+        "mean_E_total_cos": 0.775,
+        "mean_U_total_cos": 0.6488,
+        "pairs": [
+          {
+            "pair": "遲-永",
+            "counts": [
+              21,
+              15
+            ],
+            "D_full_cos": 0.9312,
+            "E_meaning_cos": 0.9375,
+            "E_word_cos": -0.188,
+            "E_total_cos": 0.775,
+            "U_word_cos": -0.2487,
+            "U_total_cos": 0.6488
+          }
+        ]
+      },
+      {
+        "chars": [
+          "喊",
+          "呼"
+        ],
+        "shared_dims": [
+          25,
+          27
+        ],
+        "mean_E_word_cos": 0.0176,
+        "mean_U_word_cos": -0.1978,
+        "mean_E_total_cos": 0.8113,
+        "mean_U_total_cos": 0.7645,
+        "pairs": [
+          {
+            "pair": "喊-呼",
+            "counts": [
+              8,
+              9
+            ],
+            "D_full_cos": 0.9397,
+            "E_meaning_cos": 0.9288,
+            "E_word_cos": 0.0176,
+            "E_total_cos": 0.8113,
+            "U_word_cos": -0.1978,
+            "U_total_cos": 0.7645
+          }
+        ]
+      },
+      {
+        "chars": [
+          "頭",
+          "面"
+        ],
+        "shared_dims": [
+          31,
+          76,
+          91
+        ],
+        "mean_E_word_cos": 0.0168,
+        "mean_U_word_cos": 0.1223,
+        "mean_E_total_cos": 0.6752,
+        "mean_U_total_cos": 0.8229,
+        "pairs": [
+          {
+            "pair": "頭-面",
+            "counts": [
+              23,
+              8
+            ],
+            "D_full_cos": 0.9284,
+            "E_meaning_cos": 0.9007,
+            "E_word_cos": 0.0168,
+            "E_total_cos": 0.6752,
+            "U_word_cos": 0.1223,
+            "U_total_cos": 0.8229
+          }
+        ]
+      },
+      {
+        "chars": [
+          "手",
+          "身"
+        ],
+        "shared_dims": [
+          31,
+          91
+        ],
+        "mean_E_word_cos": -0.2975,
+        "mean_U_word_cos": 0.0778,
+        "mean_E_total_cos": 0.6028,
+        "mean_U_total_cos": 0.8273,
+        "pairs": [
+          {
+            "pair": "手-身",
+            "counts": [
+              37,
+              27
+            ],
+            "D_full_cos": 0.9371,
+            "E_meaning_cos": 0.9005,
+            "E_word_cos": -0.2975,
+            "E_total_cos": 0.6028,
+            "U_word_cos": 0.0778,
+            "U_total_cos": 0.8273
+          }
+        ]
+      },
+      {
+        "chars": [
+          "葉",
+          "桃"
+        ],
+        "shared_dims": [
+          32,
+          33
+        ],
+        "mean_E_word_cos": -0.0323,
+        "mean_U_word_cos": -0.2804,
+        "mean_E_total_cos": 0.7424,
+        "mean_U_total_cos": 0.7296,
+        "pairs": [
+          {
+            "pair": "葉-桃",
+            "counts": [
+              60,
+              17
+            ],
+            "D_full_cos": 0.9363,
+            "E_meaning_cos": 0.9403,
+            "E_word_cos": -0.0323,
+            "E_total_cos": 0.7424,
+            "U_word_cos": -0.2804,
+            "U_total_cos": 0.7296
+          }
+        ]
+      },
+      {
+        "chars": [
+          "草",
+          "木"
+        ],
+        "shared_dims": [
+          33,
+          91
+        ],
+        "mean_E_word_cos": 0.0417,
+        "mean_U_word_cos": 0.053,
+        "mean_E_total_cos": 0.7557,
+        "mean_U_total_cos": 0.7802,
+        "pairs": [
+          {
+            "pair": "草-木",
+            "counts": [
+              9,
+              12
+            ],
+            "D_full_cos": 0.9405,
+            "E_meaning_cos": 0.926,
+            "E_word_cos": 0.0417,
+            "E_total_cos": 0.7557,
+            "U_word_cos": 0.053,
+            "U_total_cos": 0.7802
+          }
+        ]
+      },
+      {
+        "chars": [
+          "亮",
+          "螢"
+        ],
+        "shared_dims": [
+          39
+        ],
+        "mean_E_word_cos": 0.044,
+        "mean_U_word_cos": -0.0473,
+        "mean_E_total_cos": 0.6044,
+        "mean_U_total_cos": 0.6722,
+        "pairs": [
+          {
+            "pair": "亮-螢",
+            "counts": [
+              27,
+              22
+            ],
+            "D_full_cos": 0.937,
+            "E_meaning_cos": 0.8585,
+            "E_word_cos": 0.044,
+            "E_total_cos": 0.6044,
+            "U_word_cos": -0.0473,
+            "U_total_cos": 0.6722
+          }
+        ]
+      },
+      {
+        "chars": [
+          "醒",
+          "睡"
+        ],
+        "shared_dims": [
+          42,
+          80
+        ],
+        "mean_E_word_cos": 0.2296,
+        "mean_U_word_cos": -0.1948,
+        "mean_E_total_cos": 0.7908,
+        "mean_U_total_cos": 0.6243,
+        "pairs": [
+          {
+            "pair": "醒-睡",
+            "counts": [
+              15,
+              12
+            ],
+            "D_full_cos": 0.9309,
+            "E_meaning_cos": 0.8707,
+            "E_word_cos": 0.2296,
+            "E_total_cos": 0.7908,
+            "U_word_cos": -0.1948,
+            "U_total_cos": 0.6243
+          }
+        ]
+      },
+      {
+        "chars": [
+          "裏",
+          "裡"
+        ],
+        "shared_dims": [
+          43,
+          76,
+          84
+        ],
+        "mean_E_word_cos": 0.1389,
+        "mean_U_word_cos": 0.2025,
+        "mean_E_total_cos": 0.8775,
+        "mean_U_total_cos": 0.8799,
+        "pairs": [
+          {
+            "pair": "裏-裡",
+            "counts": [
+              259,
+              48
+            ],
+            "D_full_cos": 1.0,
+            "E_meaning_cos": 1.0,
+            "E_word_cos": 0.1389,
+            "E_total_cos": 0.8775,
+            "U_word_cos": 0.2025,
+            "U_total_cos": 0.8799
+          }
+        ]
+      },
+      {
+        "chars": [
+          "窗",
+          "門"
+        ],
+        "shared_dims": [
+          43,
+          89
+        ],
+        "mean_E_word_cos": -0.1809,
+        "mean_U_word_cos": 0.2444,
+        "mean_E_total_cos": 0.7277,
+        "mean_U_total_cos": 0.8833,
+        "pairs": [
+          {
+            "pair": "窗-門",
+            "counts": [
+              14,
+              11
+            ],
+            "D_full_cos": 0.9377,
+            "E_meaning_cos": 0.9086,
+            "E_word_cos": -0.1809,
+            "E_total_cos": 0.7277,
+            "U_word_cos": 0.2444,
+            "U_total_cos": 0.8833
+          }
+        ]
+      },
+      {
+        "chars": [
+          "酒",
+          "杯"
+        ],
+        "shared_dims": [
+          44,
+          46,
+          91
+        ],
+        "mean_E_word_cos": -0.2303,
+        "mean_U_word_cos": -0.1858,
+        "mean_E_total_cos": 0.6214,
+        "mean_U_total_cos": 0.7702,
+        "pairs": [
+          {
+            "pair": "酒-杯",
+            "counts": [
+              31,
+              23
+            ],
+            "D_full_cos": 0.9299,
+            "E_meaning_cos": 0.9213,
+            "E_word_cos": -0.2303,
+            "E_total_cos": 0.6214,
+            "U_word_cos": -0.1858,
+            "U_total_cos": 0.7702
+          }
+        ]
+      },
+      {
+        "chars": [
+          "欲",
+          "期"
+        ],
+        "shared_dims": [
+          50
+        ],
+        "mean_E_word_cos": -0.0429,
+        "mean_U_word_cos": -0.1701,
+        "mean_E_total_cos": 0.7847,
+        "mean_U_total_cos": 0.6303,
+        "pairs": [
+          {
+            "pair": "欲-期",
+            "counts": [
+              19,
+              14
+            ],
+            "D_full_cos": 0.9524,
+            "E_meaning_cos": 0.9552,
+            "E_word_cos": -0.0429,
+            "E_total_cos": 0.7847,
+            "U_word_cos": -0.1701,
+            "U_total_cos": 0.6303
+          }
+        ]
+      },
+      {
+        "chars": [
+          "兩",
+          "雙"
+        ],
+        "shared_dims": [
+          51,
+          58
+        ],
+        "mean_E_word_cos": 0.1721,
+        "mean_U_word_cos": 0.0836,
+        "mean_E_total_cos": 0.8603,
+        "mean_U_total_cos": 0.8156,
+        "pairs": [
+          {
+            "pair": "兩-雙",
+            "counts": [
+              37,
+              10
+            ],
+            "D_full_cos": 0.9853,
+            "E_meaning_cos": 0.9868,
+            "E_word_cos": 0.1721,
+            "E_total_cos": 0.8603,
+            "U_word_cos": 0.0836,
+            "U_total_cos": 0.8156
+          }
+        ]
+      },
+      {
+        "chars": [
+          "與",
+          "和"
+        ],
+        "shared_dims": [
+          51,
+          65,
+          78
+        ],
+        "mean_E_word_cos": 0.1032,
+        "mean_U_word_cos": -0.2215,
+        "mean_E_total_cos": 0.7919,
+        "mean_U_total_cos": 0.6905,
+        "pairs": [
+          {
+            "pair": "與-和",
+            "counts": [
+              63,
+              12
+            ],
+            "D_full_cos": 0.9349,
+            "E_meaning_cos": 0.9453,
+            "E_word_cos": 0.1032,
+            "E_total_cos": 0.7919,
+            "U_word_cos": -0.2215,
+            "U_total_cos": 0.6905
+          }
+        ]
+      },
+      {
+        "chars": [
+          "走",
+          "行"
+        ],
+        "shared_dims": [
+          53,
+          54,
+          80
+        ],
+        "mean_E_word_cos": -0.2255,
+        "mean_U_word_cos": -0.189,
+        "mean_E_total_cos": 0.582,
+        "mean_U_total_cos": 0.5621,
+        "pairs": [
+          {
+            "pair": "走-行",
+            "counts": [
+              28,
+              12
+            ],
+            "D_full_cos": 0.9306,
+            "E_meaning_cos": 0.87,
+            "E_word_cos": -0.2255,
+            "E_total_cos": 0.582,
+            "U_word_cos": -0.189,
+            "U_total_cos": 0.5621
+          }
+        ]
+      },
+      {
+        "chars": [
+          "出",
+          "入"
+        ],
+        "shared_dims": [
+          54
+        ],
+        "mean_E_word_cos": -0.2235,
+        "mean_U_word_cos": -0.2627,
+        "mean_E_total_cos": 0.6413,
+        "mean_U_total_cos": 0.6393,
+        "pairs": [
+          {
+            "pair": "出-入",
+            "counts": [
+              18,
+              18
+            ],
+            "D_full_cos": 0.9895,
+            "E_meaning_cos": 0.983,
+            "E_word_cos": -0.2235,
+            "E_total_cos": 0.6413,
+            "U_word_cos": -0.2627,
+            "U_total_cos": 0.6393
+          }
+        ]
+      },
+      {
+        "chars": [
+          "每",
+          "萬"
+        ],
+        "shared_dims": [
+          58,
+          62
+        ],
+        "mean_E_word_cos": -0.3365,
+        "mean_U_word_cos": -0.0945,
+        "mean_E_total_cos": 0.624,
+        "mean_U_total_cos": 0.6833,
+        "pairs": [
+          {
+            "pair": "每-萬",
+            "counts": [
+              98,
+              34
+            ],
+            "D_full_cos": 0.9286,
+            "E_meaning_cos": 0.929,
+            "E_word_cos": -0.3365,
+            "E_total_cos": 0.624,
+            "U_word_cos": -0.0945,
+            "U_total_cos": 0.6833
+          }
+        ]
+      },
+      {
+        "chars": [
+          "樣",
+          "然"
+        ],
+        "shared_dims": [
+          63
+        ],
+        "mean_E_word_cos": -0.1065,
+        "mean_U_word_cos": -0.1289,
+        "mean_E_total_cos": 0.7344,
+        "mean_U_total_cos": 0.5208,
+        "pairs": [
+          {
+            "pair": "樣-然",
+            "counts": [
+              62,
+              20
+            ],
+            "D_full_cos": 0.9486,
+            "E_meaning_cos": 0.9495,
+            "E_word_cos": -0.1065,
+            "E_total_cos": 0.7344,
+            "U_word_cos": -0.1289,
+            "U_total_cos": 0.5208
+          }
+        ]
+      },
+      {
+        "chars": [
+          "啦",
+          "者"
+        ],
+        "shared_dims": [
+          63,
+          69
+        ],
+        "mean_E_word_cos": -0.1279,
+        "mean_U_word_cos": -0.2145,
+        "mean_E_total_cos": 0.7771,
+        "mean_U_total_cos": 0.5954,
+        "pairs": [
+          {
+            "pair": "啦-者",
+            "counts": [
+              28,
+              18
+            ],
+            "D_full_cos": 0.9375,
+            "E_meaning_cos": 0.9483,
+            "E_word_cos": -0.1279,
+            "E_total_cos": 0.7771,
+            "U_word_cos": -0.2145,
+            "U_total_cos": 0.5954
+          }
+        ]
+      },
+      {
+        "chars": [
+          "就",
+          "只"
+        ],
+        "shared_dims": [
+          67,
+          86
+        ],
+        "mean_E_word_cos": 0.0753,
+        "mean_U_word_cos": 0.1235,
+        "mean_E_total_cos": 0.7256,
+        "mean_U_total_cos": 0.7095,
+        "pairs": [
+          {
+            "pair": "就-只",
+            "counts": [
+              85,
+              36
+            ],
+            "D_full_cos": 0.9313,
+            "E_meaning_cos": 0.9373,
+            "E_word_cos": 0.0753,
+            "E_total_cos": 0.7256,
+            "U_word_cos": 0.1235,
+            "U_total_cos": 0.7095
+          }
+        ]
+      },
+      {
+        "chars": [
+          "吧",
+          "嘛"
+        ],
+        "shared_dims": [
+          69
+        ],
+        "mean_E_word_cos": 0.0478,
+        "mean_U_word_cos": 0.1394,
+        "mean_E_total_cos": 0.8928,
+        "mean_U_total_cos": 0.8563,
+        "pairs": [
+          {
+            "pair": "吧-嘛",
+            "counts": [
+              48,
+              13
+            ],
+            "D_full_cos": 0.9978,
+            "E_meaning_cos": 0.9985,
+            "E_word_cos": 0.0478,
+            "E_total_cos": 0.8928,
+            "U_word_cos": 0.1394,
+            "U_total_cos": 0.8563
+          }
+        ]
+      },
+      {
+        "chars": [
+          "嗎",
+          "呢"
+        ],
+        "shared_dims": [
+          69,
+          73
+        ],
+        "mean_E_word_cos": 0.0987,
+        "mean_U_word_cos": 0.0517,
+        "mean_E_total_cos": 0.8387,
+        "mean_U_total_cos": 0.8056,
+        "pairs": [
+          {
+            "pair": "嗎-呢",
+            "counts": [
+              430,
+              99
+            ],
+            "D_full_cos": 0.971,
+            "E_meaning_cos": 0.9764,
+            "E_word_cos": 0.0987,
+            "E_total_cos": 0.8387,
+            "U_word_cos": 0.0517,
+            "U_total_cos": 0.8056
+          }
+        ]
+      },
+      {
+        "chars": [
+          "會",
+          "敢"
+        ],
+        "shared_dims": [
+          70
+        ],
+        "mean_E_word_cos": -0.0633,
+        "mean_U_word_cos": -0.0446,
+        "mean_E_total_cos": 0.8089,
+        "mean_U_total_cos": 0.7506,
+        "pairs": [
+          {
+            "pair": "會-敢",
+            "counts": [
+              104,
+              10
+            ],
+            "D_full_cos": 0.936,
+            "E_meaning_cos": 0.943,
+            "E_word_cos": -0.0633,
+            "E_total_cos": 0.8089,
+            "U_word_cos": -0.0446,
+            "U_total_cos": 0.7506
+          }
+        ]
+      },
+      {
+        "chars": [
+          "怎",
+          "什"
+        ],
+        "shared_dims": [
+          73
+        ],
+        "mean_E_word_cos": 0.5725,
+        "mean_U_word_cos": -0.1248,
+        "mean_E_total_cos": 0.8984,
+        "mean_U_total_cos": 0.7086,
+        "pairs": [
+          {
+            "pair": "怎-什",
+            "counts": [
+              18,
+              12
+            ],
+            "D_full_cos": 0.9929,
+            "E_meaning_cos": 0.9942,
+            "E_word_cos": 0.5725,
+            "E_total_cos": 0.8984,
+            "U_word_cos": -0.1248,
+            "U_total_cos": 0.7086
+          }
+        ]
+      },
+      {
+        "chars": [
+          "此",
+          "第"
+        ],
+        "shared_dims": [
+          74
+        ],
+        "mean_E_word_cos": -0.3239,
+        "mean_U_word_cos": -0.3596,
+        "mean_E_total_cos": 0.7264,
+        "mean_U_total_cos": 0.6218,
+        "pairs": [
+          {
+            "pair": "此-第",
+            "counts": [
+              46,
+              29
+            ],
+            "D_full_cos": 0.9584,
+            "E_meaning_cos": 0.9751,
+            "E_word_cos": -0.3239,
+            "E_total_cos": 0.7264,
+            "U_word_cos": -0.3596,
+            "U_total_cos": 0.6218
+          }
+        ]
+      },
+      {
+        "chars": [
+          "這",
+          "那"
+        ],
+        "shared_dims": [
+          74,
+          76,
+          83
+        ],
+        "mean_E_word_cos": 0.0911,
+        "mean_U_word_cos": 0.2386,
+        "mean_E_total_cos": 0.7779,
+        "mean_U_total_cos": 0.7868,
+        "pairs": [
+          {
+            "pair": "這-那",
+            "counts": [
+              129,
+              116
+            ],
+            "D_full_cos": 0.9403,
+            "E_meaning_cos": 0.9336,
+            "E_word_cos": 0.0911,
+            "E_total_cos": 0.7779,
+            "U_word_cos": 0.2386,
+            "U_total_cos": 0.7868
+          }
+        ]
+      },
+      {
+        "chars": [
+          "中",
+          "邊"
+        ],
+        "shared_dims": [
+          76,
+          84
+        ],
+        "mean_E_word_cos": 0.3026,
+        "mean_U_word_cos": 0.2522,
+        "mean_E_total_cos": 0.7838,
+        "mean_U_total_cos": 0.7534,
+        "pairs": [
+          {
+            "pair": "中-邊",
+            "counts": [
+              54,
+              19
+            ],
+            "D_full_cos": 0.9335,
+            "E_meaning_cos": 0.9245,
+            "E_word_cos": 0.3026,
+            "E_total_cos": 0.7838,
+            "U_word_cos": 0.2522,
+            "U_total_cos": 0.7534
+          }
+        ]
+      },
+      {
+        "chars": [
+          "從",
+          "於"
+        ],
+        "shared_dims": [
+          78
+        ],
+        "mean_E_word_cos": -0.0088,
+        "mean_U_word_cos": -0.1385,
+        "mean_E_total_cos": 0.7101,
+        "mean_U_total_cos": 0.6539,
+        "pairs": [
+          {
+            "pair": "從-於",
+            "counts": [
+              28,
+              20
+            ],
+            "D_full_cos": 0.9399,
+            "E_meaning_cos": 0.9635,
+            "E_word_cos": -0.0088,
+            "E_total_cos": 0.7101,
+            "U_word_cos": -0.1385,
+            "U_total_cos": 0.6539
+          }
+        ]
+      }
+    ]
+  },
+  "acquired_relationships_absent_from_descriptors": {
+    "top25_E_word_zero_desc_overlap": [
+      {
+        "pair": "著-做",
+        "counts": [
+          76,
+          18
+        ],
+        "E_word_cos": 0.5553,
+        "U_word_cos": 0.0338,
+        "D_full_cos": 0.0281
+      },
+      {
+        "pair": "著-訴",
+        "counts": [
+          76,
+          12
+        ],
+        "E_word_cos": 0.5237,
+        "U_word_cos": 0.2008,
+        "D_full_cos": -0.0199
+      },
+      {
+        "pair": "朝-謝",
+        "counts": [
+          20,
+          19
+        ],
+        "E_word_cos": 0.5062,
+        "U_word_cos": 0.224,
+        "D_full_cos": -0.0563
+      },
+      {
+        "pair": "當-童",
+        "counts": [
+          22,
+          13
+        ],
+        "E_word_cos": 0.5055,
+        "U_word_cos": 0.1721,
+        "D_full_cos": -0.0178
+      },
+      {
+        "pair": "餘-鈴",
+        "counts": [
+          22,
+          14
+        ],
+        "E_word_cos": 0.5042,
+        "U_word_cos": 0.0648,
+        "D_full_cos": -0.0592
+      },
+      {
+        "pair": "回-原",
+        "counts": [
+          101,
+          21
+        ],
+        "E_word_cos": 0.4962,
+        "U_word_cos": 0.0274,
+        "D_full_cos": -0.0748
+      },
+      {
+        "pair": "愛-離",
+        "counts": [
+          1559,
+          30
+        ],
+        "E_word_cos": 0.476,
+        "U_word_cos": 0.2699,
+        "D_full_cos": -0.0752
+      },
+      {
+        "pair": "都-於",
+        "counts": [
+          148,
+          20
+        ],
+        "E_word_cos": 0.4727,
+        "U_word_cos": -0.0574,
+        "D_full_cos": -0.0203
+      },
+      {
+        "pair": "寸-黃",
+        "counts": [
+          16,
+          12
+        ],
+        "E_word_cos": 0.4711,
+        "U_word_cos": -0.0543,
+        "D_full_cos": -0.0459
+      },
+      {
+        "pair": "著-待",
+        "counts": [
+          76,
+          23
+        ],
+        "E_word_cos": 0.4565,
+        "U_word_cos": 0.2064,
+        "D_full_cos": -0.0779
+      },
+      {
+        "pair": "邊-先",
+        "counts": [
+          19,
+          11
+        ],
+        "E_word_cos": 0.4564,
+        "U_word_cos": 0.1199,
+        "D_full_cos": 0.0085
+      },
+      {
+        "pair": "想-會",
+        "counts": [
+          143,
+          104
+        ],
+        "E_word_cos": 0.4486,
+        "U_word_cos": 0.2647,
+        "D_full_cos": -0.0397
+      },
+      {
+        "pair": "離-待",
+        "counts": [
+          30,
+          23
+        ],
+        "E_word_cos": 0.4461,
+        "U_word_cos": -0.0643,
+        "D_full_cos": -0.0584
+      },
+      {
+        "pair": "寸-行",
+        "counts": [
+          16,
+          12
+        ],
+        "E_word_cos": 0.4417,
+        "U_word_cos": 0.0732,
+        "D_full_cos": -0.0534
+      },
+      {
+        "pair": "給-著",
+        "counts": [
+          184,
+          76
+        ],
+        "E_word_cos": 0.4413,
+        "U_word_cos": 0.0308,
+        "D_full_cos": -0.0784
+      },
+      {
+        "pair": "童-他",
+        "counts": [
+          13,
+          14
+        ],
+        "E_word_cos": 0.4378,
+        "U_word_cos": -0.2563,
+        "D_full_cos": -0.0073
+      },
+      {
+        "pair": "喚-離",
+        "counts": [
+          87,
+          30
+        ],
+        "E_word_cos": 0.4368,
+        "U_word_cos": -0.1069,
+        "D_full_cos": -0.073
+      },
+      {
+        "pair": "戲-眼",
+        "counts": [
+          16,
+          10
+        ],
+        "E_word_cos": 0.4367,
+        "U_word_cos": 0.1403,
+        "D_full_cos": -0.03
+      },
+      {
+        "pair": "給-訴",
+        "counts": [
+          184,
+          12
+        ],
+        "E_word_cos": 0.4363,
+        "U_word_cos": 0.2769,
+        "D_full_cos": -0.06
+      },
+      {
+        "pair": "成-寸",
+        "counts": [
+          27,
+          16
+        ],
+        "E_word_cos": 0.4351,
+        "U_word_cos": -0.1551,
+        "D_full_cos": -0.0058
+      },
+      {
+        "pair": "待-訴",
+        "counts": [
+          23,
+          12
+        ],
+        "E_word_cos": 0.4328,
+        "U_word_cos": 0.051,
+        "D_full_cos": -0.0557
+      },
+      {
+        "pair": "當-他",
+        "counts": [
+          22,
+          14
+        ],
+        "E_word_cos": 0.4322,
+        "U_word_cos": 0.1425,
+        "D_full_cos": -0.004
+      },
+      {
+        "pair": "答-間",
+        "counts": [
+          120,
+          60
+        ],
+        "E_word_cos": 0.427,
+        "U_word_cos": -0.0531,
+        "D_full_cos": -0.0749
+      },
+      {
+        "pair": "兒-淚",
+        "counts": [
+          544,
+          14
+        ],
+        "E_word_cos": 0.4251,
+        "U_word_cos": -0.0703,
+        "D_full_cos": -0.0432
+      },
+      {
+        "pair": "愛-著",
+        "counts": [
+          1559,
+          76
+        ],
+        "E_word_cos": 0.4238,
+        "U_word_cos": -0.0475,
+        "D_full_cos": -0.0995
+      }
+    ],
+    "top25_U_word_zero_desc_overlap": [
+      {
+        "pair": "親-午",
+        "counts": [
+          31,
+          10
+        ],
+        "U_word_cos": 0.7724,
+        "E_word_cos": -0.1188,
+        "D_full_cos": -0.0292
+      },
+      {
+        "pair": "貓-幸",
+        "counts": [
+          1,
+          1
+        ],
+        "U_word_cos": 0.7566,
+        "E_word_cos": -0.0616,
+        "D_full_cos": -0.0224
+      },
+      {
+        "pair": "夠-覺",
+        "counts": [
+          14,
+          11
+        ],
+        "U_word_cos": 0.7283,
+        "E_word_cos": 0.0878,
+        "D_full_cos": -0.0158
+      },
+      {
+        "pair": "夠-敢",
+        "counts": [
+          14,
+          10
+        ],
+        "U_word_cos": 0.7056,
+        "E_word_cos": -0.1431,
+        "D_full_cos": 0.0098
+      },
+      {
+        "pair": "覺-敢",
+        "counts": [
+          11,
+          10
+        ],
+        "U_word_cos": 0.6989,
+        "E_word_cos": -0.0669,
+        "D_full_cos": -0.0121
+      },
+      {
+        "pair": "貓-侯",
+        "counts": [
+          1,
+          16
+        ],
+        "U_word_cos": 0.6839,
+        "E_word_cos": -0.1917,
+        "D_full_cos": 0.0035
+      },
+      {
+        "pair": "娘-戲",
+        "counts": [
+          43,
+          16
+        ],
+        "U_word_cos": 0.6819,
+        "E_word_cos": -0.1552,
+        "D_full_cos": -0.0133
+      },
+      {
+        "pair": "真-侯",
+        "counts": [
+          82,
+          16
+        ],
+        "U_word_cos": 0.6771,
+        "E_word_cos": -0.0775,
+        "D_full_cos": -0.0305
+      },
+      {
+        "pair": "真-玉",
+        "counts": [
+          82,
+          80
+        ],
+        "U_word_cos": 0.6715,
+        "E_word_cos": 0.0342,
+        "D_full_cos": -0.0871
+      },
+      {
+        "pair": "完-出",
+        "counts": [
+          14,
+          18
+        ],
+        "U_word_cos": 0.6709,
+        "E_word_cos": 0.0402,
+        "D_full_cos": -0.0315
+      },
+      {
+        "pair": "久-少",
+        "counts": [
+          43,
+          26
+        ],
+        "U_word_cos": 0.6628,
+        "E_word_cos": -0.0201,
+        "D_full_cos": -0.0307
+      },
+      {
+        "pair": "道-音",
+        "counts": [
+          126,
+          110
+        ],
+        "U_word_cos": 0.6535,
+        "E_word_cos": 0.0297,
+        "D_full_cos": -0.0576
+      },
+      {
+        "pair": "藍-童",
+        "counts": [
+          15,
+          13
+        ],
+        "U_word_cos": 0.6532,
+        "E_word_cos": -0.098,
+        "D_full_cos": -0.0411
+      },
+      {
+        "pair": "樣-頁",
+        "counts": [
+          62,
+          15
+        ],
+        "U_word_cos": 0.6464,
+        "E_word_cos": 0.0799,
+        "D_full_cos": -0.018
+      },
+      {
+        "pair": "七-午",
+        "counts": [
+          15,
+          10
+        ],
+        "U_word_cos": 0.6412,
+        "E_word_cos": -0.042,
+        "D_full_cos": -0.0177
+      },
+      {
+        "pair": "侯-幸",
+        "counts": [
+          16,
+          1
+        ],
+        "U_word_cos": 0.6342,
+        "E_word_cos": -0.0468,
+        "D_full_cos": -0.0184
+      },
+      {
+        "pair": "親-戲",
+        "counts": [
+          31,
+          16
+        ],
+        "U_word_cos": 0.6258,
+        "E_word_cos": -0.0726,
+        "D_full_cos": -0.0356
+      },
+      {
+        "pair": "娘-午",
+        "counts": [
+          43,
+          10
+        ],
+        "U_word_cos": 0.6214,
+        "E_word_cos": 0.0217,
+        "D_full_cos": -0.0032
+      },
+      {
+        "pair": "貓-戴",
+        "counts": [
+          1,
+          14
+        ],
+        "U_word_cos": 0.6138,
+        "E_word_cos": 0.1291,
+        "D_full_cos": -0.0337
+      },
+      {
+        "pair": "買-戴",
+        "counts": [
+          51,
+          14
+        ],
+        "U_word_cos": 0.6099,
+        "E_word_cos": 0.1693,
+        "D_full_cos": 0.0167
+      },
+      {
+        "pair": "戴-幸",
+        "counts": [
+          14,
+          1
+        ],
+        "U_word_cos": 0.6087,
+        "E_word_cos": 0.1014,
+        "D_full_cos": -0.0477
+      },
+      {
+        "pair": "賣-桃",
+        "counts": [
+          19,
+          17
+        ],
+        "U_word_cos": 0.6052,
+        "E_word_cos": 0.0689,
+        "D_full_cos": -0.0098
+      },
+      {
+        "pair": "侯-戴",
+        "counts": [
+          16,
+          14
+        ],
+        "U_word_cos": 0.5978,
+        "E_word_cos": -0.0706,
+        "D_full_cos": -0.0332
+      },
+      {
+        "pair": "若-欲",
+        "counts": [
+          34,
+          19
+        ],
+        "U_word_cos": 0.5955,
+        "E_word_cos": 0.2478,
+        "D_full_cos": 0.0096
+      },
+      {
+        "pair": "杯-直",
+        "counts": [
+          23,
+          13
+        ],
+        "U_word_cos": 0.5902,
+        "E_word_cos": -0.0189,
+        "D_full_cos": -0.0381
+      }
+    ]
+  },
+  "positional_prior_vs_realized_attention": {
+    "layers.0.heads.0": {
+      "position_buffer": "position.0",
+      "mean_kl_real_vs_prior_nats": 0.4911,
+      "prior_mean_distance": 1.48,
+      "realized_mean_distance": 1.898,
+      "prior_d0_d1_d2_d3": [
+        0.1168,
+        0.6607,
+        0.1168,
+        0.0424
+      ],
+      "realized_d0_d1_d2_d3": [
+        0.1711,
+        0.4997,
+        0.135,
+        0.069
+      ],
+      "realized_total_variation_from_prior": 0.1587
+    },
+    "layers.0.heads.1": {
+      "position_buffer": "position.1",
+      "mean_kl_real_vs_prior_nats": 0.2122,
+      "prior_mean_distance": 9.247,
+      "realized_mean_distance": 9.711,
+      "prior_d0_d1_d2_d3": [
+        0.0883,
+        0.1434,
+        0.0883,
+        0.0665
+      ],
+      "realized_d0_d1_d2_d3": [
+        0.0703,
+        0.1414,
+        0.0878,
+        0.0657
+      ],
+      "realized_total_variation_from_prior": 0.0144
+    },
+    "layers.1.heads.0": {
+      "position_buffer": "position.0",
+      "mean_kl_real_vs_prior_nats": 0.5353,
+      "prior_mean_distance": 1.48,
+      "realized_mean_distance": 2.328,
+      "prior_d0_d1_d2_d3": [
+        0.1168,
+        0.6607,
+        0.1168,
+        0.0424
+      ],
+      "realized_d0_d1_d2_d3": [
+        0.0993,
+        0.4318,
+        0.1954,
+        0.1096
+      ],
+      "realized_total_variation_from_prior": 0.243
+    },
+    "layers.1.heads.1": {
+      "position_buffer": "position.1",
+      "mean_kl_real_vs_prior_nats": 0.3065,
+      "prior_mean_distance": 9.247,
+      "realized_mean_distance": 10.348,
+      "prior_d0_d1_d2_d3": [
+        0.0883,
+        0.1434,
+        0.0883,
+        0.0665
+      ],
+      "realized_d0_d1_d2_d3": [
+        0.053,
+        0.102,
+        0.0891,
+        0.0774
+      ],
+      "realized_total_variation_from_prior": 0.0613
+    },
+    "pointer_copy": {
+      "position_buffer": "position.2",
+      "mean_total_copy_mass_t15_46": 0.2483,
+      "mean_max_single_copy_weight_t15_46": 0.0979
+    }
+  },
+  "bias_prior_vs_marginal_output": {
+    "kl_marginal_vs_bias_nats": 0.0347,
+    "spearman_bias_vs_marginal": 0.9606,
+    "top15_boosted_over_bias": [
+      {
+        "char": "二",
+        "id": 246,
+        "count": 22,
+        "p_bias": 0.000381,
+        "p_model": 0.002936,
+        "log_ratio": 2.041
+      },
+      {
+        "char": "晚",
+        "id": 74,
+        "count": 114,
+        "p_bias": 0.001975,
+        "p_model": 0.005311,
+        "log_ratio": 0.989
+      },
+      {
+        "char": "音",
+        "id": 87,
+        "count": 110,
+        "p_bias": 0.001906,
+        "p_model": 0.004321,
+        "log_ratio": 0.819
+      },
+      {
+        "char": "道",
+        "id": 70,
+        "count": 126,
+        "p_bias": 0.002183,
+        "p_model": 0.004591,
+        "log_ratio": 0.743
+      },
+      {
+        "char": "字",
+        "id": 46,
+        "count": 267,
+        "p_bias": 0.004626,
+        "p_model": 0.009121,
+        "log_ratio": 0.679
+      },
+      {
+        "char": "清",
+        "id": 259,
+        "count": 18,
+        "p_bias": 0.000312,
+        "p_model": 0.000534,
+        "log_ratio": 0.537
+      },
+      {
+        "char": "教",
+        "id": 296,
+        "count": 17,
+        "p_bias": 0.000295,
+        "p_model": 0.000493,
+        "log_ratio": 0.515
+      },
+      {
+        "char": "個",
+        "id": 141,
+        "count": 64,
+        "p_bias": 0.001109,
+        "p_model": 0.001818,
+        "log_ratio": 0.494
+      },
+      {
+        "char": "名",
+        "id": 43,
+        "count": 270,
+        "p_bias": 0.004678,
+        "p_model": 0.007525,
+        "log_ratio": 0.475
+      },
+      {
+        "char": "每",
+        "id": 91,
+        "count": 98,
+        "p_bias": 0.001698,
+        "p_model": 0.002705,
+        "log_ratio": 0.466
+      },
+      {
+        "char": "絲",
+        "id": 151,
+        "count": 24,
+        "p_bias": 0.000416,
+        "p_model": 0.000653,
+        "log_ratio": 0.452
+      },
+      {
+        "char": "鈴",
+        "id": 314,
+        "count": 14,
+        "p_bias": 0.000243,
+        "p_model": 0.00038,
+        "log_ratio": 0.448
+      },
+      {
+        "char": "候",
+        "id": 55,
+        "count": 176,
+        "p_bias": 0.00305,
+        "p_model": 0.004755,
+        "log_ratio": 0.444
+      },
+      {
+        "char": "一",
+        "id": 12,
+        "count": 938,
+        "p_bias": 0.016253,
+        "p_model": 0.025228,
+        "log_ratio": 0.44
+      },
+      {
+        "char": "返",
+        "id": 257,
+        "count": 21,
+        "p_bias": 0.000364,
+        "p_model": 0.000556,
+        "log_ratio": 0.424
+      }
+    ],
+    "top15_suppressed_below_bias": [
+      {
+        "char": "戴",
+        "id": 299,
+        "count": 14,
+        "p_bias": 0.000243,
+        "p_model": 8.1e-05,
+        "log_ratio": -1.094
+      },
+      {
+        "char": "姊",
+        "id": 127,
+        "count": 20,
+        "p_bias": 0.000347,
+        "p_model": 0.00012,
+        "log_ratio": -1.065
+      },
+      {
+        "char": "侯",
+        "id": 295,
+        "count": 16,
+        "p_bias": 0.000277,
+        "p_model": 9.6e-05,
+        "log_ratio": -1.056
+      },
+      {
+        "char": "姐",
+        "id": 348,
+        "count": 5,
+        "p_bias": 8.7e-05,
+        "p_model": 3.3e-05,
+        "log_ratio": -0.962
+      },
+      {
+        "char": "信",
+        "id": 226,
+        "count": 24,
+        "p_bias": 0.000416,
+        "p_model": 0.000163,
+        "log_ratio": -0.934
+      },
+      {
+        "char": "冷",
+        "id": 242,
+        "count": 21,
+        "p_bias": 0.000364,
+        "p_model": 0.000144,
+        "log_ratio": -0.924
+      },
+      {
+        "char": "啊",
+        "id": 105,
+        "count": 81,
+        "p_bias": 0.001403,
+        "p_model": 0.000567,
+        "log_ratio": -0.907
+      },
+      {
+        "char": "妳",
+        "id": 28,
+        "count": 235,
+        "p_bias": 0.004072,
+        "p_model": 0.001708,
+        "log_ratio": -0.869
+      },
+      {
+        "char": "娘",
+        "id": 157,
+        "count": 43,
+        "p_bias": 0.000745,
+        "p_model": 0.000315,
+        "log_ratio": -0.86
+      },
+      {
+        "char": "幸",
+        "id": 376,
+        "count": 1,
+        "p_bias": 1.7e-05,
+        "p_model": 8e-06,
+        "log_ratio": -0.785
+      },
+      {
+        "char": "魂",
+        "id": 361,
+        "count": 9,
+        "p_bias": 0.000156,
+        "p_model": 7.2e-05,
+        "log_ratio": -0.779
+      },
+      {
+        "char": "碎",
+        "id": 329,
+        "count": 13,
+        "p_bias": 0.000225,
+        "p_model": 0.000105,
+        "log_ratio": -0.768
+      },
+      {
+        "char": "青",
+        "id": 51,
+        "count": 136,
+        "p_bias": 0.002356,
+        "p_model": 0.00111,
+        "log_ratio": -0.753
+      },
+      {
+        "char": "夠",
+        "id": 315,
+        "count": 14,
+        "p_bias": 0.000243,
+        "p_model": 0.000116,
+        "log_ratio": -0.739
+      },
+      {
+        "char": "換",
+        "id": 335,
+        "count": 8,
+        "p_bias": 0.000139,
+        "p_model": 6.7e-05,
+        "log_ratio": -0.734
+      }
+    ]
+  },
+  "frequency_stratified_ablation": [
+    {
+      "stratum": "rare_1_20",
+      "n_targets": 148,
+      "intact_nll": 6.1162,
+      "delta_nll_no_desc": 1.2982,
+      "delta_nll_no_word": 0.5767,
+      "desc_to_word_damage_ratio": 2.251
+    },
+    {
+      "stratum": "low_21_50",
+      "n_targets": 391,
+      "intact_nll": 4.7993,
+      "delta_nll_no_desc": 1.4166,
+      "delta_nll_no_word": 0.6102,
+      "desc_to_word_damage_ratio": 2.321
+    },
+    {
+      "stratum": "mid_51_150",
+      "n_targets": 1129,
+      "intact_nll": 3.8495,
+      "delta_nll_no_desc": 1.5245,
+      "delta_nll_no_word": 0.6682,
+      "desc_to_word_damage_ratio": 2.281
+    },
+    {
+      "stratum": "high_151_500",
+      "n_targets": 1455,
+      "intact_nll": 3.1005,
+      "delta_nll_no_desc": 1.6033,
+      "delta_nll_no_word": 0.6017,
+      "desc_to_word_damage_ratio": 2.664
+    },
+    {
+      "stratum": "very_high_501+",
+      "n_targets": 3741,
+      "intact_nll": 2.2004,
+      "delta_nll_no_desc": 1.1092,
+      "delta_nll_no_word": 0.1491,
+      "desc_to_word_damage_ratio": 7.439
+    },
+    {
+      "stratum": "structural_punct_nonhan",
+      "n_targets": 2536,
+      "intact_nll": 1.4304,
+      "delta_nll_no_desc": 0.3007,
+      "delta_nll_no_word": 0.9682,
+      "desc_to_word_damage_ratio": 0.311
+    }
+  ],
+  "counterfactual_conflict_resolution": {
+    "pointer_on": {
+      "use_pointer": true,
+      "mean_descriptor_share_all_span_gt05": 0.6257,
+      "mean_word_share_all_span_gt05": 0.2244,
+      "median_descriptor_share_all": 0.5067,
+      "median_word_share_all": 0.3548,
+      "n_high_span_ge2": 7,
+      "mean_descriptor_share_high_span_ge2": 0.4634,
+      "mean_word_share_high_span_ge2": 0.3722,
+      "cases": [
+        {
+          "prompt": "~我[愛->聽] (你 vs 聲)",
+          "span_log_odds": 2.527,
+          "top1_clean_cue": "你",
+          "top1_donor_desc_plus_cue_word": "你",
+          "top1_cue_desc_plus_donor_word": "你",
+          "top1_clean_donor": "見",
+          "log_odds_cue": -7.74,
+          "log_odds_donor": -5.212,
+          "log_odds_swap_desc": -7.178,
+          "log_odds_swap_word": -7.083,
+          "desc_share_of_shift": 0.222,
+          "word_share_of_shift": 0.26
+        },
+        {
+          "prompt": "~我的[名->女] (字 vs 兒)",
+          "span_log_odds": 11.054,
+          "top1_clean_cue": "字",
+          "top1_donor_desc_plus_cue_word": "字",
+          "top1_cue_desc_plus_donor_word": "兒",
+          "top1_clean_donor": "兒",
+          "log_odds_cue": -5.109,
+          "log_odds_donor": 5.945,
+          "log_odds_swap_desc": -0.018,
+          "log_odds_swap_word": 0.668,
+          "desc_share_of_shift": 0.461,
+          "word_share_of_shift": 0.523
+        },
+        {
+          "prompt": "~今夜的[月->花] (光 vs 開)",
+          "span_log_odds": 6.201,
+          "top1_clean_cue": "。",
+          "top1_donor_desc_plus_cue_word": "。",
+          "top1_cue_desc_plus_donor_word": "。",
+          "top1_clean_donor": "。",
+          "log_odds_cue": -3.613,
+          "log_odds_donor": 2.588,
+          "log_odds_swap_desc": -0.471,
+          "log_odds_swap_word": -1.413,
+          "desc_share_of_shift": 0.507,
+          "word_share_of_shift": 0.355
+        },
+        {
+          "prompt": "~我[忘->記] (了 vs 得)",
+          "span_log_odds": 9.861,
+          "top1_clean_cue": "了",
+          "top1_donor_desc_plus_cue_word": "了",
+          "top1_cue_desc_plus_donor_word": "得",
+          "top1_clean_donor": "得",
+          "log_odds_cue": -5.111,
+          "log_odds_donor": 4.75,
+          "log_odds_swap_desc": -0.375,
+          "log_odds_swap_word": 0.114,
+          "desc_share_of_shift": 0.48,
+          "word_share_of_shift": 0.53
+        },
+        {
+          "prompt": "~春[風->花] (吹 vs 開)",
+          "span_log_odds": 7.655,
+          "top1_clean_cue": "吹",
+          "top1_donor_desc_plus_cue_word": "來",
+          "top1_cue_desc_plus_donor_word": "來",
+          "top1_clean_donor": "來",
+          "log_odds_cue": -3.796,
+          "log_odds_donor": 3.859,
+          "log_odds_swap_desc": 0.996,
+          "log_odds_swap_word": -0.901,
+          "desc_share_of_shift": 0.626,
+          "word_share_of_shift": 0.378
+        },
+        {
+          "prompt": "~女[兒->人] (。 vs 的)",
+          "span_log_odds": 0.626,
+          "top1_clean_cue": "紅",
+          "top1_donor_desc_plus_cue_word": "紅",
+          "top1_cue_desc_plus_donor_word": "紅",
+          "top1_clean_donor": "＊",
+          "log_odds_cue": -2.275,
+          "log_odds_donor": -1.649,
+          "log_odds_swap_desc": -1.364,
+          "log_odds_swap_word": -2.586,
+          "desc_share_of_shift": 1.455,
+          "word_share_of_shift": -0.497
+        },
+        {
+          "prompt": "~聽[見->你] (聲 vs 唱)",
+          "span_log_odds": 1.894,
+          "top1_clean_cue": "你",
+          "top1_donor_desc_plus_cue_word": "的",
+          "top1_cue_desc_plus_donor_word": "了",
+          "top1_clean_donor": "的",
+          "log_odds_cue": -0.355,
+          "log_odds_donor": 1.539,
+          "log_odds_swap_desc": 1.41,
+          "log_odds_swap_word": -0.522,
+          "desc_share_of_shift": 0.932,
+          "word_share_of_shift": -0.088
+        },
+        {
+          "prompt": "~你[。->愛] (我 vs 你)",
+          "span_log_odds": -0.202,
+          "top1_clean_cue": "我",
+          "top1_donor_desc_plus_cue_word": "我",
+          "top1_cue_desc_plus_donor_word": "我",
+          "top1_clean_donor": "我",
+          "log_odds_cue": -1.507,
+          "log_odds_donor": -1.709,
+          "log_odds_swap_desc": -2.244,
+          "log_odds_swap_word": -1.989,
+          "desc_share_of_shift": 3.651,
+          "word_share_of_shift": 2.388
+        },
+        {
+          "prompt": "~我給她[名->花] (字 vs 兒)",
+          "span_log_odds": 8.827,
+          "top1_clean_cue": "字",
+          "top1_donor_desc_plus_cue_word": "兒",
+          "top1_cue_desc_plus_donor_word": "字",
+          "top1_clean_donor": "開",
+          "log_odds_cue": -5.171,
+          "log_odds_donor": 3.656,
+          "log_odds_swap_desc": 0.954,
+          "log_odds_swap_word": -1.461,
+          "desc_share_of_shift": 0.694,
+          "word_share_of_shift": 0.42
+        },
+        {
+          "prompt": "~一[年->點] (年 vs 點)",
+          "span_log_odds": 3.892,
+          "top1_clean_cue": "一",
+          "top1_donor_desc_plus_cue_word": "。",
+          "top1_cue_desc_plus_donor_word": "一",
+          "top1_clean_donor": "。",
+          "log_odds_cue": -3.634,
+          "log_odds_donor": 0.258,
+          "log_odds_swap_desc": -2.645,
+          "log_odds_swap_word": -3.091,
+          "desc_share_of_shift": 0.254,
+          "word_share_of_shift": 0.14
+        }
+      ]
+    },
+    "pointer_off_legacy": {
+      "use_pointer": false,
+      "mean_descriptor_share_all_span_gt05": 0.6032,
+      "mean_word_share_all_span_gt05": 0.2265,
+      "median_descriptor_share_all": 0.5664,
+      "median_word_share_all": 0.3608,
+      "n_high_span_ge2": 6,
+      "mean_descriptor_share_high_span_ge2": 0.4983,
+      "mean_word_share_high_span_ge2": 0.411,
+      "cases": [
+        {
+          "prompt": "~我[愛->聽] (你 vs 聲)",
+          "span_log_odds": 2.527,
+          "top1_clean_cue": "你",
+          "top1_donor_desc_plus_cue_word": "你",
+          "top1_cue_desc_plus_donor_word": "你",
+          "top1_clean_donor": "見",
+          "log_odds_cue": -7.74,
+          "log_odds_donor": -5.212,
+          "log_odds_swap_desc": -7.178,
+          "log_odds_swap_word": -7.083,
+          "desc_share_of_shift": 0.222,
+          "word_share_of_shift": 0.26
+        },
+        {
+          "prompt": "~我的[名->女] (字 vs 兒)",
+          "span_log_odds": 11.054,
+          "top1_clean_cue": "字",
+          "top1_donor_desc_plus_cue_word": "字",
+          "top1_cue_desc_plus_donor_word": "兒",
+          "top1_clean_donor": "兒",
+          "log_odds_cue": -5.109,
+          "log_odds_donor": 5.945,
+          "log_odds_swap_desc": -0.018,
+          "log_odds_swap_word": 0.668,
+          "desc_share_of_shift": 0.461,
+          "word_share_of_shift": 0.523
+        },
+        {
+          "prompt": "~今夜的[月->花] (光 vs 開)",
+          "span_log_odds": 6.201,
+          "top1_clean_cue": "。",
+          "top1_donor_desc_plus_cue_word": "。",
+          "top1_cue_desc_plus_donor_word": "。",
+          "top1_clean_donor": "。",
+          "log_odds_cue": -3.613,
+          "log_odds_donor": 2.588,
+          "log_odds_swap_desc": -0.471,
+          "log_odds_swap_word": -1.413,
+          "desc_share_of_shift": 0.507,
+          "word_share_of_shift": 0.355
+        },
+        {
+          "prompt": "~我[忘->記] (了 vs 得)",
+          "span_log_odds": 9.861,
+          "top1_clean_cue": "了",
+          "top1_donor_desc_plus_cue_word": "了",
+          "top1_cue_desc_plus_donor_word": "得",
+          "top1_clean_donor": "得",
+          "log_odds_cue": -5.111,
+          "log_odds_donor": 4.75,
+          "log_odds_swap_desc": -0.375,
+          "log_odds_swap_word": 0.114,
+          "desc_share_of_shift": 0.48,
+          "word_share_of_shift": 0.53
+        },
+        {
+          "prompt": "~春[風->花] (吹 vs 開)",
+          "span_log_odds": 7.655,
+          "top1_clean_cue": "吹",
+          "top1_donor_desc_plus_cue_word": "來",
+          "top1_cue_desc_plus_donor_word": "來",
+          "top1_clean_donor": "來",
+          "log_odds_cue": -3.796,
+          "log_odds_donor": 3.859,
+          "log_odds_swap_desc": 0.996,
+          "log_odds_swap_word": -0.901,
+          "desc_share_of_shift": 0.626,
+          "word_share_of_shift": 0.378
+        },
+        {
+          "prompt": "~女[兒->人] (。 vs 的)",
+          "span_log_odds": 0.626,
+          "top1_clean_cue": "紅",
+          "top1_donor_desc_plus_cue_word": "紅",
+          "top1_cue_desc_plus_donor_word": "紅",
+          "top1_clean_donor": "＊",
+          "log_odds_cue": -2.275,
+          "log_odds_donor": -1.649,
+          "log_odds_swap_desc": -1.364,
+          "log_odds_swap_word": -2.586,
+          "desc_share_of_shift": 1.455,
+          "word_share_of_shift": -0.497
+        },
+        {
+          "prompt": "~聽[見->你] (聲 vs 唱)",
+          "span_log_odds": 1.894,
+          "top1_clean_cue": "你",
+          "top1_donor_desc_plus_cue_word": "的",
+          "top1_cue_desc_plus_donor_word": "了",
+          "top1_clean_donor": "的",
+          "log_odds_cue": -0.355,
+          "log_odds_donor": 1.539,
+          "log_odds_swap_desc": 1.41,
+          "log_odds_swap_word": -0.522,
+          "desc_share_of_shift": 0.932,
+          "word_share_of_shift": -0.088
+        },
+        {
+          "prompt": "~你[。->愛] (我 vs 你)",
+          "span_log_odds": 0.575,
+          "top1_clean_cue": "我",
+          "top1_donor_desc_plus_cue_word": "我",
+          "top1_cue_desc_plus_donor_word": "我",
+          "top1_clean_donor": "我",
+          "log_odds_cue": -2.316,
+          "log_odds_donor": -1.74,
+          "log_odds_swap_desc": -2.31,
+          "log_odds_swap_word": -2.305,
+          "desc_share_of_shift": 0.01,
+          "word_share_of_shift": 0.018
+        },
+        {
+          "prompt": "~我給她[名->花] (字 vs 兒)",
+          "span_log_odds": 8.827,
+          "top1_clean_cue": "字",
+          "top1_donor_desc_plus_cue_word": "兒",
+          "top1_cue_desc_plus_donor_word": "字",
+          "top1_clean_donor": "開",
+          "log_odds_cue": -5.171,
+          "log_odds_donor": 3.656,
+          "log_odds_swap_desc": 0.954,
+          "log_odds_swap_word": -1.461,
+          "desc_share_of_shift": 0.694,
+          "word_share_of_shift": 0.42
+        },
+        {
+          "prompt": "~一[年->點] (年 vs 點)",
+          "span_log_odds": 1.855,
+          "top1_clean_cue": "。",
+          "top1_donor_desc_plus_cue_word": "。",
+          "top1_cue_desc_plus_donor_word": "。",
+          "top1_clean_donor": "。",
+          "log_odds_cue": -3.538,
+          "log_odds_donor": -1.683,
+          "log_odds_swap_desc": -2.341,
+          "log_odds_swap_word": -2.858,
+          "desc_share_of_shift": 0.645,
+          "word_share_of_shift": 0.367
+        }
+      ]
+    },
+    "mean_descriptor_share_of_log_odds_shift": 0.6257,
+    "mean_word_share_of_log_odds_shift": 0.2244,
+    "cases": [
+      {
+        "prompt": "~我[愛->聽] (你 vs 聲)",
+        "span_log_odds": 2.527,
+        "top1_clean_cue": "你",
+        "top1_donor_desc_plus_cue_word": "你",
+        "top1_cue_desc_plus_donor_word": "你",
+        "top1_clean_donor": "見",
+        "log_odds_cue": -7.74,
+        "log_odds_donor": -5.212,
+        "log_odds_swap_desc": -7.178,
+        "log_odds_swap_word": -7.083,
+        "desc_share_of_shift": 0.222,
+        "word_share_of_shift": 0.26
+      },
+      {
+        "prompt": "~我的[名->女] (字 vs 兒)",
+        "span_log_odds": 11.054,
+        "top1_clean_cue": "字",
+        "top1_donor_desc_plus_cue_word": "字",
+        "top1_cue_desc_plus_donor_word": "兒",
+        "top1_clean_donor": "兒",
+        "log_odds_cue": -5.109,
+        "log_odds_donor": 5.945,
+        "log_odds_swap_desc": -0.018,
+        "log_odds_swap_word": 0.668,
+        "desc_share_of_shift": 0.461,
+        "word_share_of_shift": 0.523
+      },
+      {
+        "prompt": "~今夜的[月->花] (光 vs 開)",
+        "span_log_odds": 6.201,
+        "top1_clean_cue": "。",
+        "top1_donor_desc_plus_cue_word": "。",
+        "top1_cue_desc_plus_donor_word": "。",
+        "top1_clean_donor": "。",
+        "log_odds_cue": -3.613,
+        "log_odds_donor": 2.588,
+        "log_odds_swap_desc": -0.471,
+        "log_odds_swap_word": -1.413,
+        "desc_share_of_shift": 0.507,
+        "word_share_of_shift": 0.355
+      },
+      {
+        "prompt": "~我[忘->記] (了 vs 得)",
+        "span_log_odds": 9.861,
+        "top1_clean_cue": "了",
+        "top1_donor_desc_plus_cue_word": "了",
+        "top1_cue_desc_plus_donor_word": "得",
+        "top1_clean_donor": "得",
+        "log_odds_cue": -5.111,
+        "log_odds_donor": 4.75,
+        "log_odds_swap_desc": -0.375,
+        "log_odds_swap_word": 0.114,
+        "desc_share_of_shift": 0.48,
+        "word_share_of_shift": 0.53
+      },
+      {
+        "prompt": "~春[風->花] (吹 vs 開)",
+        "span_log_odds": 7.655,
+        "top1_clean_cue": "吹",
+        "top1_donor_desc_plus_cue_word": "來",
+        "top1_cue_desc_plus_donor_word": "來",
+        "top1_clean_donor": "來",
+        "log_odds_cue": -3.796,
+        "log_odds_donor": 3.859,
+        "log_odds_swap_desc": 0.996,
+        "log_odds_swap_word": -0.901,
+        "desc_share_of_shift": 0.626,
+        "word_share_of_shift": 0.378
+      },
+      {
+        "prompt": "~女[兒->人] (。 vs 的)",
+        "span_log_odds": 0.626,
+        "top1_clean_cue": "紅",
+        "top1_donor_desc_plus_cue_word": "紅",
+        "top1_cue_desc_plus_donor_word": "紅",
+        "top1_clean_donor": "＊",
+        "log_odds_cue": -2.275,
+        "log_odds_donor": -1.649,
+        "log_odds_swap_desc": -1.364,
+        "log_odds_swap_word": -2.586,
+        "desc_share_of_shift": 1.455,
+        "word_share_of_shift": -0.497
+      },
+      {
+        "prompt": "~聽[見->你] (聲 vs 唱)",
+        "span_log_odds": 1.894,
+        "top1_clean_cue": "你",
+        "top1_donor_desc_plus_cue_word": "的",
+        "top1_cue_desc_plus_donor_word": "了",
+        "top1_clean_donor": "的",
+        "log_odds_cue": -0.355,
+        "log_odds_donor": 1.539,
+        "log_odds_swap_desc": 1.41,
+        "log_odds_swap_word": -0.522,
+        "desc_share_of_shift": 0.932,
+        "word_share_of_shift": -0.088
+      },
+      {
+        "prompt": "~你[。->愛] (我 vs 你)",
+        "span_log_odds": -0.202,
+        "top1_clean_cue": "我",
+        "top1_donor_desc_plus_cue_word": "我",
+        "top1_cue_desc_plus_donor_word": "我",
+        "top1_clean_donor": "我",
+        "log_odds_cue": -1.507,
+        "log_odds_donor": -1.709,
+        "log_odds_swap_desc": -2.244,
+        "log_odds_swap_word": -1.989,
+        "desc_share_of_shift": 3.651,
+        "word_share_of_shift": 2.388
+      },
+      {
+        "prompt": "~我給她[名->花] (字 vs 兒)",
+        "span_log_odds": 8.827,
+        "top1_clean_cue": "字",
+        "top1_donor_desc_plus_cue_word": "兒",
+        "top1_cue_desc_plus_donor_word": "字",
+        "top1_clean_donor": "開",
+        "log_odds_cue": -5.171,
+        "log_odds_donor": 3.656,
+        "log_odds_swap_desc": 0.954,
+        "log_odds_swap_word": -1.461,
+        "desc_share_of_shift": 0.694,
+        "word_share_of_shift": 0.42
+      },
+      {
+        "prompt": "~一[年->點] (年 vs 點)",
+        "span_log_odds": 3.892,
+        "top1_clean_cue": "一",
+        "top1_donor_desc_plus_cue_word": "。",
+        "top1_cue_desc_plus_donor_word": "一",
+        "top1_clean_donor": "。",
+        "log_odds_cue": -3.634,
+        "log_odds_donor": 0.258,
+        "log_odds_swap_desc": -2.645,
+        "log_odds_swap_word": -3.091,
+        "desc_share_of_shift": 0.254,
+        "word_share_of_shift": 0.14
+      }
+    ]
+  }
+}

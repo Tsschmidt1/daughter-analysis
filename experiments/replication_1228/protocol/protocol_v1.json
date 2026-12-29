@@ -1,0 +1,152 @@
+{
+  "protocol_version": "1.0.0",
+  "created_utc_date": "2026-12-28",
+  "model": {
+    "name": "Daughter (EIM-1) Step 400",
+    "vocab_size": 384,
+    "width": 128,
+    "period": 128,
+    "layers": 2,
+    "heads": 2,
+    "checkpoint_hashes": {
+      "safetensors_file_sha256": "ec811fd76111d1b537377cccab61da297bcb98df77d975e7f584c85c7ecffabb",
+      "config_file_sha256": "c5a3556d39a93c4712d605176bb33ab8f683329bc5bb0343d965327d5c568efa",
+      "canonical_weights_f32_sha256": "f464f2c03915f512449d9179af74137cda1e453f8be42fa3fa276cd4dda1e699",
+      "vocab_sha256": "4af923827e06310b888bb1b931da44d610e246b7ceb101a9c8ab2dd74e2ac792"
+    },
+    "alt_checkpoint_parity": {
+      "canonical_weights_f32_identical": true,
+      "vocab_identical": true,
+      "primary_file_sha256": "ec811fd76111d1b537377cccab61da297bcb98df77d975e7f584c85c7ecffabb",
+      "alt_file_sha256": "7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90",
+      "canonical_weights_f32_sha256": "f464f2c03915f512449d9179af74137cda1e453f8be42fa3fa276cd4dda1e699"
+    }
+  },
+  "precision_and_tolerances": {
+    "reference_dtype": "float64",
+    "deliver_first_dtype": "float64",
+    "bulk_sweep_dtype": "float64_on_gpu_where_fast_else_float32_verified_against_float64",
+    "deterministic_prob_abs_tol": 1e-06,
+    "observed_discrepancies": {
+      "n_test_sequences": 44,
+      "max_abs_prob_diff_daughter_py_vs_engine_cpu64": 4.440892098500626e-16,
+      "max_abs_logprob_diff_daughter_py_vs_engine_cpu64": 5.329070518200751e-15,
+      "max_abs_prob_diff_cpu64_vs_gpu64": 1.4432899320127035e-15,
+      "max_abs_prob_diff_cpu64_vs_gpu32": 2.584322353893498e-07,
+      "max_abs_logprob_diff_cpu64_vs_gpu32": 2.1256308926353995e-06,
+      "max_abs_prob_diff_full_vs_incremental_cpu64": 8.881784197001252e-16,
+      "max_prob_sum_err_from_1_cpu64": 5.551115123125783e-16,
+      "tol_1e_6_pass_cpu64_vs_ref": true,
+      "tol_1e_6_pass_cpu64_vs_gpu64": true,
+      "tol_1e_6_pass_full_vs_incremental": true
+    },
+    "published_pct_comparison_rule": "Compare against exact rounding interval [v - 0.5*10^-d, v + 0.5*10^-d]; never equate rounded agreement with exact agreement."
+  },
+  "indexing_conventions": {
+    "position_t": "Last input index predicting target at t+1 (0-indexed).",
+    "attention_distance_d": "d = t - j; d=1 is key j = t - 1 (invalid at t=0).",
+    "descriptor_coordinate_k": "Row k in W['descriptors'] [128, 384]; k=1 is completely distinct from d=1.",
+    "pointer_and_probs": "Pointer active unless explicitly ablated in 128-coalition screen; raw next-token probabilities (no temperature); repeated copy destinations scatter-added onto vocab tokens; NLL in natural log units (nats).",
+    "punctuation_mask_primary": {
+      "ids": [
+        2,
+        8,
+        18,
+        90
+      ],
+      "chars": [
+        "。",
+        "，",
+        "？",
+        "！"
+      ],
+      "excludes_spaces": true
+    },
+    "original_repo_punctuation_mask": {
+      "ids": [
+        2,
+        8,
+        18,
+        90
+      ],
+      "identical_to_primary": true
+    },
+    "non_han_ids": [
+      0,
+      1,
+      2,
+      6,
+      8,
+      17,
+      18,
+      90
+    ],
+    "han_count": 376
+  },
+  "primary_comparisons_and_definitions": {
+    "compensation_C": "NLL(clamped) - NLL(free) with L0H0 perturbed in both; positive C means adaptive L1H0 computation helps the observed target.",
+    "loss_vs_intact": "Always reported alongside C: NLL(free) - NLL(clean) and NLL(clamped) - NLL(clean).",
+    "joint_loss_interaction_I": "NLL(both off) - NLL(L0 off) - NLL(L1 off) + NLL(clean); kept strictly distinct from response clamping C and Shapley interactions.",
+    "l1h0_clamps": [
+      "clean_output_AV",
+      "clean_A_current_V",
+      "current_A_clean_V"
+    ],
+    "rms_modes": [
+      "normal_rms",
+      "all_rms_frozen_to_clean"
+    ],
+    "baselines_never_pooled": [
+      "zero_ablation",
+      "fixed_disjoint_pos_matched_mean",
+      "han376_pos1_leave_one_out_mean",
+      "length_matched_deranged_donor_3x"
+    ],
+    "uncertainty_method": "Paired cluster bootstrap with >= 2,000 seeded draws over independent parent records in float64; raw case outputs for passages A & B; exact counts for 376-Han / 384-vocab sweeps."
+  },
+  "seeds": {
+    "bootstrap_base": 122800,
+    "sensitivity_48_48_gen": "1228000..1228095",
+    "donor_permutations": [
+      30101,
+      30102,
+      30103
+    ],
+    "phaseB_matched_triplets": 1228200,
+    "phaseC_corruption_5draws": [
+      1228301,
+      1228302,
+      1228303,
+      1228304,
+      1228305
+    ]
+  },
+  "splits": {
+    "generated_600_400": {
+      "path": "protocol/reference_splits/generated_600_400.json",
+      "fingerprint": "c32ce3f73f2ddd43",
+      "n_eval": 600,
+      "n_ref": 400,
+      "n_eval_ref_overlap": 0,
+      "n_eval_dups": 0,
+      "n_ref_dups": 0
+    },
+    "external_400_400": {
+      "path": "protocol/reference_splits/external_400_400.json",
+      "fingerprint": "382c3f96364eaee2",
+      "n_eval": 400,
+      "n_ref": 400,
+      "n_eval_ref_overlap": 0
+    },
+    "sensitivity_48_48": {
+      "path": "protocol/reference_splits/sensitivity_48_48_64char.json",
+      "fingerprint": "8cd29e3be5bb3358",
+      "n_eval": 48,
+      "n_ref": 48,
+      "n_eval_ref_overlap": 0,
+      "total_punct_eval_excl_first": 613,
+      "total_internal_tildes_eval": 146
+    }
+  },
+  "deviations_log": []
+}

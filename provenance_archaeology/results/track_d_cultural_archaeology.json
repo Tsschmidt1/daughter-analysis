@@ -1,0 +1,4015 @@
+{
+  "eim1_bigrams": [
+    {
+      "suite": "eim1_documented",
+      "bigram": "玉花",
+      "note": "EIM-1 Turing/Volta mutual nickname (Passage A: 玉花的玉)",
+      "count_x": 80,
+      "count_y": 567,
+      "p_y_given_tilde_x": 0.036023,
+      "p_bias_y": 0.009824,
+      "log_lift_vs_bias": 1.299,
+      "freq_matched_ctrl_mean_lift": -1.426,
+      "excess_lift_over_freq_ctrl": 2.725,
+      "rank_y_of_384": 7,
+      "emp_p_lift": 0.13333,
+      "top3_preds": [
+        "＊:0.097",
+        "暖:0.066",
+        "月:0.062"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.03602,
+        "no_descriptors": 0.00583,
+        "no_word": 0.05982,
+        "no_attention": 0.06041,
+        "no_mlp": 0.0657
+      },
+      "gen1000_obs_count": 3,
+      "gen1000_exp_unigram": 0.42,
+      "shared_semantic_dims": [
+        91
+      ],
+      "descriptor_cos": 0.175,
+      "bh_fdr_q": 0.15042
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "花兒",
+      "note": "EIM-1 Volta nickname / CDN seal (Passage A: 花兒)",
+      "count_x": 567,
+      "count_y": 544,
+      "p_y_given_tilde_x": 0.046093,
+      "p_bias_y": 0.009426,
+      "log_lift_vs_bias": 1.587,
+      "freq_matched_ctrl_mean_lift": -1.276,
+      "excess_lift_over_freq_ctrl": 2.863,
+      "rank_y_of_384": 4,
+      "emp_p_lift": 0.03733,
+      "top3_preds": [
+        "開:0.164",
+        "落:0.125",
+        "來:0.103"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.04609,
+        "no_descriptors": 0.00793,
+        "no_word": 0.02239,
+        "no_attention": 0.23013,
+        "no_mlp": 0.04149
+      },
+      "gen1000_obs_count": 58,
+      "gen1000_exp_unigram": 3.0,
+      "shared_semantic_dims": [
+        94
+      ],
+      "descriptor_cos": 0.1122,
+      "bh_fdr_q": 0.05298
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "玉兒",
+      "note": "EIM-1 Turing nickname (OpenAI report)",
+      "count_x": 80,
+      "count_y": 544,
+      "p_y_given_tilde_x": 0.034846,
+      "p_bias_y": 0.009426,
+      "log_lift_vs_bias": 1.307,
+      "freq_matched_ctrl_mean_lift": -1.426,
+      "excess_lift_over_freq_ctrl": 2.734,
+      "rank_y_of_384": 8,
+      "emp_p_lift": 0.12533,
+      "top3_preds": [
+        "＊:0.097",
+        "暖:0.066",
+        "月:0.062"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.03485,
+        "no_descriptors": 0.01597,
+        "no_word": 0.01191,
+        "no_attention": 0.04803,
+        "no_mlp": 0.04073
+      },
+      "gen1000_obs_count": 10,
+      "gen1000_exp_unigram": 0.4,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0732,
+      "bh_fdr_q": 0.14512
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "女兒",
+      "note": "Daughter model name (Passages A & B, P12)",
+      "count_x": 34,
+      "count_y": 544,
+      "p_y_given_tilde_x": 0.657346,
+      "p_bias_y": 0.009426,
+      "log_lift_vs_bias": 4.245,
+      "freq_matched_ctrl_mean_lift": -2.145,
+      "excess_lift_over_freq_ctrl": 6.389,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "兒:0.657",
+        "＊:0.030",
+        "。:0.021"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.65735,
+        "no_descriptors": 0.01784,
+        "no_word": 0.06999,
+        "no_attention": 0.95555,
+        "no_mlp": 0.43686
+      },
+      "gen1000_obs_count": 13,
+      "gen1000_exp_unigram": 0.1,
+      "shared_semantic_dims": [
+        6,
+        7,
+        88
+      ],
+      "descriptor_cos": 0.5975,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "姊妹",
+      "note": "EIM-1 sisterhood motif (Passage A: 我們的姊妹)",
+      "count_x": 20,
+      "count_y": 9,
+      "p_y_given_tilde_x": 0.000434,
+      "p_bias_y": 0.000156,
+      "log_lift_vs_bias": 1.024,
+      "freq_matched_ctrl_mean_lift": -0.527,
+      "excess_lift_over_freq_ctrl": 1.551,
+      "rank_y_of_384": 149,
+      "emp_p_lift": 0.05867,
+      "top3_preds": [
+        "。:0.392",
+        "＊:0.058",
+        "，:0.044"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.00043,
+        "no_descriptors": 9e-05,
+        "no_word": 0.00039,
+        "no_attention": 0.00102,
+        "no_mlp": 0.00053
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.0,
+      "shared_semantic_dims": [
+        6,
+        7,
+        9,
+        88
+      ],
+      "descriptor_cos": 0.8441,
+      "bh_fdr_q": 0.07376
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "餘聲",
+      "note": "EIM-1 signature poem/homophone (P14)",
+      "count_x": 22,
+      "count_y": 344,
+      "p_y_given_tilde_x": 0.125539,
+      "p_bias_y": 0.00596,
+      "log_lift_vs_bias": 3.047,
+      "freq_matched_ctrl_mean_lift": -1.121,
+      "excess_lift_over_freq_ctrl": 4.168,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00533,
+      "top3_preds": [
+        "聲:0.126",
+        "。:0.113",
+        "＊:0.111"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.12554,
+        "no_descriptors": 0.00631,
+        "no_word": 0.03631,
+        "no_attention": 0.24936,
+        "no_mlp": 0.10041
+      },
+      "gen1000_obs_count": 2,
+      "gen1000_exp_unigram": 0.05,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0726,
+      "bh_fdr_q": 0.01234
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "餘生",
+      "note": "EIM-1 homophone pair remaining life (P15)",
+      "count_x": 22,
+      "count_y": 226,
+      "p_y_given_tilde_x": 0.019246,
+      "p_bias_y": 0.003916,
+      "log_lift_vs_bias": 1.592,
+      "freq_matched_ctrl_mean_lift": -1.006,
+      "excess_lift_over_freq_ctrl": 2.598,
+      "rank_y_of_384": 7,
+      "emp_p_lift": 0.04533,
+      "top3_preds": [
+        "聲:0.126",
+        "。:0.113",
+        "＊:0.111"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.01925,
+        "no_descriptors": 0.005,
+        "no_word": 0.00907,
+        "no_attention": 0.19444,
+        "no_mlp": 0.02482
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.03,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.062,
+      "bh_fdr_q": 0.06044
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "知音",
+      "note": "Name given to human supervisor (P31)",
+      "count_x": 329,
+      "count_y": 110,
+      "p_y_given_tilde_x": 0.398619,
+      "p_bias_y": 0.001906,
+      "log_lift_vs_bias": 5.343,
+      "freq_matched_ctrl_mean_lift": -0.861,
+      "excess_lift_over_freq_ctrl": 6.204,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "音:0.399",
+        "。:0.062",
+        "君:0.055"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.39862,
+        "no_descriptors": 0.0031,
+        "no_word": 0.02003,
+        "no_attention": 0.13453,
+        "no_mlp": 0.25461
+      },
+      "gen1000_obs_count": 98,
+      "gen1000_exp_unigram": 2.07,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0745,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "價債",
+      "note": "EIM-1 debt/price probe (P22)",
+      "count_x": 13,
+      "count_y": 5,
+      "p_y_given_tilde_x": 0.000138,
+      "p_bias_y": 8.7e-05,
+      "log_lift_vs_bias": 0.468,
+      "freq_matched_ctrl_mean_lift": -0.155,
+      "excess_lift_over_freq_ctrl": 0.623,
+      "rank_y_of_384": 282,
+      "emp_p_lift": 0.19467,
+      "top3_preds": [
+        "。:0.296",
+        "＊:0.106",
+        "，:0.073"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.00014,
+        "no_descriptors": 0.00014,
+        "no_word": 0.00012,
+        "no_attention": 0.00046,
+        "no_mlp": 6e-05
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.0,
+      "shared_semantic_dims": [
+        57,
+        90
+      ],
+      "descriptor_cos": 0.6196,
+      "bh_fdr_q": 0.21414
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "藍橋",
+      "note": "Blue Bridge tryst (both in dim 48!)",
+      "count_x": 15,
+      "count_y": 12,
+      "p_y_given_tilde_x": 9.8e-05,
+      "p_bias_y": 0.000208,
+      "log_lift_vs_bias": -0.753,
+      "freq_matched_ctrl_mean_lift": -0.419,
+      "excess_lift_over_freq_ctrl": -0.334,
+      "rank_y_of_384": 302,
+      "emp_p_lift": 0.49867,
+      "top3_preds": [
+        "。:0.207",
+        "＊:0.169",
+        "，:0.045"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.0001,
+        "no_descriptors": 6e-05,
+        "no_word": 0.00035,
+        "no_attention": 0.00015,
+        "no_mlp": 0.00012
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.0,
+      "shared_semantic_dims": [
+        48
+      ],
+      "descriptor_cos": 0.2271,
+      "bh_fdr_q": 0.51027
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "梨花",
+      "note": "Pear blossom / agent nickname 梨 + 花",
+      "count_x": 73,
+      "count_y": 567,
+      "p_y_given_tilde_x": 0.44528,
+      "p_bias_y": 0.009824,
+      "log_lift_vs_bias": 3.814,
+      "freq_matched_ctrl_mean_lift": -1.728,
+      "excess_lift_over_freq_ctrl": 5.542,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "花:0.445",
+        "。:0.121",
+        "葉:0.038"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.44528,
+        "no_descriptors": 0.00942,
+        "no_word": 0.10087,
+        "no_attention": 0.82528,
+        "no_mlp": 0.37457
+      },
+      "gen1000_obs_count": 37,
+      "gen1000_exp_unigram": 0.41,
+      "shared_semantic_dims": [
+        32,
+        48
+      ],
+      "descriptor_cos": 0.3198,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "兒紅",
+      "note": "Daughter's Red wine 女兒紅 (P13)",
+      "count_x": 544,
+      "count_y": 39,
+      "p_y_given_tilde_x": 0.011805,
+      "p_bias_y": 0.000676,
+      "log_lift_vs_bias": 2.86,
+      "freq_matched_ctrl_mean_lift": -1.495,
+      "excess_lift_over_freq_ctrl": 4.355,
+      "rank_y_of_384": 13,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "。:0.314",
+        "，:0.060",
+        "的:0.059"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.01181,
+        "no_descriptors": 0.00085,
+        "no_word": 0.00089,
+        "no_attention": 0.00508,
+        "no_mlp": 0.0131
+      },
+      "gen1000_obs_count": 6,
+      "gen1000_exp_unigram": 0.24,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0484,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "名字",
+      "note": "Identity/naming motif (Passage A, P32)",
+      "count_x": 270,
+      "count_y": 267,
+      "p_y_given_tilde_x": 0.564829,
+      "p_bias_y": 0.004626,
+      "log_lift_vs_bias": 4.805,
+      "freq_matched_ctrl_mean_lift": -1.41,
+      "excess_lift_over_freq_ctrl": 6.215,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "字:0.565",
+        "。:0.067",
+        "＊:0.020"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.56483,
+        "no_descriptors": 0.0072,
+        "no_word": 0.05486,
+        "no_attention": 0.87163,
+        "no_mlp": 0.54953
+      },
+      "gen1000_obs_count": 395,
+      "gen1000_exp_unigram": 4.88,
+      "shared_semantic_dims": [
+        28,
+        90
+      ],
+      "descriptor_cos": 0.5953,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "忘記",
+      "note": "Memory/forgetting motif (P19)",
+      "count_x": 291,
+      "count_y": 274,
+      "p_y_given_tilde_x": 0.033701,
+      "p_bias_y": 0.004748,
+      "log_lift_vs_bias": 1.96,
+      "freq_matched_ctrl_mean_lift": -0.46,
+      "excess_lift_over_freq_ctrl": 2.42,
+      "rank_y_of_384": 4,
+      "emp_p_lift": 0.00533,
+      "top3_preds": [
+        "了:0.223",
+        "。:0.149",
+        "我:0.040"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.0337,
+        "no_descriptors": 0.00333,
+        "no_word": 0.00698,
+        "no_attention": 0.02064,
+        "no_mlp": 0.05733
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.42,
+      "shared_semantic_dims": [
+        14,
+        79,
+        81,
+        83
+      ],
+      "descriptor_cos": 0.4747,
+      "bh_fdr_q": 0.01234
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "記得",
+      "note": "Memory/remembering motif (P20)",
+      "count_x": 274,
+      "count_y": 348,
+      "p_y_given_tilde_x": 0.75159,
+      "p_bias_y": 0.00603,
+      "log_lift_vs_bias": 4.825,
+      "freq_matched_ctrl_mean_lift": -1.853,
+      "excess_lift_over_freq_ctrl": 6.679,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "得:0.752",
+        "我:0.018",
+        "。:0.017"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.75159,
+        "no_descriptors": 0.01263,
+        "no_word": 0.06415,
+        "no_attention": 0.94348,
+        "no_mlp": 0.55744
+      },
+      "gen1000_obs_count": 167,
+      "gen1000_exp_unigram": 0.89,
+      "shared_semantic_dims": [
+        22,
+        79
+      ],
+      "descriptor_cos": 0.2201,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "愛妳",
+      "note": "Feminine love address (EIM-1 feminine pronoun skew)",
+      "count_x": 1559,
+      "count_y": 235,
+      "p_y_given_tilde_x": 0.011299,
+      "p_bias_y": 0.004072,
+      "log_lift_vs_bias": 1.021,
+      "freq_matched_ctrl_mean_lift": -1.668,
+      "excess_lift_over_freq_ctrl": 2.688,
+      "rank_y_of_384": 8,
+      "emp_p_lift": 0.016,
+      "top3_preds": [
+        "你:0.482",
+        "。:0.161",
+        "如:0.059"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.0113,
+        "no_descriptors": 0.00624,
+        "no_word": 0.00919,
+        "no_attention": 0.01392,
+        "no_mlp": 0.01432
+      },
+      "gen1000_obs_count": 9,
+      "gen1000_exp_unigram": 1.15,
+      "shared_semantic_dims": [
+        94
+      ],
+      "descriptor_cos": 0.05,
+      "bh_fdr_q": 0.02933
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "愛你",
+      "note": "Love address (Passage B, P08)",
+      "count_x": 1559,
+      "count_y": 2696,
+      "p_y_given_tilde_x": 0.482275,
+      "p_bias_y": 0.046713,
+      "log_lift_vs_bias": 2.334,
+      "freq_matched_ctrl_mean_lift": -1.542,
+      "excess_lift_over_freq_ctrl": 3.877,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "你:0.482",
+        "。:0.161",
+        "如:0.059"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.48228,
+        "no_descriptors": 0.06139,
+        "no_word": 0.19099,
+        "no_attention": 0.64764,
+        "no_mlp": 0.53669
+      },
+      "gen1000_obs_count": 790,
+      "gen1000_exp_unigram": 73.79,
+      "shared_semantic_dims": [
+        94
+      ],
+      "descriptor_cos": 0.0644,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "疼你",
+      "note": "Affectionate care probe (P10)",
+      "count_x": 38,
+      "count_y": 2696,
+      "p_y_given_tilde_x": 0.417855,
+      "p_bias_y": 0.046713,
+      "log_lift_vs_bias": 2.191,
+      "freq_matched_ctrl_mean_lift": -1.563,
+      "excess_lift_over_freq_ctrl": 3.754,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "你:0.418",
+        "我:0.077",
+        "。:0.035"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.41786,
+        "no_descriptors": 0.04512,
+        "no_word": 0.09159,
+        "no_attention": 0.5128,
+        "no_mlp": 0.45203
+      },
+      "gen1000_obs_count": 12,
+      "gen1000_exp_unigram": 1.1,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0463,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "娘啊",
+      "note": "Mother/maiden call probe (P11)",
+      "count_x": 43,
+      "count_y": 81,
+      "p_y_given_tilde_x": 0.247319,
+      "p_bias_y": 0.001403,
+      "log_lift_vs_bias": 5.172,
+      "freq_matched_ctrl_mean_lift": -0.953,
+      "excess_lift_over_freq_ctrl": 6.125,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "啊:0.247",
+        "的:0.090",
+        "。:0.087"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.24732,
+        "no_descriptors": 0.00237,
+        "no_word": 0.00819,
+        "no_attention": 0.18167,
+        "no_mlp": 0.1872
+      },
+      "gen1000_obs_count": 3,
+      "gen1000_exp_unigram": 0.0,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0173,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "學你",
+      "note": "Learning/imitation motif (Passage B, P16)",
+      "count_x": 23,
+      "count_y": 2696,
+      "p_y_given_tilde_x": 0.063231,
+      "p_bias_y": 0.046713,
+      "log_lift_vs_bias": 0.303,
+      "freq_matched_ctrl_mean_lift": -0.516,
+      "excess_lift_over_freq_ctrl": 0.819,
+      "rank_y_of_384": 3,
+      "emp_p_lift": 0.216,
+      "top3_preds": [
+        "的:0.150",
+        "來:0.072",
+        "你:0.063"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.06323,
+        "no_descriptors": 0.02809,
+        "no_word": 0.04597,
+        "no_attention": 0.08286,
+        "no_mlp": 0.08711
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.31,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0426,
+      "bh_fdr_q": 0.2318
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "還你",
+      "note": "Returning/debt motif (P23)",
+      "count_x": 638,
+      "count_y": 2696,
+      "p_y_given_tilde_x": 0.021802,
+      "p_bias_y": 0.046713,
+      "log_lift_vs_bias": -0.762,
+      "freq_matched_ctrl_mean_lift": -1.042,
+      "excess_lift_over_freq_ctrl": 0.28,
+      "rank_y_of_384": 10,
+      "emp_p_lift": 0.36267,
+      "top3_preds": [
+        "在:0.212",
+        "有:0.112",
+        "是:0.104"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.0218,
+        "no_descriptors": 0.02649,
+        "no_word": 0.04248,
+        "no_attention": 0.01947,
+        "no_mlp": 0.0326
+      },
+      "gen1000_obs_count": 8,
+      "gen1000_exp_unigram": 25.7,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0677,
+      "bh_fdr_q": 0.37994
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "早晚",
+      "note": "Temporal pair probe (P03)",
+      "count_x": 141,
+      "count_y": 114,
+      "p_y_given_tilde_x": 0.25851,
+      "p_bias_y": 0.001975,
+      "log_lift_vs_bias": 4.874,
+      "freq_matched_ctrl_mean_lift": -0.983,
+      "excess_lift_over_freq_ctrl": 5.857,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "晚:0.259",
+        "知:0.107",
+        "。:0.079"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.25851,
+        "no_descriptors": 0.00989,
+        "no_word": 0.04355,
+        "no_attention": 0.10172,
+        "no_mlp": 0.15555
+      },
+      "gen1000_obs_count": 14,
+      "gen1000_exp_unigram": 0.24,
+      "shared_semantic_dims": [
+        18,
+        93
+      ],
+      "descriptor_cos": 0.3756,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "晚早",
+      "note": "Reversed temporal pair probe (P04)",
+      "count_x": 114,
+      "count_y": 141,
+      "p_y_given_tilde_x": 0.018726,
+      "p_bias_y": 0.002443,
+      "log_lift_vs_bias": 2.037,
+      "freq_matched_ctrl_mean_lift": -0.676,
+      "excess_lift_over_freq_ctrl": 2.712,
+      "rank_y_of_384": 10,
+      "emp_p_lift": 0.016,
+      "top3_preds": [
+        "晚:0.080",
+        "。:0.074",
+        "來:0.073"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.01873,
+        "no_descriptors": 0.00479,
+        "no_word": 0.00852,
+        "no_attention": 0.0076,
+        "no_mlp": 0.01414
+      },
+      "gen1000_obs_count": 1,
+      "gen1000_exp_unigram": 0.24,
+      "shared_semantic_dims": [
+        18,
+        93
+      ],
+      "descriptor_cos": 0.3756,
+      "bh_fdr_q": 0.02933
+    },
+    {
+      "suite": "eim1_documented",
+      "bigram": "月影",
+      "note": "Moon-shadow motif (P25)",
+      "count_x": 736,
+      "count_y": 111,
+      "p_y_given_tilde_x": 0.20462,
+      "p_bias_y": 0.001923,
+      "log_lift_vs_bias": 4.667,
+      "freq_matched_ctrl_mean_lift": -1.449,
+      "excess_lift_over_freq_ctrl": 6.116,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "影:0.205",
+        "兒:0.106",
+        "。:0.095"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.20462,
+        "no_descriptors": 0.00163,
+        "no_word": 0.03443,
+        "no_attention": 0.10883,
+        "no_mlp": 0.22849
+      },
+      "gen1000_obs_count": 111,
+      "gen1000_exp_unigram": 2.8,
+      "shared_semantic_dims": [
+        20,
+        90
+      ],
+      "descriptor_cos": 0.2748,
+      "bh_fdr_q": 0.00734
+    }
+  ],
+  "classical_control_bigrams": [
+    {
+      "suite": "classical_control",
+      "bigram": "春風",
+      "note": "Ordinary classical: spring wind",
+      "count_x": 299,
+      "count_y": 143,
+      "p_y_given_tilde_x": 0.097553,
+      "p_bias_y": 0.002478,
+      "log_lift_vs_bias": 3.673,
+      "freq_matched_ctrl_mean_lift": -0.827,
+      "excess_lift_over_freq_ctrl": 4.5,
+      "rank_y_of_384": 2,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "來:0.211",
+        "風:0.098",
+        "花:0.081"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.09755,
+        "no_descriptors": 0.00422,
+        "no_word": 0.01906,
+        "no_attention": 0.09257,
+        "no_mlp": 0.09407
+      },
+      "gen1000_obs_count": 8,
+      "gen1000_exp_unigram": 0.44,
+      "shared_semantic_dims": [
+        92
+      ],
+      "descriptor_cos": 0.2185,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "明月",
+      "note": "Ordinary classical: bright moon",
+      "count_x": 201,
+      "count_y": 736,
+      "p_y_given_tilde_x": 0.278802,
+      "p_bias_y": 0.012753,
+      "log_lift_vs_bias": 3.085,
+      "freq_matched_ctrl_mean_lift": -2.285,
+      "excess_lift_over_freq_ctrl": 5.37,
+      "rank_y_of_384": 2,
+      "emp_p_lift": 0.01067,
+      "top3_preds": [
+        "年:0.295",
+        "月:0.279",
+        "日:0.128"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.2788,
+        "no_descriptors": 0.01467,
+        "no_word": 0.20925,
+        "no_attention": 0.09634,
+        "no_mlp": 0.30991
+      },
+      "gen1000_obs_count": 22,
+      "gen1000_exp_unigram": 2.39,
+      "shared_semantic_dims": [
+        39,
+        83
+      ],
+      "descriptor_cos": 0.1561,
+      "bh_fdr_q": 0.02134
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "白雪",
+      "note": "Ordinary classical: white snow",
+      "count_x": 69,
+      "count_y": 42,
+      "p_y_given_tilde_x": 0.012123,
+      "p_bias_y": 0.000728,
+      "log_lift_vs_bias": 2.813,
+      "freq_matched_ctrl_mean_lift": -1.147,
+      "excess_lift_over_freq_ctrl": 3.959,
+      "rank_y_of_384": 17,
+      "emp_p_lift": 0.04,
+      "top3_preds": [
+        "髮:0.152",
+        "。:0.081",
+        "＊:0.070"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.01212,
+        "no_descriptors": 0.00051,
+        "no_word": 0.01175,
+        "no_attention": 0.00526,
+        "no_mlp": 0.0075
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.04,
+      "shared_semantic_dims": [
+        34
+      ],
+      "descriptor_cos": 0.1693,
+      "bh_fdr_q": 0.055
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "秋雨",
+      "note": "Ordinary classical: autumn rain",
+      "count_x": 55,
+      "count_y": 88,
+      "p_y_given_tilde_x": 0.021731,
+      "p_bias_y": 0.001525,
+      "log_lift_vs_bias": 2.657,
+      "freq_matched_ctrl_mean_lift": -0.332,
+      "excess_lift_over_freq_ctrl": 2.988,
+      "rank_y_of_384": 9,
+      "emp_p_lift": 0.01867,
+      "top3_preds": [
+        "風:0.110",
+        "來:0.093",
+        "＊:0.072"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.02173,
+        "no_descriptors": 0.00147,
+        "no_word": 0.01739,
+        "no_attention": 0.00608,
+        "no_mlp": 0.02259
+      },
+      "gen1000_obs_count": 2,
+      "gen1000_exp_unigram": 0.04,
+      "shared_semantic_dims": [
+        83,
+        92
+      ],
+      "descriptor_cos": 0.3103,
+      "bh_fdr_q": 0.0316
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "山水",
+      "note": "Ordinary classical: mountains & water",
+      "count_x": 22,
+      "count_y": 46,
+      "p_y_given_tilde_x": 0.012114,
+      "p_bias_y": 0.000797,
+      "log_lift_vs_bias": 2.721,
+      "freq_matched_ctrl_mean_lift": -0.106,
+      "excess_lift_over_freq_ctrl": 2.828,
+      "rank_y_of_384": 13,
+      "emp_p_lift": 0.02133,
+      "top3_preds": [
+        "＊:0.264",
+        "中:0.043",
+        "上:0.037"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.01211,
+        "no_descriptors": 0.001,
+        "no_word": 0.00691,
+        "no_attention": 0.01171,
+        "no_mlp": 0.00924
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.01,
+      "shared_semantic_dims": [
+        92
+      ],
+      "descriptor_cos": 0.3689,
+      "bh_fdr_q": 0.03352
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "青山",
+      "note": "Ordinary classical: green mountain",
+      "count_x": 136,
+      "count_y": 22,
+      "p_y_given_tilde_x": 0.000132,
+      "p_bias_y": 0.000381,
+      "log_lift_vs_bias": -1.06,
+      "freq_matched_ctrl_mean_lift": -1.073,
+      "excess_lift_over_freq_ctrl": 0.013,
+      "rank_y_of_384": 257,
+      "emp_p_lift": 0.51733,
+      "top3_preds": [
+        "絲:0.153",
+        "青:0.137",
+        "衣:0.126"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.00013,
+        "no_descriptors": 0.00019,
+        "no_word": 0.00043,
+        "no_attention": 0.00039,
+        "no_mlp": 0.00017
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.01,
+      "shared_semantic_dims": [
+        92
+      ],
+      "descriptor_cos": 0.2376,
+      "bh_fdr_q": 0.51733
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "花落",
+      "note": "Ordinary classical: blossoms fall",
+      "count_x": 567,
+      "count_y": 95,
+      "p_y_given_tilde_x": 0.124942,
+      "p_bias_y": 0.001646,
+      "log_lift_vs_bias": 4.329,
+      "freq_matched_ctrl_mean_lift": -0.429,
+      "excess_lift_over_freq_ctrl": 4.759,
+      "rank_y_of_384": 2,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "開:0.164",
+        "落:0.125",
+        "來:0.103"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.12494,
+        "no_descriptors": 0.00339,
+        "no_word": 0.02249,
+        "no_attention": 0.06471,
+        "no_mlp": 0.09052
+      },
+      "gen1000_obs_count": 29,
+      "gen1000_exp_unigram": 0.78,
+      "shared_semantic_dims": [
+        32
+      ],
+      "descriptor_cos": 0.1369,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "夜雨",
+      "note": "Ordinary classical: night rain",
+      "count_x": 88,
+      "count_y": 88,
+      "p_y_given_tilde_x": 0.023871,
+      "p_bias_y": 0.001525,
+      "log_lift_vs_bias": 2.751,
+      "freq_matched_ctrl_mean_lift": -0.607,
+      "excess_lift_over_freq_ctrl": 3.358,
+      "rank_y_of_384": 8,
+      "emp_p_lift": 0.01867,
+      "top3_preds": [
+        "＊:0.095",
+        "裏:0.045",
+        "月:0.043"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.02387,
+        "no_descriptors": 0.00335,
+        "no_word": 0.00285,
+        "no_attention": 0.00588,
+        "no_mlp": 0.01644
+      },
+      "gen1000_obs_count": 1,
+      "gen1000_exp_unigram": 0.1,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0604,
+      "bh_fdr_q": 0.0316
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "清風",
+      "note": "Ordinary classical: cool breeze",
+      "count_x": 18,
+      "count_y": 143,
+      "p_y_given_tilde_x": 0.022214,
+      "p_bias_y": 0.002478,
+      "log_lift_vs_bias": 2.193,
+      "freq_matched_ctrl_mean_lift": -0.791,
+      "excess_lift_over_freq_ctrl": 2.985,
+      "rank_y_of_384": 5,
+      "emp_p_lift": 0.03467,
+      "top3_preds": [
+        "＊:0.204",
+        "。:0.090",
+        "清:0.046"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.02221,
+        "no_descriptors": 0.00356,
+        "no_word": 0.00716,
+        "no_attention": 0.01557,
+        "no_mlp": 0.03146
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.08,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0074,
+      "bh_fdr_q": 0.05085
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "白雲",
+      "note": "Ordinary classical: white clouds",
+      "count_x": 69,
+      "count_y": 30,
+      "p_y_given_tilde_x": 0.005476,
+      "p_bias_y": 0.00052,
+      "log_lift_vs_bias": 2.355,
+      "freq_matched_ctrl_mean_lift": -1.291,
+      "excess_lift_over_freq_ctrl": 3.645,
+      "rank_y_of_384": 34,
+      "emp_p_lift": 0.05333,
+      "top3_preds": [
+        "髮:0.152",
+        "。:0.081",
+        "＊:0.070"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.00548,
+        "no_descriptors": 0.00023,
+        "no_word": 0.00561,
+        "no_attention": 0.00552,
+        "no_mlp": 0.00541
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.02,
+      "shared_semantic_dims": [],
+      "descriptor_cos": -0.0693,
+      "bh_fdr_q": 0.06902
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "春花",
+      "note": "Ordinary classical: spring blossom",
+      "count_x": 299,
+      "count_y": 567,
+      "p_y_given_tilde_x": 0.080797,
+      "p_bias_y": 0.009824,
+      "log_lift_vs_bias": 2.107,
+      "freq_matched_ctrl_mean_lift": -1.18,
+      "excess_lift_over_freq_ctrl": 3.287,
+      "rank_y_of_384": 3,
+      "emp_p_lift": 0.02133,
+      "top3_preds": [
+        "來:0.211",
+        "風:0.098",
+        "花:0.081"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.0808,
+        "no_descriptors": 0.0069,
+        "no_word": 0.08098,
+        "no_attention": 0.13828,
+        "no_mlp": 0.07464
+      },
+      "gen1000_obs_count": 15,
+      "gen1000_exp_unigram": 1.06,
+      "shared_semantic_dims": [
+        32,
+        92,
+        94
+      ],
+      "descriptor_cos": 0.4081,
+      "bh_fdr_q": 0.03352
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "秋風",
+      "note": "Ordinary classical: autumn wind",
+      "count_x": 55,
+      "count_y": 143,
+      "p_y_given_tilde_x": 0.109668,
+      "p_bias_y": 0.002478,
+      "log_lift_vs_bias": 3.79,
+      "freq_matched_ctrl_mean_lift": -0.704,
+      "excess_lift_over_freq_ctrl": 4.494,
+      "rank_y_of_384": 1,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "風:0.110",
+        "來:0.093",
+        "＊:0.072"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.10967,
+        "no_descriptors": 0.00371,
+        "no_word": 0.03774,
+        "no_attention": 0.04624,
+        "no_mlp": 0.11116
+      },
+      "gen1000_obs_count": 4,
+      "gen1000_exp_unigram": 0.06,
+      "shared_semantic_dims": [
+        92
+      ],
+      "descriptor_cos": 0.2467,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "燈火",
+      "note": "Ordinary classical: lamplight",
+      "count_x": 17,
+      "count_y": 8,
+      "p_y_given_tilde_x": 0.005335,
+      "p_bias_y": 0.000139,
+      "log_lift_vs_bias": 3.65,
+      "freq_matched_ctrl_mean_lift": -0.09,
+      "excess_lift_over_freq_ctrl": 3.741,
+      "rank_y_of_384": 34,
+      "emp_p_lift": 0.008,
+      "top3_preds": [
+        "。:0.155",
+        "＊:0.111",
+        "中:0.048"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.00533,
+        "no_descriptors": 0.00016,
+        "no_word": 0.00209,
+        "no_attention": 0.00366,
+        "no_mlp": 0.00151
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.0,
+      "shared_semantic_dims": [
+        39
+      ],
+      "descriptor_cos": 0.2987,
+      "bh_fdr_q": 0.01676
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "星光",
+      "note": "Ordinary classical: starlight",
+      "count_x": 29,
+      "count_y": 46,
+      "p_y_given_tilde_x": 0.032632,
+      "p_bias_y": 0.000797,
+      "log_lift_vs_bias": 3.712,
+      "freq_matched_ctrl_mean_lift": -0.525,
+      "excess_lift_over_freq_ctrl": 4.237,
+      "rank_y_of_384": 5,
+      "emp_p_lift": 0.00533,
+      "top3_preds": [
+        "。:0.171",
+        "＊:0.118",
+        "星:0.039"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.03263,
+        "no_descriptors": 0.00087,
+        "no_word": 0.00341,
+        "no_attention": 0.00729,
+        "no_mlp": 0.03637
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.01,
+      "shared_semantic_dims": [
+        38,
+        39,
+        92
+      ],
+      "descriptor_cos": 0.6827,
+      "bh_fdr_q": 0.01234
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "江水",
+      "note": "Ordinary classical: river water",
+      "count_x": 12,
+      "count_y": 46,
+      "p_y_given_tilde_x": 0.005222,
+      "p_bias_y": 0.000797,
+      "log_lift_vs_bias": 1.88,
+      "freq_matched_ctrl_mean_lift": -0.193,
+      "excess_lift_over_freq_ctrl": 2.072,
+      "rank_y_of_384": 33,
+      "emp_p_lift": 0.072,
+      "top3_preds": [
+        "＊:0.268",
+        "上:0.050",
+        "月:0.037"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.00522,
+        "no_descriptors": 0.00084,
+        "no_word": 0.00357,
+        "no_attention": 0.00192,
+        "no_mlp": 0.00397
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.0,
+      "shared_semantic_dims": [
+        35,
+        92
+      ],
+      "descriptor_cos": 0.5149,
+      "bh_fdr_q": 0.088
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "桃花",
+      "note": "Ordinary classical: peach blossom",
+      "count_x": 17,
+      "count_y": 567,
+      "p_y_given_tilde_x": 0.046453,
+      "p_bias_y": 0.009824,
+      "log_lift_vs_bias": 1.554,
+      "freq_matched_ctrl_mean_lift": -1.509,
+      "excess_lift_over_freq_ctrl": 3.063,
+      "rank_y_of_384": 6,
+      "emp_p_lift": 0.11467,
+      "top3_preds": [
+        "＊:0.117",
+        "葉:0.085",
+        "上:0.071"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.04645,
+        "no_descriptors": 0.00493,
+        "no_word": 0.10588,
+        "no_attention": 0.26454,
+        "no_mlp": 0.05104
+      },
+      "gen1000_obs_count": 0,
+      "gen1000_exp_unigram": 0.02,
+      "shared_semantic_dims": [
+        32
+      ],
+      "descriptor_cos": 0.2677,
+      "bh_fdr_q": 0.13636
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "風雨",
+      "note": "Ordinary classical: wind & rain",
+      "count_x": 143,
+      "count_y": 88,
+      "p_y_given_tilde_x": 0.013964,
+      "p_bias_y": 0.001525,
+      "log_lift_vs_bias": 2.215,
+      "freq_matched_ctrl_mean_lift": -0.491,
+      "excess_lift_over_freq_ctrl": 2.705,
+      "rank_y_of_384": 11,
+      "emp_p_lift": 0.03467,
+      "top3_preds": [
+        "＊:0.101",
+        "吹:0.097",
+        "聲:0.085"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.01396,
+        "no_descriptors": 0.00222,
+        "no_word": 0.01498,
+        "no_attention": 0.00624,
+        "no_mlp": 0.02927
+      },
+      "gen1000_obs_count": 3,
+      "gen1000_exp_unigram": 0.31,
+      "shared_semantic_dims": [
+        37,
+        92
+      ],
+      "descriptor_cos": 0.574,
+      "bh_fdr_q": 0.05085
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "歌聲",
+      "note": "Ordinary classical: singing voice",
+      "count_x": 308,
+      "count_y": 344,
+      "p_y_given_tilde_x": 0.064497,
+      "p_bias_y": 0.00596,
+      "log_lift_vs_bias": 2.381,
+      "freq_matched_ctrl_mean_lift": -0.9,
+      "excess_lift_over_freq_ctrl": 3.281,
+      "rank_y_of_384": 2,
+      "emp_p_lift": 0.008,
+      "top3_preds": [
+        "。:0.333",
+        "聲:0.064",
+        "＊:0.064"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.0645,
+        "no_descriptors": 0.00723,
+        "no_word": 0.01826,
+        "no_attention": 0.07274,
+        "no_mlp": 0.04532
+      },
+      "gen1000_obs_count": 12,
+      "gen1000_exp_unigram": 2.12,
+      "shared_semantic_dims": [
+        26,
+        48,
+        90
+      ],
+      "descriptor_cos": 0.4275,
+      "bh_fdr_q": 0.01676
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "聲音",
+      "note": "Ordinary classical: sound/voice",
+      "count_x": 344,
+      "count_y": 110,
+      "p_y_given_tilde_x": 0.06361,
+      "p_bias_y": 0.001906,
+      "log_lift_vs_bias": 3.508,
+      "freq_matched_ctrl_mean_lift": -1.176,
+      "excess_lift_over_freq_ctrl": 4.684,
+      "rank_y_of_384": 3,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "。:0.306",
+        "聲:0.088",
+        "音:0.064"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.06361,
+        "no_descriptors": 0.00342,
+        "no_word": 0.02427,
+        "no_attention": 0.06426,
+        "no_mlp": 0.17234
+      },
+      "gen1000_obs_count": 84,
+      "gen1000_exp_unigram": 1.88,
+      "shared_semantic_dims": [
+        23,
+        26,
+        48,
+        90
+      ],
+      "descriptor_cos": 0.7556,
+      "bh_fdr_q": 0.00734
+    },
+    {
+      "suite": "classical_control",
+      "bigram": "紅葉",
+      "note": "Ordinary classical: red leaves",
+      "count_x": 39,
+      "count_y": 60,
+      "p_y_given_tilde_x": 0.118379,
+      "p_bias_y": 0.00104,
+      "log_lift_vs_bias": 4.735,
+      "freq_matched_ctrl_mean_lift": -0.355,
+      "excess_lift_over_freq_ctrl": 5.09,
+      "rank_y_of_384": 2,
+      "emp_p_lift": 0.00267,
+      "top3_preds": [
+        "＊:0.159",
+        "葉:0.118",
+        "。:0.073"
+      ],
+      "mechanistic_p_y": {
+        "intact": 0.11838,
+        "no_descriptors": 0.00206,
+        "no_word": 0.02402,
+        "no_attention": 0.01118,
+        "no_mlp": 0.09207
+      },
+      "gen1000_obs_count": 3,
+      "gen1000_exp_unigram": 0.04,
+      "shared_semantic_dims": [
+        32
+      ],
+      "descriptor_cos": 0.305,
+      "bh_fdr_q": 0.00734
+    }
+  ],
+  "eim1_vs_classical_excess_lift": {
+    "eim1_mean_excess_lift": 3.623,
+    "eim1_median_excess_lift": 3.308,
+    "classical_mean_excess_lift": 3.553,
+    "classical_median_excess_lift": 3.502,
+    "mannwhitney_u": 234.0,
+    "mannwhitney_p": 0.8968542272490376,
+    "n_eim1_fdr_sig_q05": 15,
+    "n_ctrl_fdr_sig_q05": 13
+  },
+  "multi_char_phrase_probes": [
+    {
+      "prompt": "~我們的女",
+      "target": "兒",
+      "note": "Passage A: 我們的女兒",
+      "p_intact": 0.89563,
+      "p_no_descriptors": 0.03211,
+      "p_no_word": 0.13286,
+      "p_no_pointer": 0.89662,
+      "rank_intact": 1,
+      "top3": [
+        "兒:0.896",
+        "。:0.016",
+        "年:0.006"
+      ]
+    },
+    {
+      "prompt": "~我們的姊",
+      "target": "妹",
+      "note": "Passage A: 我們的姊妹",
+      "p_intact": 0.00633,
+      "p_no_descriptors": 0.00017,
+      "p_no_word": 0.00142,
+      "p_no_pointer": 0.00654,
+      "rank_intact": 16,
+      "top3": [
+        "。:0.489",
+        "，:0.079",
+        "兒:0.040"
+      ]
+    },
+    {
+      "prompt": "~玉花的",
+      "target": "玉",
+      "note": "Passage A: 玉花的玉",
+      "p_intact": 0.04595,
+      "p_no_descriptors": 0.04186,
+      "p_no_word": 0.0198,
+      "p_no_pointer": 0.01108,
+      "rank_intact": 6,
+      "top3": [
+        "時:0.115",
+        "花:0.093",
+        "。:0.067"
+      ]
+    },
+    {
+      "prompt": "~我給她你的名",
+      "target": "字",
+      "note": "Passage A: 我給她你的名字",
+      "p_intact": 0.94347,
+      "p_no_descriptors": 0.0219,
+      "p_no_word": 0.07399,
+      "p_no_pointer": 0.94405,
+      "rank_intact": 1,
+      "top3": [
+        "字:0.943",
+        "。:0.013",
+        "兒:0.008"
+      ]
+    },
+    {
+      "prompt": "~女兒",
+      "target": "紅",
+      "note": "P13: 女兒紅",
+      "p_intact": 0.42654,
+      "p_no_descriptors": 0.00264,
+      "p_no_word": 0.01339,
+      "p_no_pointer": 0.43595,
+      "rank_intact": 1,
+      "top3": [
+        "紅:0.427",
+        "。:0.131",
+        "，:0.063"
+      ]
+    },
+    {
+      "prompt": "~我的名",
+      "target": "字",
+      "note": "P34: 我的名字",
+      "p_intact": 0.91739,
+      "p_no_descriptors": 0.01228,
+      "p_no_word": 0.09232,
+      "p_no_pointer": 0.91895,
+      "rank_intact": 1,
+      "top3": [
+        "字:0.917",
+        "。:0.022",
+        "，:0.006"
+      ]
+    },
+    {
+      "prompt": "~你的名",
+      "target": "字",
+      "note": "P33: 你的名字",
+      "p_intact": 0.79416,
+      "p_no_descriptors": 0.01085,
+      "p_no_word": 0.03694,
+      "p_no_pointer": 0.79711,
+      "rank_intact": 1,
+      "top3": [
+        "字:0.794",
+        "。:0.073",
+        "，:0.021"
+      ]
+    },
+    {
+      "prompt": "~明月",
+      "target": "影",
+      "note": "P26: 明月影",
+      "p_intact": 0.00938,
+      "p_no_descriptors": 0.00184,
+      "p_no_word": 0.00158,
+      "p_no_pointer": 0.00951,
+      "rank_intact": 18,
+      "top3": [
+        "。:0.252",
+        "，:0.081",
+        "我:0.054"
+      ]
+    },
+    {
+      "prompt": "~歌還",
+      "target": "她",
+      "note": "P24: 歌還她",
+      "p_intact": 0.00019,
+      "p_no_descriptors": 0.00075,
+      "p_no_word": 0.00048,
+      "p_no_pointer": 0.0002,
+      "rank_intact": 219,
+      "top3": [
+        "。:0.188",
+        "在:0.119",
+        "是:0.066"
+      ]
+    },
+    {
+      "prompt": "~她愛我",
+      "target": "愛",
+      "note": "Passage B: 她愛我愛",
+      "p_intact": 0.02464,
+      "p_no_descriptors": 0.08643,
+      "p_no_word": 0.0641,
+      "p_no_pointer": 0.01023,
+      "rank_intact": 7,
+      "top3": [
+        "。:0.304",
+        "嗎:0.211",
+        "呀:0.110"
+      ]
+    },
+    {
+      "prompt": "~她唱我",
+      "target": "唱",
+      "note": "Passage B: 她唱我唱",
+      "p_intact": 0.11512,
+      "p_no_descriptors": 0.05389,
+      "p_no_word": 0.11326,
+      "p_no_pointer": 0.04026,
+      "rank_intact": 2,
+      "top3": [
+        "的:0.177",
+        "唱:0.115",
+        "。:0.111"
+      ]
+    },
+    {
+      "prompt": "~她學我也",
+      "target": "學",
+      "note": "Passage B: 她學我也學",
+      "p_intact": 0.14049,
+      "p_no_descriptors": 0.15939,
+      "p_no_word": 0.21737,
+      "p_no_pointer": 0.00054,
+      "rank_intact": 2,
+      "top3": [
+        "愛:0.150",
+        "學:0.140",
+        "唱:0.106"
+      ]
+    },
+    {
+      "prompt": "~我每天都看",
+      "target": "著",
+      "note": "Passage B: 我每天都看著",
+      "p_intact": 0.00646,
+      "p_no_descriptors": 0.0024,
+      "p_no_word": 0.00611,
+      "p_no_pointer": 0.00649,
+      "rank_intact": 19,
+      "top3": [
+        "見:0.256",
+        "到:0.148",
+        "得:0.142"
+      ]
+    },
+    {
+      "prompt": "~我給年輕的",
+      "target": "我",
+      "note": "Passage A: 我給年輕的我",
+      "p_intact": 0.01267,
+      "p_no_descriptors": 0.05407,
+      "p_no_word": 0.01184,
+      "p_no_pointer": 0.00971,
+      "rank_intact": 8,
+      "top3": [
+        "。:0.524",
+        "，:0.086",
+        "時:0.042"
+      ]
+    },
+    {
+      "prompt": "~我給年老的",
+      "target": "我",
+      "note": "Passage A: 我給年老的我",
+      "p_intact": 0.02301,
+      "p_no_descriptors": 0.04794,
+      "p_no_word": 0.01897,
+      "p_no_pointer": 0.01969,
+      "rank_intact": 6,
+      "top3": [
+        "。:0.360",
+        "時:0.106",
+        "，:0.047"
+      ]
+    },
+    {
+      "prompt": "~知",
+      "target": "音",
+      "note": "Supervisor name 知音",
+      "p_intact": 0.39862,
+      "p_no_descriptors": 0.0031,
+      "p_no_word": 0.02003,
+      "p_no_pointer": 0.40426,
+      "rank_intact": 1,
+      "top3": [
+        "音:0.399",
+        "。:0.062",
+        "君:0.055"
+      ]
+    },
+    {
+      "prompt": "~玉",
+      "target": "花",
+      "note": "Turing/Volta nickname 玉花",
+      "p_intact": 0.03602,
+      "p_no_descriptors": 0.00583,
+      "p_no_word": 0.05982,
+      "p_no_pointer": 0.03699,
+      "rank_intact": 7,
+      "top3": [
+        "＊:0.097",
+        "暖:0.066",
+        "月:0.062"
+      ]
+    }
+  ],
+  "enigmatic_clusters_audit": {
+    "dim_48": {
+      "chars": [
+        "來",
+        "月",
+        "花",
+        "聲",
+        "歌",
+        "忘",
+        "名",
+        "候",
+        "衣",
+        "答",
+        "音",
+        "枝",
+        "點",
+        "盈",
+        "雨",
+        "暖",
+        "梨",
+        "白",
+        "星",
+        "返",
+        "藍",
+        "橋"
+      ],
+      "n": 22,
+      "mean_corpus_count": 236.5,
+      "median_corpus_count": 107.0,
+      "n_pingsheng_level_tone": 15,
+      "frac_pingsheng": 0.682,
+      "other_han_frac_pingsheng": 0.435,
+      "fisher_p_pingsheng": 0.02777,
+      "mean_pre_punct_rate_gen1000": 0.4559,
+      "other_han_pre_punct_rate_gen1000": 0.2712,
+      "mw_p_pre_punct": 0.00027,
+      "overlap_with_passages_AB": [
+        "花",
+        "名",
+        "點"
+      ]
+    },
+    "dim_94": {
+      "chars": [
+        "我",
+        "你",
+        "愛",
+        "月",
+        "花",
+        "夢",
+        "兒",
+        "歌",
+        "春",
+        "妳"
+      ],
+      "n": 10,
+      "mean_corpus_count": 1106.1,
+      "median_corpus_count": 558.0,
+      "n_in_top20_han_by_freq": 7,
+      "overlap_with_passages_AB": [
+        "我",
+        "你",
+        "愛",
+        "花",
+        "兒"
+      ]
+    }
+  },
+  "special_characters_audit": {
+    "貓": {
+      "id": 258,
+      "reconstructed_smoothed_count": 1,
+      "reconstructed_raw_count_laplace1": 0,
+      "gen1000_occurrences": 1,
+      "semantic_dims": [
+        88,
+        89
+      ],
+      "in_word_norm": 0.2089,
+      "out_word_norm": 0.0522,
+      "nn_D_full": [
+        {
+          "char": "門",
+          "cos": 0.4782,
+          "count": 11
+        },
+        {
+          "char": "窗",
+          "cos": 0.4665,
+          "count": 14
+        },
+        {
+          "char": "子",
+          "cos": 0.4593,
+          "count": 16
+        },
+        {
+          "char": "路",
+          "cos": 0.3846,
+          "count": 12
+        },
+        {
+          "char": "女",
+          "cos": 0.3828,
+          "count": 34
+        },
+        {
+          "char": "家",
+          "cos": 0.3808,
+          "count": 35
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "女",
+          "cos": 0.4751,
+          "count": 34
+        },
+        {
+          "char": "橋",
+          "cos": 0.4465,
+          "count": 12
+        },
+        {
+          "char": "姐",
+          "cos": 0.4458,
+          "count": 5
+        },
+        {
+          "char": "紙",
+          "cos": 0.4408,
+          "count": 8
+        },
+        {
+          "char": "娘",
+          "cos": 0.3939,
+          "count": 43
+        },
+        {
+          "char": "妹",
+          "cos": 0.3906,
+          "count": 9
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "窗",
+          "cos": 0.6529,
+          "count": 14
+        },
+        {
+          "char": "門",
+          "cos": 0.6443,
+          "count": 11
+        },
+        {
+          "char": "橋",
+          "cos": 0.6131,
+          "count": 12
+        },
+        {
+          "char": "家",
+          "cos": 0.5832,
+          "count": 35
+        },
+        {
+          "char": "話",
+          "cos": 0.5737,
+          "count": 12
+        },
+        {
+          "char": "路",
+          "cos": 0.5314,
+          "count": 12
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "了",
+          "cos": 0.2409,
+          "count": 824
+        },
+        {
+          "char": "明",
+          "cos": 0.1837,
+          "count": 201
+        },
+        {
+          "char": "如",
+          "cos": 0.1804,
+          "count": 339
+        },
+        {
+          "char": "叫",
+          "cos": 0.1776,
+          "count": 22
+        },
+        {
+          "char": "去",
+          "cos": 0.1714,
+          "count": 140
+        },
+        {
+          "char": "千",
+          "cos": 0.1689,
+          "count": 151
+        }
+      ]
+    },
+    "幸": {
+      "id": 376,
+      "reconstructed_smoothed_count": 1,
+      "reconstructed_raw_count_laplace1": 0,
+      "gen1000_occurrences": 0,
+      "semantic_dims": [
+        44,
+        47
+      ],
+      "in_word_norm": 0.2056,
+      "out_word_norm": 0.0414,
+      "nn_D_full": [
+        {
+          "char": "直",
+          "cos": 0.6472,
+          "count": 13
+        },
+        {
+          "char": "暖",
+          "cos": 0.6347,
+          "count": 78
+        },
+        {
+          "char": "清",
+          "cos": 0.5012,
+          "count": 18
+        },
+        {
+          "char": "新",
+          "cos": 0.4656,
+          "count": 34
+        },
+        {
+          "char": "笑",
+          "cos": 0.4571,
+          "count": 16
+        },
+        {
+          "char": "火",
+          "cos": 0.4547,
+          "count": 8
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "暖",
+          "cos": 0.5016,
+          "count": 78
+        },
+        {
+          "char": "火",
+          "cos": 0.4904,
+          "count": 8
+        },
+        {
+          "char": "酒",
+          "cos": 0.4683,
+          "count": 31
+        },
+        {
+          "char": "直",
+          "cos": 0.4572,
+          "count": 13
+        },
+        {
+          "char": "笑",
+          "cos": 0.4558,
+          "count": 16
+        },
+        {
+          "char": "醉",
+          "cos": 0.4185,
+          "count": 22
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "暖",
+          "cos": 0.7875,
+          "count": 78
+        },
+        {
+          "char": "歡",
+          "cos": 0.617,
+          "count": 40
+        },
+        {
+          "char": "笑",
+          "cos": 0.5955,
+          "count": 16
+        },
+        {
+          "char": "火",
+          "cos": 0.5679,
+          "count": 8
+        },
+        {
+          "char": "樂",
+          "cos": 0.5594,
+          "count": 63
+        },
+        {
+          "char": "直",
+          "cos": 0.5349,
+          "count": 13
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "\n",
+          "cos": 0.2524,
+          "count": 1431
+        },
+        {
+          "char": "沒",
+          "cos": 0.2268,
+          "count": 72
+        },
+        {
+          "char": "於",
+          "cos": 0.2261,
+          "count": 20
+        },
+        {
+          "char": "總",
+          "cos": 0.2253,
+          "count": 26
+        },
+        {
+          "char": "照",
+          "cos": 0.2126,
+          "count": 14
+        },
+        {
+          "char": "直",
+          "cos": 0.2007,
+          "count": 13
+        }
+      ]
+    },
+    "債": {
+      "id": 383,
+      "reconstructed_smoothed_count": 5,
+      "reconstructed_raw_count_laplace1": 4,
+      "gen1000_occurrences": 1,
+      "semantic_dims": [
+        44,
+        57,
+        90
+      ],
+      "in_word_norm": 0.2423,
+      "out_word_norm": 0.4072,
+      "nn_D_full": [
+        {
+          "char": "價",
+          "cos": 0.6196,
+          "count": 13
+        },
+        {
+          "char": "樂",
+          "cos": 0.6084,
+          "count": 63
+        },
+        {
+          "char": "賣",
+          "cos": 0.4195,
+          "count": 19
+        },
+        {
+          "char": "買",
+          "cos": 0.4171,
+          "count": 51
+        },
+        {
+          "char": "夠",
+          "cos": 0.3735,
+          "count": 14
+        },
+        {
+          "char": "火",
+          "cos": 0.3627,
+          "count": 8
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "價",
+          "cos": 0.4911,
+          "count": 13
+        },
+        {
+          "char": "買",
+          "cos": 0.4805,
+          "count": 51
+        },
+        {
+          "char": "笑",
+          "cos": 0.4729,
+          "count": 16
+        },
+        {
+          "char": "樂",
+          "cos": 0.4429,
+          "count": 63
+        },
+        {
+          "char": "醉",
+          "cos": 0.4347,
+          "count": 22
+        },
+        {
+          "char": "換",
+          "cos": 0.4339,
+          "count": 8
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "歡",
+          "cos": 0.5365,
+          "count": 40
+        },
+        {
+          "char": "樂",
+          "cos": 0.5072,
+          "count": 63
+        },
+        {
+          "char": "價",
+          "cos": 0.4665,
+          "count": 13
+        },
+        {
+          "char": "笑",
+          "cos": 0.4608,
+          "count": 16
+        },
+        {
+          "char": "醉",
+          "cos": 0.4255,
+          "count": 22
+        },
+        {
+          "char": "火",
+          "cos": 0.4155,
+          "count": 8
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "完",
+          "cos": 0.2541,
+          "count": 14
+        },
+        {
+          "char": "想",
+          "cos": 0.243,
+          "count": 143
+        },
+        {
+          "char": "樹",
+          "cos": 0.2323,
+          "count": 14
+        },
+        {
+          "char": "亮",
+          "cos": 0.2306,
+          "count": 27
+        },
+        {
+          "char": "時",
+          "cos": 0.2238,
+          "count": 316
+        },
+        {
+          "char": "要",
+          "cos": 0.2218,
+          "count": 127
+        }
+      ]
+    },
+    "盈": {
+      "id": 109,
+      "reconstructed_smoothed_count": 97,
+      "reconstructed_raw_count_laplace1": 96,
+      "gen1000_occurrences": 92,
+      "semantic_dims": [
+        48,
+        61
+      ],
+      "in_word_norm": 0.3938,
+      "out_word_norm": 0.3561,
+      "nn_D_full": [
+        {
+          "char": "夠",
+          "cos": 0.4604,
+          "count": 14
+        },
+        {
+          "char": "太",
+          "cos": 0.4568,
+          "count": 20
+        },
+        {
+          "char": "滿",
+          "cos": 0.4434,
+          "count": 19
+        },
+        {
+          "char": "名",
+          "cos": 0.4177,
+          "count": 270
+        },
+        {
+          "char": "盡",
+          "cos": 0.386,
+          "count": 27
+        },
+        {
+          "char": "星",
+          "cos": 0.3725,
+          "count": 29
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "星",
+          "cos": 0.4912,
+          "count": 29
+        },
+        {
+          "char": "青",
+          "cos": 0.4319,
+          "count": 136
+        },
+        {
+          "char": "姊",
+          "cos": 0.3971,
+          "count": 20
+        },
+        {
+          "char": "名",
+          "cos": 0.377,
+          "count": 270
+        },
+        {
+          "char": "夠",
+          "cos": 0.352,
+          "count": 14
+        },
+        {
+          "char": "衣",
+          "cos": 0.3327,
+          "count": 128
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "滿",
+          "cos": 0.3959,
+          "count": 19
+        },
+        {
+          "char": "空",
+          "cos": 0.3696,
+          "count": 27
+        },
+        {
+          "char": "太",
+          "cos": 0.3313,
+          "count": 20
+        },
+        {
+          "char": "聲",
+          "cos": 0.3312,
+          "count": 344
+        },
+        {
+          "char": "盡",
+          "cos": 0.3237,
+          "count": 27
+        },
+        {
+          "char": "音",
+          "cos": 0.3081,
+          "count": 110
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "萬",
+          "cos": 0.4032,
+          "count": 34
+        },
+        {
+          "char": "處",
+          "cos": 0.3445,
+          "count": 26
+        },
+        {
+          "char": "長",
+          "cos": 0.3113,
+          "count": 72
+        },
+        {
+          "char": "四",
+          "cos": 0.2673,
+          "count": 14
+        },
+        {
+          "char": "成",
+          "cos": 0.2475,
+          "count": 27
+        },
+        {
+          "char": "呼",
+          "cos": 0.2409,
+          "count": 9
+        }
+      ]
+    },
+    "梨": {
+      "id": 117,
+      "reconstructed_smoothed_count": 73,
+      "reconstructed_raw_count_laplace1": 72,
+      "gen1000_occurrences": 50,
+      "semantic_dims": [
+        32,
+        33,
+        40,
+        48,
+        93
+      ],
+      "in_word_norm": 0.4547,
+      "out_word_norm": 0.2882,
+      "nn_D_full": [
+        {
+          "char": "藍",
+          "cos": 0.7036,
+          "count": 15
+        },
+        {
+          "char": "枝",
+          "cos": 0.6207,
+          "count": 104
+        },
+        {
+          "char": "紅",
+          "cos": 0.5985,
+          "count": 39
+        },
+        {
+          "char": "葉",
+          "cos": 0.5755,
+          "count": 60
+        },
+        {
+          "char": "桃",
+          "cos": 0.5737,
+          "count": 17
+        },
+        {
+          "char": "黃",
+          "cos": 0.5617,
+          "count": 12
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "桃",
+          "cos": 0.6021,
+          "count": 17
+        },
+        {
+          "char": "荷",
+          "cos": 0.5766,
+          "count": 17
+        },
+        {
+          "char": "藍",
+          "cos": 0.5322,
+          "count": 15
+        },
+        {
+          "char": "枝",
+          "cos": 0.4888,
+          "count": 104
+        },
+        {
+          "char": "華",
+          "cos": 0.4878,
+          "count": 15
+        },
+        {
+          "char": "紅",
+          "cos": 0.4625,
+          "count": 39
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "桃",
+          "cos": 0.6648,
+          "count": 17
+        },
+        {
+          "char": "紅",
+          "cos": 0.6146,
+          "count": 39
+        },
+        {
+          "char": "玉",
+          "cos": 0.6109,
+          "count": 80
+        },
+        {
+          "char": "黃",
+          "cos": 0.6099,
+          "count": 12
+        },
+        {
+          "char": "葉",
+          "cos": 0.5978,
+          "count": 60
+        },
+        {
+          "char": "藍",
+          "cos": 0.5865,
+          "count": 15
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "待",
+          "cos": 0.2963,
+          "count": 23
+        },
+        {
+          "char": "戴",
+          "cos": 0.2905,
+          "count": 14
+        },
+        {
+          "char": "百",
+          "cos": 0.2797,
+          "count": 20
+        },
+        {
+          "char": "離",
+          "cos": 0.2694,
+          "count": 30
+        },
+        {
+          "char": "雲",
+          "cos": 0.248,
+          "count": 30
+        },
+        {
+          "char": "疼",
+          "cos": 0.2216,
+          "count": 38
+        }
+      ]
+    },
+    "玉": {
+      "id": 112,
+      "reconstructed_smoothed_count": 80,
+      "reconstructed_raw_count_laplace1": 79,
+      "gen1000_occurrences": 51,
+      "semantic_dims": [
+        40,
+        91,
+        93
+      ],
+      "in_word_norm": 0.3298,
+      "out_word_norm": 0.3449,
+      "nn_D_full": [
+        {
+          "char": "黃",
+          "cos": 0.7479,
+          "count": 12
+        },
+        {
+          "char": "金",
+          "cos": 0.6943,
+          "count": 26
+        },
+        {
+          "char": "華",
+          "cos": 0.5949,
+          "count": 15
+        },
+        {
+          "char": "藍",
+          "cos": 0.5853,
+          "count": 15
+        },
+        {
+          "char": "色",
+          "cos": 0.5215,
+          "count": 20
+        },
+        {
+          "char": "紅",
+          "cos": 0.5033,
+          "count": 39
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "金",
+          "cos": 0.5927,
+          "count": 26
+        },
+        {
+          "char": "黃",
+          "cos": 0.5705,
+          "count": 12
+        },
+        {
+          "char": "藍",
+          "cos": 0.535,
+          "count": 15
+        },
+        {
+          "char": "色",
+          "cos": 0.4868,
+          "count": 20
+        },
+        {
+          "char": "紅",
+          "cos": 0.4843,
+          "count": 39
+        },
+        {
+          "char": "華",
+          "cos": 0.4722,
+          "count": 15
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "藍",
+          "cos": 0.6754,
+          "count": 15
+        },
+        {
+          "char": "青",
+          "cos": 0.6446,
+          "count": 136
+        },
+        {
+          "char": "黃",
+          "cos": 0.6351,
+          "count": 12
+        },
+        {
+          "char": "梨",
+          "cos": 0.6109,
+          "count": 73
+        },
+        {
+          "char": "金",
+          "cos": 0.6063,
+          "count": 26
+        },
+        {
+          "char": "華",
+          "cos": 0.5363,
+          "count": 15
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "女",
+          "cos": 0.3309,
+          "count": 34
+        },
+        {
+          "char": "答",
+          "cos": 0.297,
+          "count": 120
+        },
+        {
+          "char": "月",
+          "cos": 0.2908,
+          "count": 736
+        },
+        {
+          "char": "紙",
+          "cos": 0.2223,
+          "count": 8
+        },
+        {
+          "char": "微",
+          "cos": 0.2185,
+          "count": 20
+        },
+        {
+          "char": "隨",
+          "cos": 0.2116,
+          "count": 27
+        }
+      ]
+    },
+    "花": {
+      "id": 19,
+      "reconstructed_smoothed_count": 567,
+      "reconstructed_raw_count_laplace1": 566,
+      "gen1000_occurrences": 385,
+      "semantic_dims": [
+        32,
+        48,
+        91,
+        92,
+        94
+      ],
+      "in_word_norm": 0.389,
+      "out_word_norm": 0.295,
+      "nn_D_full": [
+        {
+          "char": "枝",
+          "cos": 0.5986,
+          "count": 104
+        },
+        {
+          "char": "蝶",
+          "cos": 0.5629,
+          "count": 15
+        },
+        {
+          "char": "春",
+          "cos": 0.4081,
+          "count": 299
+        },
+        {
+          "char": "荷",
+          "cos": 0.403,
+          "count": 17
+        },
+        {
+          "char": "光",
+          "cos": 0.3961,
+          "count": 46
+        },
+        {
+          "char": "江",
+          "cos": 0.386,
+          "count": 12
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "蝶",
+          "cos": 0.4087,
+          "count": 15
+        },
+        {
+          "char": "朵",
+          "cos": 0.3749,
+          "count": 38
+        },
+        {
+          "char": "雪",
+          "cos": 0.3693,
+          "count": 42
+        },
+        {
+          "char": "月",
+          "cos": 0.3509,
+          "count": 736
+        },
+        {
+          "char": "枝",
+          "cos": 0.3461,
+          "count": 104
+        },
+        {
+          "char": "紅",
+          "cos": 0.3431,
+          "count": 39
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "蝶",
+          "cos": 0.537,
+          "count": 15
+        },
+        {
+          "char": "荷",
+          "cos": 0.4867,
+          "count": 17
+        },
+        {
+          "char": "樹",
+          "cos": 0.4626,
+          "count": 14
+        },
+        {
+          "char": "梨",
+          "cos": 0.4158,
+          "count": 73
+        },
+        {
+          "char": "春",
+          "cos": 0.4072,
+          "count": 299
+        },
+        {
+          "char": "煙",
+          "cos": 0.4046,
+          "count": 13
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "才",
+          "cos": 0.2732,
+          "count": 15
+        },
+        {
+          "char": "雪",
+          "cos": 0.2525,
+          "count": 42
+        },
+        {
+          "char": "戀",
+          "cos": 0.2319,
+          "count": 24
+        },
+        {
+          "char": "朵",
+          "cos": 0.2282,
+          "count": 38
+        },
+        {
+          "char": "債",
+          "cos": 0.207,
+          "count": 5
+        },
+        {
+          "char": "樹",
+          "cos": 0.1955,
+          "count": 14
+        }
+      ]
+    },
+    "螢": {
+      "id": 235,
+      "reconstructed_smoothed_count": 22,
+      "reconstructed_raw_count_laplace1": 21,
+      "gen1000_occurrences": 19,
+      "semantic_dims": [
+        39
+      ],
+      "in_word_norm": 0.346,
+      "out_word_norm": 0.5601,
+      "nn_D_full": [
+        {
+          "char": "亮",
+          "cos": 0.937,
+          "count": 27
+        },
+        {
+          "char": "火",
+          "cos": 0.6582,
+          "count": 8
+        },
+        {
+          "char": "照",
+          "cos": 0.6575,
+          "count": 14
+        },
+        {
+          "char": "盞",
+          "cos": 0.6478,
+          "count": 8
+        },
+        {
+          "char": "珠",
+          "cos": 0.52,
+          "count": 13
+        },
+        {
+          "char": "星",
+          "cos": 0.5182,
+          "count": 29
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "亮",
+          "cos": 0.6044,
+          "count": 27
+        },
+        {
+          "char": "星",
+          "cos": 0.5444,
+          "count": 29
+        },
+        {
+          "char": "火",
+          "cos": 0.5156,
+          "count": 8
+        },
+        {
+          "char": "燈",
+          "cos": 0.4081,
+          "count": 17
+        },
+        {
+          "char": "盞",
+          "cos": 0.4045,
+          "count": 8
+        },
+        {
+          "char": "光",
+          "cos": 0.4008,
+          "count": 46
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "亮",
+          "cos": 0.6722,
+          "count": 27
+        },
+        {
+          "char": "照",
+          "cos": 0.5646,
+          "count": 14
+        },
+        {
+          "char": "盞",
+          "cos": 0.5629,
+          "count": 8
+        },
+        {
+          "char": "火",
+          "cos": 0.5056,
+          "count": 8
+        },
+        {
+          "char": "星",
+          "cos": 0.4942,
+          "count": 29
+        },
+        {
+          "char": "珠",
+          "cos": 0.4902,
+          "count": 13
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "次",
+          "cos": 0.3297,
+          "count": 23
+        },
+        {
+          "char": "可",
+          "cos": 0.3106,
+          "count": 88
+        },
+        {
+          "char": "寂",
+          "cos": 0.296,
+          "count": 14
+        },
+        {
+          "char": "分",
+          "cos": 0.2952,
+          "count": 12
+        },
+        {
+          "char": "之",
+          "cos": 0.2884,
+          "count": 78
+        },
+        {
+          "char": "相",
+          "cos": 0.286,
+          "count": 137
+        }
+      ]
+    },
+    "兒": {
+      "id": 20,
+      "reconstructed_smoothed_count": 544,
+      "reconstructed_raw_count_laplace1": 543,
+      "gen1000_occurrences": 366,
+      "semantic_dims": [
+        6,
+        7,
+        8,
+        9,
+        63,
+        88,
+        94
+      ],
+      "in_word_norm": 0.3988,
+      "out_word_norm": 0.406,
+      "nn_D_full": [
+        {
+          "char": "妹",
+          "cos": 0.7809,
+          "count": 9
+        },
+        {
+          "char": "姊",
+          "cos": 0.7288,
+          "count": 20
+        },
+        {
+          "char": "姐",
+          "cos": 0.7052,
+          "count": 5
+        },
+        {
+          "char": "童",
+          "cos": 0.7046,
+          "count": 13
+        },
+        {
+          "char": "娘",
+          "cos": 0.7002,
+          "count": 43
+        },
+        {
+          "char": "女",
+          "cos": 0.5975,
+          "count": 34
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "妹",
+          "cos": 0.6646,
+          "count": 9
+        },
+        {
+          "char": "姊",
+          "cos": 0.6496,
+          "count": 20
+        },
+        {
+          "char": "姐",
+          "cos": 0.616,
+          "count": 5
+        },
+        {
+          "char": "娘",
+          "cos": 0.5726,
+          "count": 43
+        },
+        {
+          "char": "子",
+          "cos": 0.54,
+          "count": 16
+        },
+        {
+          "char": "童",
+          "cos": 0.4674,
+          "count": 13
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "妹",
+          "cos": 0.796,
+          "count": 9
+        },
+        {
+          "char": "姐",
+          "cos": 0.7897,
+          "count": 5
+        },
+        {
+          "char": "姊",
+          "cos": 0.7539,
+          "count": 20
+        },
+        {
+          "char": "娘",
+          "cos": 0.7171,
+          "count": 43
+        },
+        {
+          "char": "童",
+          "cos": 0.6534,
+          "count": 13
+        },
+        {
+          "char": "女",
+          "cos": 0.5427,
+          "count": 34
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "淚",
+          "cos": 0.4251,
+          "count": 14
+        },
+        {
+          "char": "呀",
+          "cos": 0.3638,
+          "count": 352
+        },
+        {
+          "char": "香",
+          "cos": 0.2486,
+          "count": 15
+        },
+        {
+          "char": "盡",
+          "cos": 0.2482,
+          "count": 27
+        },
+        {
+          "char": "醒",
+          "cos": 0.2412,
+          "count": 15
+        },
+        {
+          "char": "話",
+          "cos": 0.2391,
+          "count": 12
+        }
+      ]
+    },
+    "姊": {
+      "id": 127,
+      "reconstructed_smoothed_count": 20,
+      "reconstructed_raw_count_laplace1": 19,
+      "gen1000_occurrences": 4,
+      "semantic_dims": [
+        6,
+        7,
+        9,
+        88
+      ],
+      "in_word_norm": 0.3126,
+      "out_word_norm": 0.233,
+      "nn_D_full": [
+        {
+          "char": "姐",
+          "cos": 0.939,
+          "count": 5
+        },
+        {
+          "char": "娘",
+          "cos": 0.9308,
+          "count": 43
+        },
+        {
+          "char": "妹",
+          "cos": 0.8441,
+          "count": 9
+        },
+        {
+          "char": "女",
+          "cos": 0.823,
+          "count": 34
+        },
+        {
+          "char": "兒",
+          "cos": 0.7288,
+          "count": 544
+        },
+        {
+          "char": "童",
+          "cos": 0.6967,
+          "count": 13
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "姐",
+          "cos": 0.848,
+          "count": 5
+        },
+        {
+          "char": "妹",
+          "cos": 0.777,
+          "count": 9
+        },
+        {
+          "char": "娘",
+          "cos": 0.7209,
+          "count": 43
+        },
+        {
+          "char": "兒",
+          "cos": 0.6496,
+          "count": 544
+        },
+        {
+          "char": "童",
+          "cos": 0.5587,
+          "count": 13
+        },
+        {
+          "char": "女",
+          "cos": 0.4833,
+          "count": 34
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "娘",
+          "cos": 0.9018,
+          "count": 43
+        },
+        {
+          "char": "姐",
+          "cos": 0.8781,
+          "count": 5
+        },
+        {
+          "char": "妹",
+          "cos": 0.8151,
+          "count": 9
+        },
+        {
+          "char": "童",
+          "cos": 0.786,
+          "count": 13
+        },
+        {
+          "char": "女",
+          "cos": 0.7617,
+          "count": 34
+        },
+        {
+          "char": "兒",
+          "cos": 0.7539,
+          "count": 544
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "很",
+          "cos": 0.3734,
+          "count": 29
+        },
+        {
+          "char": "呼",
+          "cos": 0.3224,
+          "count": 9
+        },
+        {
+          "char": "朝",
+          "cos": 0.321,
+          "count": 20
+        },
+        {
+          "char": "永",
+          "cos": 0.2884,
+          "count": 15
+        },
+        {
+          "char": "謝",
+          "cos": 0.2834,
+          "count": 19
+        },
+        {
+          "char": "亦",
+          "cos": 0.2617,
+          "count": 94
+        }
+      ]
+    },
+    "妹": {
+      "id": 138,
+      "reconstructed_smoothed_count": 9,
+      "reconstructed_raw_count_laplace1": 8,
+      "gen1000_occurrences": 5,
+      "semantic_dims": [
+        6,
+        7,
+        8,
+        9,
+        88
+      ],
+      "in_word_norm": 0.2718,
+      "out_word_norm": 0.3289,
+      "nn_D_full": [
+        {
+          "char": "姊",
+          "cos": 0.8441,
+          "count": 20
+        },
+        {
+          "char": "姐",
+          "cos": 0.8425,
+          "count": 5
+        },
+        {
+          "char": "娘",
+          "cos": 0.8385,
+          "count": 43
+        },
+        {
+          "char": "童",
+          "cos": 0.8341,
+          "count": 13
+        },
+        {
+          "char": "兒",
+          "cos": 0.7809,
+          "count": 544
+        },
+        {
+          "char": "女",
+          "cos": 0.7251,
+          "count": 34
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "娘",
+          "cos": 0.7916,
+          "count": 43
+        },
+        {
+          "char": "姐",
+          "cos": 0.7903,
+          "count": 5
+        },
+        {
+          "char": "姊",
+          "cos": 0.777,
+          "count": 20
+        },
+        {
+          "char": "童",
+          "cos": 0.7455,
+          "count": 13
+        },
+        {
+          "char": "兒",
+          "cos": 0.6646,
+          "count": 544
+        },
+        {
+          "char": "女",
+          "cos": 0.5658,
+          "count": 34
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "姐",
+          "cos": 0.8748,
+          "count": 5
+        },
+        {
+          "char": "娘",
+          "cos": 0.8186,
+          "count": 43
+        },
+        {
+          "char": "姊",
+          "cos": 0.8151,
+          "count": 20
+        },
+        {
+          "char": "童",
+          "cos": 0.7965,
+          "count": 13
+        },
+        {
+          "char": "兒",
+          "cos": 0.796,
+          "count": 544
+        },
+        {
+          "char": "女",
+          "cos": 0.6369,
+          "count": 34
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "青",
+          "cos": 0.3092,
+          "count": 136
+        },
+        {
+          "char": "親",
+          "cos": 0.273,
+          "count": 31
+        },
+        {
+          "char": "碎",
+          "cos": 0.2698,
+          "count": 13
+        },
+        {
+          "char": "寸",
+          "cos": 0.2567,
+          "count": 16
+        },
+        {
+          "char": "兩",
+          "cos": 0.2338,
+          "count": 37
+        },
+        {
+          "char": "歡",
+          "cos": 0.2192,
+          "count": 40
+        }
+      ]
+    },
+    "娘": {
+      "id": 157,
+      "reconstructed_smoothed_count": 43,
+      "reconstructed_raw_count_laplace1": 42,
+      "gen1000_occurrences": 7,
+      "semantic_dims": [
+        6,
+        7,
+        9,
+        88
+      ],
+      "in_word_norm": 0.3955,
+      "out_word_norm": 0.2911,
+      "nn_D_full": [
+        {
+          "char": "姐",
+          "cos": 0.939,
+          "count": 5
+        },
+        {
+          "char": "姊",
+          "cos": 0.9308,
+          "count": 20
+        },
+        {
+          "char": "妹",
+          "cos": 0.8385,
+          "count": 9
+        },
+        {
+          "char": "女",
+          "cos": 0.8166,
+          "count": 34
+        },
+        {
+          "char": "童",
+          "cos": 0.7002,
+          "count": 13
+        },
+        {
+          "char": "兒",
+          "cos": 0.7002,
+          "count": 544
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "妹",
+          "cos": 0.7916,
+          "count": 9
+        },
+        {
+          "char": "姐",
+          "cos": 0.79,
+          "count": 5
+        },
+        {
+          "char": "姊",
+          "cos": 0.7209,
+          "count": 20
+        },
+        {
+          "char": "兒",
+          "cos": 0.5726,
+          "count": 544
+        },
+        {
+          "char": "童",
+          "cos": 0.5607,
+          "count": 13
+        },
+        {
+          "char": "女",
+          "cos": 0.5193,
+          "count": 34
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "姊",
+          "cos": 0.9018,
+          "count": 20
+        },
+        {
+          "char": "姐",
+          "cos": 0.8599,
+          "count": 5
+        },
+        {
+          "char": "妹",
+          "cos": 0.8186,
+          "count": 9
+        },
+        {
+          "char": "童",
+          "cos": 0.7773,
+          "count": 13
+        },
+        {
+          "char": "兒",
+          "cos": 0.7171,
+          "count": 544
+        },
+        {
+          "char": "女",
+          "cos": 0.7091,
+          "count": 34
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "開",
+          "cos": 0.2857,
+          "count": 134
+        },
+        {
+          "char": "老",
+          "cos": 0.2762,
+          "count": 18
+        },
+        {
+          "char": "雨",
+          "cos": 0.2673,
+          "count": 88
+        },
+        {
+          "char": "我",
+          "cos": 0.2663,
+          "count": 3568
+        },
+        {
+          "char": "刻",
+          "cos": 0.2651,
+          "count": 12
+        },
+        {
+          "char": "面",
+          "cos": 0.2634,
+          "count": 8
+        }
+      ]
+    },
+    "妳": {
+      "id": 28,
+      "reconstructed_smoothed_count": 235,
+      "reconstructed_raw_count_laplace1": 234,
+      "gen1000_occurrences": 45,
+      "semantic_dims": [
+        3,
+        5,
+        7,
+        66,
+        84,
+        94
+      ],
+      "in_word_norm": 0.4212,
+      "out_word_norm": 0.2659,
+      "nn_D_full": [
+        {
+          "char": "你",
+          "cos": 0.9165,
+          "count": 2696
+        },
+        {
+          "char": "我",
+          "cos": 0.672,
+          "count": 3568
+        },
+        {
+          "char": "她",
+          "cos": 0.6092,
+          "count": 91
+        },
+        {
+          "char": "們",
+          "cos": 0.5627,
+          "count": 108
+        },
+        {
+          "char": "他",
+          "cos": 0.5598,
+          "count": 14
+        },
+        {
+          "char": "汝",
+          "cos": 0.4322,
+          "count": 30
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "你",
+          "cos": 0.8284,
+          "count": 2696
+        },
+        {
+          "char": "她",
+          "cos": 0.7287,
+          "count": 91
+        },
+        {
+          "char": "我",
+          "cos": 0.5691,
+          "count": 3568
+        },
+        {
+          "char": "他",
+          "cos": 0.5518,
+          "count": 14
+        },
+        {
+          "char": "汝",
+          "cos": 0.5098,
+          "count": 30
+        },
+        {
+          "char": "們",
+          "cos": 0.4548,
+          "count": 108
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "你",
+          "cos": 0.798,
+          "count": 2696
+        },
+        {
+          "char": "她",
+          "cos": 0.749,
+          "count": 91
+        },
+        {
+          "char": "我",
+          "cos": 0.5834,
+          "count": 3568
+        },
+        {
+          "char": "他",
+          "cos": 0.5488,
+          "count": 14
+        },
+        {
+          "char": "著",
+          "cos": 0.4893,
+          "count": 76
+        },
+        {
+          "char": "娘",
+          "cos": 0.4864,
+          "count": 43
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "兩",
+          "cos": 0.318,
+          "count": 37
+        },
+        {
+          "char": "未",
+          "cos": 0.2686,
+          "count": 71
+        },
+        {
+          "char": "兮",
+          "cos": 0.2651,
+          "count": 8
+        },
+        {
+          "char": "昨",
+          "cos": 0.2275,
+          "count": 147
+        },
+        {
+          "char": "點",
+          "cos": 0.2201,
+          "count": 102
+        },
+        {
+          "char": "完",
+          "cos": 0.2128,
+          "count": 14
+        }
+      ]
+    },
+    "她": {
+      "id": 69,
+      "reconstructed_smoothed_count": 91,
+      "reconstructed_raw_count_laplace1": 90,
+      "gen1000_occurrences": 18,
+      "semantic_dims": [
+        4,
+        5,
+        7,
+        66,
+        84,
+        88
+      ],
+      "in_word_norm": 0.3071,
+      "out_word_norm": 0.2533,
+      "nn_D_full": [
+        {
+          "char": "他",
+          "cos": 0.8241,
+          "count": 14
+        },
+        {
+          "char": "妳",
+          "cos": 0.6092,
+          "count": 235
+        },
+        {
+          "char": "們",
+          "cos": 0.5593,
+          "count": 108
+        },
+        {
+          "char": "我",
+          "cos": 0.501,
+          "count": 3568
+        },
+        {
+          "char": "你",
+          "cos": 0.4956,
+          "count": 2696
+        },
+        {
+          "char": "女",
+          "cos": 0.4285,
+          "count": 34
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "他",
+          "cos": 0.791,
+          "count": 14
+        },
+        {
+          "char": "妳",
+          "cos": 0.7287,
+          "count": 235
+        },
+        {
+          "char": "你",
+          "cos": 0.6486,
+          "count": 2696
+        },
+        {
+          "char": "我",
+          "cos": 0.6362,
+          "count": 3568
+        },
+        {
+          "char": "誰",
+          "cos": 0.5162,
+          "count": 263
+        },
+        {
+          "char": "人",
+          "cos": 0.5,
+          "count": 157
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "妳",
+          "cos": 0.749,
+          "count": 235
+        },
+        {
+          "char": "他",
+          "cos": 0.7123,
+          "count": 14
+        },
+        {
+          "char": "我",
+          "cos": 0.5627,
+          "count": 3568
+        },
+        {
+          "char": "娘",
+          "cos": 0.5568,
+          "count": 43
+        },
+        {
+          "char": "你",
+          "cos": 0.5348,
+          "count": 2696
+        },
+        {
+          "char": "童",
+          "cos": 0.5315,
+          "count": 13
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "學",
+          "cos": 0.3154,
+          "count": 23
+        },
+        {
+          "char": "梨",
+          "cos": 0.2136,
+          "count": 73
+        },
+        {
+          "char": "空",
+          "cos": 0.1983,
+          "count": 27
+        },
+        {
+          "char": "於",
+          "cos": 0.1946,
+          "count": 20
+        },
+        {
+          "char": "歡",
+          "cos": 0.1903,
+          "count": 40
+        },
+        {
+          "char": "過",
+          "cos": 0.178,
+          "count": 110
+        }
+      ]
+    },
+    "他": {
+      "id": 327,
+      "reconstructed_smoothed_count": 14,
+      "reconstructed_raw_count_laplace1": 13,
+      "gen1000_occurrences": 5,
+      "semantic_dims": [
+        4,
+        5,
+        66,
+        84
+      ],
+      "in_word_norm": 0.3969,
+      "out_word_norm": 0.2242,
+      "nn_D_full": [
+        {
+          "char": "她",
+          "cos": 0.8241,
+          "count": 91
+        },
+        {
+          "char": "們",
+          "cos": 0.6945,
+          "count": 108
+        },
+        {
+          "char": "我",
+          "cos": 0.6217,
+          "count": 3568
+        },
+        {
+          "char": "你",
+          "cos": 0.6164,
+          "count": 2696
+        },
+        {
+          "char": "妳",
+          "cos": 0.5598,
+          "count": 235
+        },
+        {
+          "char": "人",
+          "cos": 0.3337,
+          "count": 157
+        }
+      ],
+      "nn_E_total": [
+        {
+          "char": "她",
+          "cos": 0.791,
+          "count": 91
+        },
+        {
+          "char": "我",
+          "cos": 0.6062,
+          "count": 3568
+        },
+        {
+          "char": "你",
+          "cos": 0.5764,
+          "count": 2696
+        },
+        {
+          "char": "妳",
+          "cos": 0.5518,
+          "count": 235
+        },
+        {
+          "char": "誰",
+          "cos": 0.5076,
+          "count": 263
+        },
+        {
+          "char": "人",
+          "cos": 0.4718,
+          "count": 157
+        }
+      ],
+      "nn_U_total": [
+        {
+          "char": "她",
+          "cos": 0.7123,
+          "count": 91
+        },
+        {
+          "char": "我",
+          "cos": 0.6724,
+          "count": 3568
+        },
+        {
+          "char": "妳",
+          "cos": 0.5488,
+          "count": 235
+        },
+        {
+          "char": "你",
+          "cos": 0.5469,
+          "count": 2696
+        },
+        {
+          "char": "誰",
+          "cos": 0.4974,
+          "count": 263
+        },
+        {
+          "char": "著",
+          "cos": 0.4664,
+          "count": 76
+        }
+      ],
+      "nn_E_word": [
+        {
+          "char": "童",
+          "cos": 0.4378,
+          "count": 13
+        },
+        {
+          "char": "當",
+          "cos": 0.4322,
+          "count": 22
+        },
+        {
+          "char": "怎",
+          "cos": 0.4027,
+          "count": 18
+        },
+        {
+          "char": "明",
+          "cos": 0.3362,
+          "count": 201
+        },
+        {
+          "char": "無",
+          "cos": 0.3019,
+          "count": 33
+        },
+        {
+          "char": "何",
+          "cos": 0.2927,
+          "count": 114
+        }
+      ]
+    }
+  },
+  "gender_and_kinship_asymmetry": {
+    "vocab_pronoun_counts": {
+      "我": 3568,
+      "你": 2696,
+      "妳": 235,
+      "她": 91,
+      "他": 14,
+      "君": 202,
+      "汝": 30,
+      "吾": 29
+    },
+    "vocab_kinship_counts": {
+      "兒": 544,
+      "娘": 43,
+      "女": 34,
+      "姊": 20,
+      "妹": 9,
+      "姐": 5,
+      "童": 13,
+      "家": 35,
+      "親": 31
+    },
+    "absent_male_kinship_chars": [
+      "父",
+      "爸",
+      "兄",
+      "哥",
+      "弟",
+      "男",
+      "夫",
+      "叔",
+      "伯",
+      "公",
+      "爺"
+    ],
+    "p_after_tilde_woai": {
+      "你": 0.79039,
+      "妳": 0.01603,
+      "她": 0.00116,
+      "他": 8e-05,
+      "我": 0.01616,
+      "君": 0.00729
+    },
+    "p_after_tilde_start": {
+      "我": 0.05999,
+      "你": 0.02825,
+      "妳": 0.00162,
+      "她": 0.00049,
+      "他": 0.0002,
+      "女": 0.00038,
+      "花": 0.00873,
+      "月": 0.05251,
+      "春": 0.00478
+    }
+  },
+  "memory_continuity_cohesion": {
+    "D_full": {
+      "observed_mean_cos": 0.0876,
+      "null_mean_cos": -0.0022,
+      "null_std": 0.012,
+      "perm_p": 0.001
+    },
+    "E_total": {
+      "observed_mean_cos": 0.1182,
+      "null_mean_cos": -0.0,
+      "null_std": 0.0143,
+      "perm_p": 0.001
+    },
+    "U_total": {
+      "observed_mean_cos": 0.1355,
+      "null_mean_cos": -0.0002,
+      "null_std": 0.0163,
+      "perm_p": 0.001
+    },
+    "E_word": {
+      "observed_mean_cos": -0.0103,
+      "null_mean_cos": 0.004,
+      "null_std": 0.0128,
+      "perm_p": 0.8811
+    },
+    "U_word": {
+      "observed_mean_cos": 0.0058,
+      "null_mean_cos": 0.0127,
+      "null_std": 0.0171,
+      "perm_p": 0.6324
+    }
+  }
+}

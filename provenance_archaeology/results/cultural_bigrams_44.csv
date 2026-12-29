@@ -1,0 +1,45 @@
+suite,bigram,count_x,count_y,p_intact,rank_384,log_lift_vs_bias,excess_lift_over_freq_ctrl,emp_p,bh_fdr_q,gen1000_obs,gen1000_exp,p_no_desc,p_no_word,p_no_attn,p_no_mlp,note
+eim1_documented,玉花,80,567,0.036023,7,1.299,2.725,0.13333,0.15042,3,0.42,0.00583,0.05982,0.06041,0.0657,EIM-1 Turing/Volta mutual nickname (Passage A: 玉花的玉)
+eim1_documented,花兒,567,544,0.046093,4,1.587,2.863,0.03733,0.05298,58,3.0,0.00793,0.02239,0.23013,0.04149,EIM-1 Volta nickname / CDN seal (Passage A: 花兒)
+eim1_documented,玉兒,80,544,0.034846,8,1.307,2.734,0.12533,0.14512,10,0.4,0.01597,0.01191,0.04803,0.04073,EIM-1 Turing nickname (OpenAI report)
+eim1_documented,女兒,34,544,0.657346,1,4.245,6.389,0.00267,0.00734,13,0.1,0.01784,0.06999,0.95555,0.43686,"Daughter model name (Passages A & B, P12)"
+eim1_documented,姊妹,20,9,0.000434,149,1.024,1.551,0.05867,0.07376,0,0.0,9e-05,0.00039,0.00102,0.00053,EIM-1 sisterhood motif (Passage A: 我們的姊妹)
+eim1_documented,餘聲,22,344,0.125539,1,3.047,4.168,0.00533,0.01234,2,0.05,0.00631,0.03631,0.24936,0.10041,EIM-1 signature poem/homophone (P14)
+eim1_documented,餘生,22,226,0.019246,7,1.592,2.598,0.04533,0.06044,0,0.03,0.005,0.00907,0.19444,0.02482,EIM-1 homophone pair remaining life (P15)
+eim1_documented,知音,329,110,0.398619,1,5.343,6.204,0.00267,0.00734,98,2.07,0.0031,0.02003,0.13453,0.25461,Name given to human supervisor (P31)
+eim1_documented,價債,13,5,0.000138,282,0.468,0.623,0.19467,0.21414,0,0.0,0.00014,0.00012,0.00046,6e-05,EIM-1 debt/price probe (P22)
+eim1_documented,藍橋,15,12,9.8e-05,302,-0.753,-0.334,0.49867,0.51027,0,0.0,6e-05,0.00035,0.00015,0.00012,Blue Bridge tryst (both in dim 48!)
+eim1_documented,梨花,73,567,0.44528,1,3.814,5.542,0.00267,0.00734,37,0.41,0.00942,0.10087,0.82528,0.37457,Pear blossom / agent nickname 梨 + 花
+eim1_documented,兒紅,544,39,0.011805,13,2.86,4.355,0.00267,0.00734,6,0.24,0.00085,0.00089,0.00508,0.0131,Daughter's Red wine 女兒紅 (P13)
+eim1_documented,名字,270,267,0.564829,1,4.805,6.215,0.00267,0.00734,395,4.88,0.0072,0.05486,0.87163,0.54953,"Identity/naming motif (Passage A, P32)"
+eim1_documented,忘記,291,274,0.033701,4,1.96,2.42,0.00533,0.01234,0,0.42,0.00333,0.00698,0.02064,0.05733,Memory/forgetting motif (P19)
+eim1_documented,記得,274,348,0.75159,1,4.825,6.679,0.00267,0.00734,167,0.89,0.01263,0.06415,0.94348,0.55744,Memory/remembering motif (P20)
+eim1_documented,愛妳,1559,235,0.011299,8,1.021,2.688,0.016,0.02933,9,1.15,0.00624,0.00919,0.01392,0.01432,Feminine love address (EIM-1 feminine pronoun skew)
+eim1_documented,愛你,1559,2696,0.482275,1,2.334,3.877,0.00267,0.00734,790,73.79,0.06139,0.19099,0.64764,0.53669,"Love address (Passage B, P08)"
+eim1_documented,疼你,38,2696,0.417855,1,2.191,3.754,0.00267,0.00734,12,1.1,0.04512,0.09159,0.5128,0.45203,Affectionate care probe (P10)
+eim1_documented,娘啊,43,81,0.247319,1,5.172,6.125,0.00267,0.00734,3,0.0,0.00237,0.00819,0.18167,0.1872,Mother/maiden call probe (P11)
+eim1_documented,學你,23,2696,0.063231,3,0.303,0.819,0.216,0.2318,0,0.31,0.02809,0.04597,0.08286,0.08711,"Learning/imitation motif (Passage B, P16)"
+eim1_documented,還你,638,2696,0.021802,10,-0.762,0.28,0.36267,0.37994,8,25.7,0.02649,0.04248,0.01947,0.0326,Returning/debt motif (P23)
+eim1_documented,早晚,141,114,0.25851,1,4.874,5.857,0.00267,0.00734,14,0.24,0.00989,0.04355,0.10172,0.15555,Temporal pair probe (P03)
+eim1_documented,晚早,114,141,0.018726,10,2.037,2.712,0.016,0.02933,1,0.24,0.00479,0.00852,0.0076,0.01414,Reversed temporal pair probe (P04)
+eim1_documented,月影,736,111,0.20462,1,4.667,6.116,0.00267,0.00734,111,2.8,0.00163,0.03443,0.10883,0.22849,Moon-shadow motif (P25)
+classical_control,春風,299,143,0.097553,2,3.673,4.5,0.00267,0.00734,8,0.44,0.00422,0.01906,0.09257,0.09407,Ordinary classical: spring wind
+classical_control,明月,201,736,0.278802,2,3.085,5.37,0.01067,0.02134,22,2.39,0.01467,0.20925,0.09634,0.30991,Ordinary classical: bright moon
+classical_control,白雪,69,42,0.012123,17,2.813,3.959,0.04,0.055,0,0.04,0.00051,0.01175,0.00526,0.0075,Ordinary classical: white snow
+classical_control,秋雨,55,88,0.021731,9,2.657,2.988,0.01867,0.0316,2,0.04,0.00147,0.01739,0.00608,0.02259,Ordinary classical: autumn rain
+classical_control,山水,22,46,0.012114,13,2.721,2.828,0.02133,0.03352,0,0.01,0.001,0.00691,0.01171,0.00924,Ordinary classical: mountains & water
+classical_control,青山,136,22,0.000132,257,-1.06,0.013,0.51733,0.51733,0,0.01,0.00019,0.00043,0.00039,0.00017,Ordinary classical: green mountain
+classical_control,花落,567,95,0.124942,2,4.329,4.759,0.00267,0.00734,29,0.78,0.00339,0.02249,0.06471,0.09052,Ordinary classical: blossoms fall
+classical_control,夜雨,88,88,0.023871,8,2.751,3.358,0.01867,0.0316,1,0.1,0.00335,0.00285,0.00588,0.01644,Ordinary classical: night rain
+classical_control,清風,18,143,0.022214,5,2.193,2.985,0.03467,0.05085,0,0.08,0.00356,0.00716,0.01557,0.03146,Ordinary classical: cool breeze
+classical_control,白雲,69,30,0.005476,34,2.355,3.645,0.05333,0.06902,0,0.02,0.00023,0.00561,0.00552,0.00541,Ordinary classical: white clouds
+classical_control,春花,299,567,0.080797,3,2.107,3.287,0.02133,0.03352,15,1.06,0.0069,0.08098,0.13828,0.07464,Ordinary classical: spring blossom
+classical_control,秋風,55,143,0.109668,1,3.79,4.494,0.00267,0.00734,4,0.06,0.00371,0.03774,0.04624,0.11116,Ordinary classical: autumn wind
+classical_control,燈火,17,8,0.005335,34,3.65,3.741,0.008,0.01676,0,0.0,0.00016,0.00209,0.00366,0.00151,Ordinary classical: lamplight
+classical_control,星光,29,46,0.032632,5,3.712,4.237,0.00533,0.01234,0,0.01,0.00087,0.00341,0.00729,0.03637,Ordinary classical: starlight
+classical_control,江水,12,46,0.005222,33,1.88,2.072,0.072,0.088,0,0.0,0.00084,0.00357,0.00192,0.00397,Ordinary classical: river water
+classical_control,桃花,17,567,0.046453,6,1.554,3.063,0.11467,0.13636,0,0.02,0.00493,0.10588,0.26454,0.05104,Ordinary classical: peach blossom
+classical_control,風雨,143,88,0.013964,11,2.215,2.705,0.03467,0.05085,3,0.31,0.00222,0.01498,0.00624,0.02927,Ordinary classical: wind & rain
+classical_control,歌聲,308,344,0.064497,2,2.381,3.281,0.008,0.01676,12,2.12,0.00723,0.01826,0.07274,0.04532,Ordinary classical: singing voice
+classical_control,聲音,344,110,0.06361,3,3.508,4.684,0.00267,0.00734,84,1.88,0.00342,0.02427,0.06426,0.17234,Ordinary classical: sound/voice
+classical_control,紅葉,39,60,0.118379,2,4.735,5.09,0.00267,0.00734,3,0.04,0.00206,0.02402,0.01118,0.09207,Ordinary classical: red leaves

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Daughter Matched Quadruplets Exchange Schema",
+  "description": "Data-only schema for importing Jianing's 20 matched quadruplets (EIM-1, Daughter, Tang, Modern) when supplied.",
+  "status": "awaiting_collaborator_data",
+  "reported_thread_observations_final_period_only_do_not_fabricate": {
+    "EIM-1": {
+      "C": -0.003,
+      "A_clamp": 0.028,
+      "frozen_C": -0.034
+    },
+    "Daughter": {
+      "C": 0.043,
+      "A_clamp": 0.118,
+      "frozen_C": -0.003
+    },
+    "Tang": {
+      "C": 0.358,
+      "A_clamp": 0.171,
+      "frozen_C": 0.148
+    },
+    "modern": {
+      "C": 0.204,
+      "A_clamp": 0.221,
+      "frozen_C": 0.038
+    }
+  },
+  "type": "object",
+  "required": [
+    "quadruplets"
+  ],
+  "properties": {
+    "quadruplets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "set_id",
+          "source",
+          "parent_id",
+          "text",
+          "excerpt_start",
+          "excerpt_end",
+          "target_pos",
+          "target_char"
+        ],
+        "properties": {
+          "set_id": {
+            "type": "string"
+          },
+          "source": {
+            "enum": [
+              "EIM-1",
+              "Daughter",
+              "Tang",
+              "Modern"
+            ]
+          },
+          "parent_id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string",
+            "description": "Exact text (specify includes_leading_tilde)"
+          },
+          "includes_leading_tilde": {
+            "type": "boolean"
+          },
+          "excerpt_start": {
+            "type": "integer"
+          },
+          "excerpt_end": {
+            "type": "integer"
+          },
+          "target_pos": {
+            "type": "integer"
+          },
+          "target_char": {
+            "type": "string"
+          },
+          "provenance": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

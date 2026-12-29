@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" style="background:#ffffff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect x="0" y="0" width="920" height="420" fill="#ffffff"/>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#111827">Figure 2. Routing Shift vs Predictive Benefit Across Splits &amp; Baselines</text>
+  <text x="24" y="48" font-size="11.5" fill="#4b5563">Comparing generated (600/400), sensitivity (48/48, 64-char), and external (~40% OOV) splits in float64.</text>
+  <rect x="60" y="80" width="410" height="270" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="265.0" y="70" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">A. Pos-Mean Punctuation Compensation Decomposition (nats)</text>
+  <line x1="60" y1="311.4" x2="470" y2="311.4" stroke="#374151"/>
+  <text x="52" y="314.4" text-anchor="end" font-size="10" fill="#4b5563">+0.0</text>
+  <text x="52" y="237.3" text-anchor="end" font-size="10" fill="#4b5563">+0.1</text>
+  <text x="52" y="160.1" text-anchor="end" font-size="10" fill="#4b5563">+0.2</text>
+  <text x="52" y="83.0" text-anchor="end" font-size="10" fill="#4b5563">+0.3</text>
+  <rect x="79.1" y="150.8" width="22.6" height="160.6" fill="#2563eb"/>
+  <text x="90.4" y="146.8" text-anchor="middle" font-size="8.5" fill="#111827">+0.21</text>
+  <rect x="103.7" y="128.9" width="22.6" height="182.5" fill="#7c3aed"/>
+  <text x="115.0" y="124.9" text-anchor="middle" font-size="8.5" fill="#111827">+0.24</text>
+  <rect x="128.3" y="206.4" width="22.6" height="105.0" fill="#059669"/>
+  <text x="139.6" y="202.4" text-anchor="middle" font-size="8.5" fill="#111827">+0.14</text>
+  <rect x="152.9" y="240.2" width="22.6" height="71.2" fill="#d97706"/>
+  <text x="164.2" y="236.2" text-anchor="middle" font-size="8.5" fill="#111827">+0.09</text>
+  <text x="128.3" y="366" text-anchor="middle" font-size="10.5" fill="#374151">Gen 600/400</text>
+  <rect x="215.8" y="140.7" width="22.6" height="170.8" fill="#2563eb"/>
+  <text x="227.1" y="136.7" text-anchor="middle" font-size="8.5" fill="#111827">+0.22</text>
+  <rect x="240.4" y="123.4" width="22.6" height="188.0" fill="#7c3aed"/>
+  <text x="251.7" y="119.4" text-anchor="middle" font-size="8.5" fill="#111827">+0.24</text>
+  <rect x="265.0" y="186.3" width="22.6" height="125.1" fill="#059669"/>
+  <text x="276.3" y="182.3" text-anchor="middle" font-size="8.5" fill="#111827">+0.16</text>
+  <rect x="289.6" y="239.8" width="22.6" height="71.6" fill="#d97706"/>
+  <text x="300.9" y="235.8" text-anchor="middle" font-size="8.5" fill="#111827">+0.09</text>
+  <text x="265.0" y="366" text-anchor="middle" font-size="10.5" fill="#374151">Sens 48/48 (64ch)</text>
+  <rect x="352.5" y="289.0" width="22.6" height="22.4" fill="#2563eb"/>
+  <text x="363.8" y="285.0" text-anchor="middle" font-size="8.5" fill="#111827">+0.03</text>
+  <rect x="377.1" y="248.2" width="22.6" height="63.2" fill="#7c3aed"/>
+  <text x="388.4" y="244.2" text-anchor="middle" font-size="8.5" fill="#111827">+0.08</text>
+  <rect x="401.7" y="299.0" width="22.6" height="12.4" fill="#059669"/>
+  <text x="413.0" y="295.0" text-anchor="middle" font-size="8.5" fill="#111827">+0.02</text>
+  <rect x="426.3" y="279.9" width="22.6" height="31.6" fill="#d97706"/>
+  <text x="437.6" y="275.9" text-anchor="middle" font-size="8.5" fill="#111827">+0.04</text>
+  <text x="401.7" y="366" text-anchor="middle" font-size="10.5" fill="#374151">Ext 400/400 (~40% UNK)</text>
+  <rect x="72" y="382" width="10" height="10" fill="#2563eb"/><text x="86" y="391" font-size="10" fill="#111827">C_AV</text>
+  <rect x="170" y="382" width="10" height="10" fill="#7c3aed"/><text x="184" y="391" font-size="10" fill="#111827">C_A (QK)</text>
+  <rect x="268" y="382" width="10" height="10" fill="#059669"/><text x="282" y="391" font-size="10" fill="#111827">Frozen C</text>
+  <rect x="366" y="382" width="10" height="10" fill="#d97706"/><text x="380" y="391" font-size="10" fill="#111827">d=1 cap</text>
+  <rect x="520" y="80" width="370" height="270" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="705.0" y="70" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">B. Routing Shift (Δd=1 pp) vs QK Benefit (C_A)</text>
+  <text x="520.0" y="365" text-anchor="middle" font-size="10" fill="#4b5563">+0pp</text>
+  <text x="612.5" y="365" text-anchor="middle" font-size="10" fill="#4b5563">+4pp</text>
+  <text x="705.0" y="365" text-anchor="middle" font-size="10" fill="#4b5563">+8pp</text>
+  <text x="797.5" y="365" text-anchor="middle" font-size="10" fill="#4b5563">+12pp</text>
+  <text x="890.0" y="365" text-anchor="middle" font-size="10" fill="#4b5563">+16pp</text>
+  <text x="512" y="336.1" text-anchor="end" font-size="10" fill="#4b5563">+0.0</text>
+  <text x="512" y="251.8" text-anchor="end" font-size="10" fill="#4b5563">+0.1</text>
+  <text x="512" y="167.4" text-anchor="end" font-size="10" fill="#4b5563">+0.2</text>
+  <text x="512" y="83.0" text-anchor="end" font-size="10" fill="#4b5563">+0.3</text>
+  <text x="705.0" y="384" text-anchor="middle" font-size="11" fill="#374151">Mean Δd=1 Attention Shift on Punct (pp)</text>
+  <circle cx="779.8" cy="133.5" r="5.5" fill="#2563eb" opacity="0.88"/>
+  <text x="786.8" y="136.5" font-size="9" fill="#1f2937">PM</text>
+  <circle cx="594.7" cy="338.0" r="5.5" fill="#2563eb" opacity="0.88"/>
+  <text x="601.7" y="341.0" font-size="9" fill="#1f2937">Z</text>
+  <circle cx="730.6" cy="195.4" r="5.5" fill="#2563eb" opacity="0.88"/>
+  <text x="737.6" y="198.4" font-size="9" fill="#1f2937">D3</text>
+  <circle cx="797.3" cy="127.5" r="5.5" fill="#059669" opacity="0.88"/>
+  <text x="804.3" y="130.5" font-size="9" fill="#1f2937">PM</text>
+  <circle cx="602.6" cy="330.7" r="5.5" fill="#059669" opacity="0.88"/>
+  <text x="609.6" y="333.7" font-size="9" fill="#1f2937">Z</text>
+  <circle cx="755.7" cy="175.0" r="5.5" fill="#059669" opacity="0.88"/>
+  <text x="762.7" y="178.0" font-size="9" fill="#1f2937">D3</text>
+  <circle cx="581.3" cy="264.0" r="5.5" fill="#dc2626" opacity="0.88"/>
+  <text x="588.3" y="267.0" font-size="9" fill="#1f2937">PM</text>
+  <circle cx="548.8" cy="293.2" r="5.5" fill="#dc2626" opacity="0.88"/>
+  <text x="555.8" y="296.2" font-size="9" fill="#1f2937">Z</text>
+  <circle cx="554.2" cy="252.7" r="5.5" fill="#dc2626" opacity="0.88"/>
+  <text x="561.2" y="255.7" font-size="9" fill="#1f2937">D3</text>
+  <circle cx="534" cy="98" r="4.5" fill="#2563eb"/>
+  <text x="544" y="102" font-size="10" fill="#111827">Gen 600/400 (PM/Z/D3)</text>
+  <circle cx="534" cy="114" r="4.5" fill="#059669"/>
+  <text x="544" y="118" font-size="10" fill="#111827">Sens 48/48 (64ch) (PM/Z/D3)</text>
+  <circle cx="534" cy="130" r="4.5" fill="#dc2626"/>
+  <text x="544" y="134" font-size="10" fill="#111827">Ext 400/400 (~40% UNK) (PM/Z/D3)</text>
+</svg>

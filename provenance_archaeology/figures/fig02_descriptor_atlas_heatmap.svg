@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans CJK TC', sans-serif; background:#ffffff;">
+<title>Figure 2: Descriptor Atlas</title>
+<rect x="0" y="0" width="1040" height="500" fill="#ffffff"/>
+<text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Figure 2: Complete 128-Dimensional Descriptor Architecture &amp; Causal Utilization</text>
+<text x="28" y="54" font-size="12" fill="#64748b">Top: Single-dimension causal ΔNLL across all 128 dimensions (Block 1: 0..95 exact binary semantic; Block 2: 96..127 phonology/tone/non-Han). Bottom: Block ablations by token role.</text>
+<rect x="28" y="70" width="984" height="215" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="78.0" y="92" width="684.0" height="155" fill="#dbeafe" opacity="0.45"/>
+<text x="420.0" y="105" font-size="9.5" font-weight="600" text-anchor="middle" fill="#334155">Block 1: Semantic Binary Ontology (0..95, L2=2.0)</text>
+<rect x="762.0" y="92" width="135.4" height="155" fill="#ccfbf1" opacity="0.45"/>
+<text x="829.7" y="105" font-size="9.5" font-weight="600" text-anchor="middle" fill="#334155">Rhymes (96..114)</text>
+<rect x="897.4" y="92" width="57.0" height="155" fill="#fef3c7" opacity="0.45"/>
+<text x="925.9" y="105" font-size="9.5" font-weight="600" text-anchor="middle" fill="#334155">Init/Med</text>
+<rect x="954.4" y="92" width="28.5" height="155" fill="#fce7f3" opacity="0.45"/>
+<text x="968.6" y="105" font-size="9.5" font-weight="600" text-anchor="middle" fill="#334155">Tone</text>
+<rect x="982.9" y="92" width="7.1" height="155" fill="#e2e8f0" opacity="0.45"/>
+<line x1="78" y1="247.0" x2="990" y2="247.0" stroke="#e2e8f0"/>
+<text x="72" y="250.0" font-size="9.5" text-anchor="end" fill="#64748b">+0.00</text>
+<line x1="78" y1="214.3" x2="990" y2="214.3" stroke="#e2e8f0"/>
+<text x="72" y="217.3" font-size="9.5" text-anchor="end" fill="#64748b">+0.02</text>
+<line x1="78" y1="181.7" x2="990" y2="181.7" stroke="#e2e8f0"/>
+<text x="72" y="184.7" font-size="9.5" text-anchor="end" fill="#64748b">+0.04</text>
+<line x1="78" y1="149.0" x2="990" y2="149.0" stroke="#e2e8f0"/>
+<text x="72" y="152.0" font-size="9.5" text-anchor="end" fill="#64748b">+0.06</text>
+<line x1="78" y1="116.3" x2="990" y2="116.3" stroke="#e2e8f0"/>
+<text x="72" y="119.3" font-size="9.5" text-anchor="end" fill="#64748b">+0.08</text>
+<rect x="78.6" y="108.6" width="5.9" height="138.4" fill="#2563eb"/>
+<rect x="85.7" y="187.4" width="5.9" height="59.6" fill="#2563eb"/>
+<rect x="92.8" y="228.4" width="5.9" height="18.6" fill="#2563eb"/>
+<rect x="100.0" y="225.9" width="5.9" height="21.1" fill="#2563eb"/>
+<rect x="107.1" y="246.7" width="5.9" height="0.3" fill="#2563eb"/>
+<rect x="114.2" y="220.0" width="5.9" height="27.0" fill="#2563eb"/>
+<rect x="121.3" y="246.0" width="5.9" height="1.0" fill="#2563eb"/>
+<rect x="128.5" y="246.4" width="5.9" height="0.6" fill="#2563eb"/>
+<rect x="135.6" y="235.4" width="5.9" height="11.6" fill="#2563eb"/>
+<rect x="142.7" y="243.1" width="5.9" height="3.9" fill="#2563eb"/>
+<rect x="149.8" y="243.3" width="5.9" height="3.7" fill="#2563eb"/>
+<rect x="157.0" y="242.3" width="5.9" height="4.7" fill="#2563eb"/>
+<rect x="164.1" y="244.0" width="5.9" height="3.0" fill="#2563eb"/>
+<rect x="171.2" y="239.6" width="5.9" height="7.4" fill="#2563eb"/>
+<rect x="178.3" y="241.6" width="5.9" height="5.4" fill="#2563eb"/>
+<rect x="185.5" y="236.8" width="5.9" height="10.2" fill="#2563eb"/>
+<rect x="192.6" y="247.0" width="5.9" height="0.0" fill="#2563eb"/>
+<rect x="199.7" y="233.2" width="5.9" height="13.8" fill="#2563eb"/>
+<rect x="206.8" y="241.2" width="5.9" height="5.8" fill="#2563eb"/>
+<rect x="214.0" y="245.3" width="5.9" height="1.7" fill="#2563eb"/>
+<rect x="221.1" y="241.0" width="5.9" height="6.0" fill="#2563eb"/>
+<rect x="228.2" y="243.9" width="5.9" height="3.1" fill="#2563eb"/>
+<rect x="235.3" y="235.2" width="5.9" height="11.8" fill="#2563eb"/>
+<rect x="242.5" y="243.6" width="5.9" height="3.4" fill="#2563eb"/>
+<rect x="249.6" y="240.8" width="5.9" height="6.2" fill="#2563eb"/>
+<rect x="256.7" y="242.2" width="5.9" height="4.8" fill="#2563eb"/>
+<rect x="263.9" y="240.4" width="5.9" height="6.6" fill="#2563eb"/>
+<rect x="271.0" y="241.6" width="5.9" height="5.4" fill="#2563eb"/>
+<rect x="278.1" y="232.2" width="5.9" height="14.8" fill="#2563eb"/>
+<rect x="285.2" y="243.6" width="5.9" height="3.4" fill="#2563eb"/>
+<rect x="292.4" y="245.5" width="5.9" height="1.5" fill="#2563eb"/>
+<rect x="299.5" y="245.4" width="5.9" height="1.6" fill="#2563eb"/>
+<rect x="306.6" y="241.5" width="5.9" height="5.5" fill="#2563eb"/>
+<rect x="313.7" y="243.9" width="5.9" height="3.1" fill="#2563eb"/>
+<rect x="320.9" y="245.6" width="5.9" height="1.4" fill="#2563eb"/>
+<rect x="328.0" y="246.1" width="5.9" height="0.9" fill="#2563eb"/>
+<rect x="335.1" y="243.8" width="5.9" height="3.2" fill="#2563eb"/>
+<rect x="342.2" y="242.9" width="5.9" height="4.1" fill="#2563eb"/>
+<rect x="349.4" y="245.5" width="5.9" height="1.5" fill="#2563eb"/>
+<rect x="356.5" y="241.9" width="5.9" height="5.1" fill="#2563eb"/>
+<rect x="363.6" y="245.0" width="5.9" height="2.0" fill="#2563eb"/>
+<rect x="370.7" y="244.6" width="5.9" height="2.4" fill="#2563eb"/>
+<rect x="377.9" y="245.5" width="5.9" height="1.5" fill="#2563eb"/>
+<rect x="385.0" y="242.9" width="5.9" height="4.1" fill="#2563eb"/>
+<rect x="392.1" y="245.3" width="5.9" height="1.7" fill="#2563eb"/>
+<rect x="399.2" y="245.7" width="5.9" height="1.3" fill="#2563eb"/>
+<rect x="406.4" y="237.8" width="5.9" height="9.2" fill="#2563eb"/>
+<rect x="413.5" y="245.8" width="5.9" height="1.2" fill="#2563eb"/>
+<rect x="420.6" y="222.7" width="5.9" height="24.3" fill="#2563eb"/>
+<rect x="427.7" y="247.0" width="5.9" height="0.0" fill="#2563eb"/>
+<rect x="434.9" y="243.1" width="5.9" height="3.9" fill="#2563eb"/>
+<rect x="442.0" y="246.3" width="5.9" height="0.7" fill="#2563eb"/>
+<rect x="449.1" y="240.1" width="5.9" height="6.9" fill="#2563eb"/>
+<rect x="456.2" y="239.2" width="5.9" height="7.8" fill="#2563eb"/>
+<rect x="463.4" y="235.4" width="5.9" height="11.6" fill="#2563eb"/>
+<rect x="470.5" y="241.2" width="5.9" height="5.8" fill="#2563eb"/>
+<rect x="477.6" y="241.1" width="5.9" height="5.9" fill="#2563eb"/>
+<rect x="484.7" y="247.0" width="5.9" height="0.0" fill="#2563eb"/>
+<rect x="491.9" y="184.8" width="5.9" height="62.2" fill="#2563eb"/>
+<rect x="499.0" y="220.7" width="5.9" height="26.3" fill="#2563eb"/>
+<rect x="506.1" y="245.4" width="5.9" height="1.6" fill="#2563eb"/>
+<rect x="513.2" y="245.5" width="5.9" height="1.5" fill="#2563eb"/>
+<rect x="520.4" y="242.6" width="5.9" height="4.4" fill="#2563eb"/>
+<rect x="527.5" y="221.9" width="5.9" height="25.1" fill="#2563eb"/>
+<rect x="534.6" y="234.0" width="5.9" height="13.0" fill="#2563eb"/>
+<rect x="541.7" y="241.6" width="5.9" height="5.4" fill="#2563eb"/>
+<rect x="548.9" y="225.0" width="5.9" height="22.0" fill="#2563eb"/>
+<rect x="556.0" y="234.1" width="5.9" height="12.9" fill="#2563eb"/>
+<rect x="563.1" y="241.1" width="5.9" height="5.9" fill="#2563eb"/>
+<rect x="570.2" y="213.5" width="5.9" height="33.5" fill="#2563eb"/>
+<rect x="577.4" y="239.9" width="5.9" height="7.1" fill="#2563eb"/>
+<rect x="584.5" y="245.0" width="5.9" height="2.0" fill="#2563eb"/>
+<rect x="591.6" y="244.0" width="5.9" height="3.0" fill="#2563eb"/>
+<rect x="598.7" y="236.5" width="5.9" height="10.5" fill="#2563eb"/>
+<rect x="605.9" y="244.5" width="5.9" height="2.5" fill="#2563eb"/>
+<rect x="613.0" y="231.5" width="5.9" height="15.5" fill="#2563eb"/>
+<rect x="620.1" y="230.1" width="5.9" height="16.9" fill="#2563eb"/>
+<rect x="627.2" y="238.3" width="5.9" height="8.7" fill="#2563eb"/>
+<rect x="634.4" y="238.0" width="5.9" height="9.0" fill="#2563eb"/>
+<rect x="641.5" y="233.3" width="5.9" height="13.7" fill="#2563eb"/>
+<rect x="648.6" y="237.1" width="5.9" height="9.9" fill="#2563eb"/>
+<rect x="655.7" y="218.8" width="5.9" height="28.2" fill="#2563eb"/>
+<rect x="662.9" y="244.3" width="5.9" height="2.7" fill="#2563eb"/>
+<rect x="670.0" y="234.0" width="5.9" height="13.0" fill="#2563eb"/>
+<rect x="677.1" y="231.4" width="5.9" height="15.6" fill="#2563eb"/>
+<rect x="684.2" y="240.5" width="5.9" height="6.5" fill="#2563eb"/>
+<rect x="691.4" y="235.8" width="5.9" height="11.2" fill="#2563eb"/>
+<rect x="698.5" y="247.0" width="5.9" height="0.0" fill="#2563eb"/>
+<rect x="705.6" y="245.3" width="5.9" height="1.7" fill="#2563eb"/>
+<rect x="712.7" y="244.2" width="5.9" height="2.8" fill="#2563eb"/>
+<rect x="719.9" y="218.4" width="5.9" height="28.6" fill="#2563eb"/>
+<rect x="727.0" y="240.7" width="5.9" height="6.3" fill="#2563eb"/>
+<rect x="734.1" y="240.1" width="5.9" height="6.9" fill="#2563eb"/>
+<rect x="741.2" y="242.1" width="5.9" height="4.9" fill="#2563eb"/>
+<rect x="748.4" y="219.2" width="5.9" height="27.8" fill="#2563eb"/>
+<rect x="755.5" y="246.1" width="5.9" height="0.9" fill="#2563eb"/>
+<rect x="762.6" y="247.0" width="5.9" height="0.0" fill="#0d9488"/>
+<rect x="769.7" y="243.0" width="5.9" height="4.0" fill="#0d9488"/>
+<rect x="776.9" y="243.2" width="5.9" height="3.8" fill="#0d9488"/>
+<rect x="784.0" y="243.5" width="5.9" height="3.5" fill="#0d9488"/>
+<rect x="791.1" y="243.6" width="5.9" height="3.4" fill="#0d9488"/>
+<rect x="798.2" y="246.3" width="5.9" height="0.7" fill="#0d9488"/>
+<rect x="805.4" y="246.4" width="5.9" height="0.6" fill="#0d9488"/>
+<rect x="812.5" y="244.5" width="5.9" height="2.5" fill="#0d9488"/>
+<rect x="819.6" y="246.6" width="5.9" height="0.4" fill="#0d9488"/>
+<rect x="826.7" y="244.6" width="5.9" height="2.4" fill="#0d9488"/>
+<rect x="833.9" y="242.6" width="5.9" height="4.4" fill="#0d9488"/>
+<rect x="841.0" y="245.3" width="5.9" height="1.7" fill="#0d9488"/>
+<rect x="848.1" y="245.4" width="5.9" height="1.6" fill="#0d9488"/>
+<rect x="855.2" y="245.4" width="5.9" height="1.6" fill="#0d9488"/>
+<rect x="862.4" y="246.9" width="5.9" height="0.1" fill="#0d9488"/>
+<rect x="869.5" y="244.7" width="5.9" height="2.3" fill="#0d9488"/>
+<rect x="876.6" y="247.0" width="5.9" height="0.0" fill="#0d9488"/>
+<rect x="883.7" y="244.3" width="5.9" height="2.7" fill="#0d9488"/>
+<rect x="890.9" y="246.6" width="5.9" height="0.4" fill="#0d9488"/>
+<rect x="898.0" y="246.8" width="5.9" height="0.2" fill="#d97706"/>
+<rect x="905.1" y="244.8" width="5.9" height="2.2" fill="#d97706"/>
+<rect x="912.2" y="245.6" width="5.9" height="1.4" fill="#d97706"/>
+<rect x="919.4" y="246.6" width="5.9" height="0.4" fill="#d97706"/>
+<rect x="926.5" y="246.5" width="5.9" height="0.5" fill="#d97706"/>
+<rect x="933.6" y="246.7" width="5.9" height="0.3" fill="#d97706"/>
+<rect x="940.7" y="245.1" width="5.9" height="1.9" fill="#d97706"/>
+<rect x="947.9" y="243.2" width="5.9" height="3.8" fill="#d97706"/>
+<rect x="955.0" y="246.4" width="5.9" height="0.6" fill="#e11d48"/>
+<rect x="962.1" y="244.3" width="5.9" height="2.7" fill="#e11d48"/>
+<rect x="969.2" y="245.0" width="5.9" height="2.0" fill="#e11d48"/>
+<rect x="976.4" y="242.6" width="5.9" height="4.4" fill="#e11d48"/>
+<rect x="983.5" y="247.0" width="5.9" height="0.0" fill="#e11d48"/>
+<text x="81.6" y="100.6" font-size="9.5" font-weight="600" text-anchor="start" fill="#0f172a">d0 Punct+呀啊</text>
+<text x="88.7" y="169.4" font-size="9.5" font-weight="600" text-anchor="start" fill="#0f172a">d1 Boundary</text>
+<text x="423.6" y="214.7" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0f172a">d48 Cadence/Refrain</text>
+<text x="494.8" y="176.8" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0f172a">d58 Numbers</text>
+<text x="573.2" y="205.5" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0f172a">d69 Particles</text>
+<text x="722.8" y="210.4" font-size="9.5" font-weight="600" text-anchor="end" fill="#0f172a">d90 Abstract</text>
+<text x="751.3" y="201.2" font-size="9.5" font-weight="600" text-anchor="end" fill="#0f172a">d94 EIM-1 Core</text>
+<text x="81.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">0</text>
+<text x="195.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">16</text>
+<text x="309.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">32</text>
+<text x="423.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">48</text>
+<text x="537.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">64</text>
+<text x="651.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">80</text>
+<text x="765.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">96</text>
+<text x="879.6" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">112</text>
+<text x="986.4" y="261" font-size="9.5" text-anchor="middle" fill="#64748b">127</text>
+<text x="534.0" y="277" font-size="10.5" text-anchor="middle" fill="#64748b">Descriptor Dimension Index (0..127)</text>
+<text x="20" y="169.5" font-size="10.5" text-anchor="middle" transform="rotate(-90 20 169.5)" fill="#64748b">Single-Dim ΔNLL (nats)</text>
+<rect x="28" y="300" width="484" height="178" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="46" y="324" font-size="13" font-weight="600" fill="#0f172a">B. Phonology Block Disproportionately Aids Line-Final Tokens</text>
+<text x="207" y="355" font-size="10.5" text-anchor="end" fill="#0f172a">All Phonology (96..126)</text>
+<rect x="215" y="342" width="234.7" height="10" rx="2" fill="#0d9488"/>
+<rect x="215" y="354" width="93.7" height="10" rx="2" fill="#334155" opacity="0.5"/>
+<text x="453.7" y="351" font-size="9" font-weight="600" fill="#0d9488">+0.1130 (2.5×)</text>
+<text x="312.7" y="363" font-size="9" fill="#64748b">+0.0451</text>
+<text x="207" y="386" font-size="10.5" text-anchor="end" fill="#0f172a">Rhyme Finals (96..114)</text>
+<rect x="215" y="373" width="141.8" height="10" rx="2" fill="#0d9488"/>
+<rect x="215" y="385" width="50.5" height="10" rx="2" fill="#334155" opacity="0.5"/>
+<text x="360.8" y="382" font-size="9" font-weight="600" fill="#0d9488">+0.0683 (2.8×)</text>
+<text x="269.5" y="394" font-size="9" fill="#64748b">+0.0243</text>
+<text x="207" y="417" font-size="10.5" text-anchor="end" fill="#0f172a">Mandarin Tones (123..126)</text>
+<rect x="215" y="404" width="54.8" height="10" rx="2" fill="#0d9488"/>
+<rect x="215" y="416" width="14.1" height="10" rx="2" fill="#334155" opacity="0.5"/>
+<text x="273.8" y="413" font-size="9" font-weight="600" fill="#0d9488">+0.0264 (3.9×)</text>
+<text x="233.1" y="425" font-size="9" fill="#64748b">+0.0068</text>
+<text x="207" y="448" font-size="10.5" text-anchor="end" fill="#0f172a">Initials/Medials (115..122)</text>
+<rect x="215" y="435" width="24.4" height="10" rx="2" fill="#0d9488"/>
+<rect x="215" y="447" width="22.2" height="10" rx="2" fill="#334155" opacity="0.5"/>
+<text x="243.4" y="444" font-size="9" font-weight="600" fill="#0d9488">+0.0118 (1.1×)</text>
+<text x="241.2" y="456" font-size="9" fill="#64748b">+0.0107</text>
+<rect x="215" y="464" width="10" height="7" fill="#0d9488"/><text x="229" y="471" font-size="9.5" fill="#0f172a">Line-final content ΔNLL</text>
+<rect x="355" y="464" width="10" height="7" fill="#334155" opacity="0.5"/><text x="369" y="471" font-size="9.5" fill="#64748b">Mid-line content ΔNLL</text>
+<rect x="528" y="300" width="484" height="178" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="546" y="324" font-size="13" font-weight="600" fill="#0f172a">C. Exact Decoded Ontology &amp; Tone Encoding Summary</text>
+<text x="546" y="348" font-size="10.5" font-weight="700" fill="#4f46e5">Block 1 (0..95):</text>
+<text x="665" y="348" font-size="10.2" fill="#0f172a">96 binary semantic tags, 1,219 total memberships (density 3.31%), col L2 = 2.0</text>
+<text x="546" y="369" font-size="10.5" font-weight="700" fill="#4f46e5">Reconstruction:</text>
+<text x="665" y="369" font-size="10.2" fill="#0f172a">Max float32 error 1.19e-7 (Block 1) &amp; 5.96e-8 (Block 2 via 377-entry center)</text>
+<text x="546" y="390" font-size="10.5" font-weight="700" fill="#4f46e5">Hierarchy &amp; Graph:</text>
+<text x="665" y="390" font-size="10.2" fill="#0f172a">6 strict subsets, 12 communities (modularity 0.665), 60 singletons</text>
+<text x="546" y="411" font-size="10.5" font-weight="700" fill="#4f46e5">Descriptor Twins:</text>
+<text x="665" y="411" font-size="10.2" fill="#0f172a">40 semantic twin groups (99 chars); 3 full 128-d twin groups ({~。\n？！}, {，␣}, {裏裡})</text>
+<text x="546" y="432" font-size="10.5" font-weight="700" fill="#4f46e5">Tone Accuracy:</text>
+<text x="665" y="432" font-size="10.2" fill="#0f172a">375/376 exact match vs pinyin; sole diff is heteronym 重 (chóng T2 vs zhòng T4)</text>
+<text x="546" y="453" font-size="10.5" font-weight="700" fill="#4f46e5">Tone Code (123..126):</text>
+<text x="665" y="453" font-size="10.2" fill="#0f172a">T1=(1,1,1,0) [87] · T2=(1,0,0,0) [82] · T3=(0,0,1,0) [74] · T4=(0,1,0,0) [121] · T5=(0,0,0,1) [12]</text>
+</svg>
